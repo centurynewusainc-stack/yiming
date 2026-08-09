@@ -1,0 +1,10 @@
+import { Body } from 'astronomy-engine'
+import { calculateEphemerisTrajectory, type EphemerisBody } from '../../astronomy/ephemeris'
+
+const TARGETS=[{kind:'合相',angle:0},{kind:'六合',angle:60},{kind:'刑相',angle:90},{kind:'拱相',angle:120},{kind:'对冲',angle:180}] as const
+const BODIES:EphemerisBody[]=[Body.Sun,Body.Moon,Body.Mercury,Body.Venus,Body.Mars]
+const LABELS:Partial<Record<EphemerisBody,string>>={[Body.Sun]:'太阳',[Body.Moon]:'月亮',[Body.Mercury]:'水星',[Body.Venus]:'金星',[Body.Mars]:'火星'}
+const separation=(left:number,right:number)=>Math.abs(((right-left+540)%360)-180)
+export type AstrologyAspectEvent={utc:string;leftBody:EphemerisBody;leftLabel:string;rightBody:EphemerisBody;rightLabel:string;kind:typeof TARGETS[number]['kind'];exactAngle:number;orb:number;status:'candidate-closed'}
+
+export const calculateAspectEvents=(input:{centerUtc:string;latitude:number;longitude:number;altitudeMeters?:number;daysBefore?:number;daysAfter?:number;maxOrb?:number}):AstrologyAspectEvent[]=>{const maxOrb=Math.min(3,Math.max(0.05,input.maxOrb??0.75));const trajectory=calculateEphemerisTrajectory({...input,stepHours:6,bodies:BODIES});const events:AstrologyAspectEvent[]=[];for(let leftIndex=0;leftIndex<BODIES.length;leftIndex+=1)for(const rightBody of BODIES.slice(leftIndex+1)){const leftBody=BODIES[leftIndex];for(const target of TARGETS){const deviations=trajectory.points.map(point=>Math.abs(separation(point.positions.find(item=>item.body===leftBody)!.longitude,point.positions.find(item=>item.body===rightBody)!.longitude)-target.angle));for(let index=1;index<deviations.length-1;index+=1)if(deviations[index]<=maxOrb&&deviations[index]<=deviations[index-1]&&deviations[index]<deviations[index+1])events.push({utc:trajectory.points[index].utc,leftBody,leftLabel:LABELS[leftBody]||leftBody,rightBody,rightLabel:LABELS[rightBody]||rightBody,kind:target.kind,exactAngle:target.angle,orb:Number(deviations[index].toFixed(4)),status:'candidate-closed'})}}return events.sort((a,b)=>a.utc.localeCompare(b.utc)||a.orb-b.orb)}

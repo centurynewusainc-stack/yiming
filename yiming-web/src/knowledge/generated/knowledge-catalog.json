@@ -1,0 +1,3351 @@
+{
+  "schemaVersion": 2,
+  "policyVersion": "destiny-knowledge-v2",
+  "buildId": "knowledge_0d2dbbcb6d85226044de",
+  "generatedAt": "deterministic",
+  "books": [
+    {
+      "id": "book.ditiansui",
+      "title": "滴天髓",
+      "domains": [
+        "bazi"
+      ],
+      "workStatus": "classical-reference",
+      "reviewStatus": "reference_only"
+    },
+    {
+      "id": "book.zipingzhenquan",
+      "title": "子平真诠",
+      "domains": [
+        "bazi"
+      ],
+      "workStatus": "classical-reference",
+      "reviewStatus": "reference_only"
+    },
+    {
+      "id": "book.qiongtongbaojian",
+      "title": "穷通宝典",
+      "domains": [
+        "bazi"
+      ],
+      "workStatus": "classical-reference",
+      "reviewStatus": "reference_only"
+    },
+    {
+      "id": "book.shenfengtongkao",
+      "title": "神峰通考",
+      "domains": [
+        "bazi"
+      ],
+      "workStatus": "classical-reference",
+      "reviewStatus": "reference_only"
+    },
+    {
+      "id": "book.zengshanbuyi",
+      "title": "增删卜易",
+      "domains": [
+        "liuyao"
+      ],
+      "workStatus": "classical-reference",
+      "reviewStatus": "reference_only"
+    },
+    {
+      "id": "book.bushizhengzong",
+      "title": "卜筮正宗",
+      "domains": [
+        "liuyao"
+      ],
+      "workStatus": "classical-reference",
+      "reviewStatus": "reference_only"
+    },
+    {
+      "id": "book.qimendunjia-tongzong",
+      "title": "奇门遁甲统宗",
+      "domains": [
+        "qimen"
+      ],
+      "workStatus": "classical-reference",
+      "reviewStatus": "reference_only"
+    },
+    {
+      "id": "book.qimendunjia-miji",
+      "title": "奇门遁甲秘籍大全",
+      "domains": [
+        "qimen"
+      ],
+      "workStatus": "reference-title-unverified",
+      "reviewStatus": "reference_only"
+    },
+    {
+      "id": "book.zhougongjiemeng",
+      "title": "周公解梦",
+      "domains": [
+        "zhougong"
+      ],
+      "workStatus": "reference-title-unverified",
+      "reviewStatus": "reference_only"
+    },
+    {
+      "id": "book.mayishenxiang",
+      "title": "麻衣神相",
+      "domains": [
+        "palmistry"
+      ],
+      "workStatus": "classical-reference",
+      "reviewStatus": "reference_only"
+    },
+    {
+      "id": "book.yiming-method-quality-handbook",
+      "title": "易命方法质量手册",
+      "domains": [
+        "bazi",
+        "liuyao",
+        "qimen",
+        "ziwei",
+        "astrology",
+        "human-design"
+      ],
+      "workStatus": "project-handbook",
+      "reviewStatus": "reviewed"
+    }
+  ],
+  "editions": [
+    {
+      "id": "edition.ditiansui.unverified",
+      "bookId": "book.ditiansui",
+      "label": "具体版本待核",
+      "licenseStatus": "unverified",
+      "ingestAllowed": false,
+      "reviewStatus": "reference_only"
+    },
+    {
+      "id": "edition.zipingzhenquan.unverified",
+      "bookId": "book.zipingzhenquan",
+      "label": "具体版本待核",
+      "licenseStatus": "unverified",
+      "ingestAllowed": false,
+      "reviewStatus": "reference_only"
+    },
+    {
+      "id": "edition.qiongtongbaojian.unverified",
+      "bookId": "book.qiongtongbaojian",
+      "label": "具体版本待核",
+      "licenseStatus": "unverified",
+      "ingestAllowed": false,
+      "reviewStatus": "reference_only"
+    },
+    {
+      "id": "edition.shenfengtongkao.unverified",
+      "bookId": "book.shenfengtongkao",
+      "label": "具体版本待核",
+      "licenseStatus": "unverified",
+      "ingestAllowed": false,
+      "reviewStatus": "reference_only"
+    },
+    {
+      "id": "edition.zengshanbuyi.unverified",
+      "bookId": "book.zengshanbuyi",
+      "label": "具体版本待核",
+      "licenseStatus": "unverified",
+      "ingestAllowed": false,
+      "reviewStatus": "reference_only"
+    },
+    {
+      "id": "edition.bushizhengzong.unverified",
+      "bookId": "book.bushizhengzong",
+      "label": "具体版本待核",
+      "licenseStatus": "unverified",
+      "ingestAllowed": false,
+      "reviewStatus": "reference_only"
+    },
+    {
+      "id": "edition.qimendunjia-tongzong.unverified",
+      "bookId": "book.qimendunjia-tongzong",
+      "label": "具体版本待核",
+      "licenseStatus": "unverified",
+      "ingestAllowed": false,
+      "reviewStatus": "reference_only"
+    },
+    {
+      "id": "edition.qimendunjia-miji.unverified",
+      "bookId": "book.qimendunjia-miji",
+      "label": "具体版本待核",
+      "licenseStatus": "unverified",
+      "ingestAllowed": false,
+      "reviewStatus": "reference_only"
+    },
+    {
+      "id": "edition.zhougongjiemeng.unverified",
+      "bookId": "book.zhougongjiemeng",
+      "label": "具体版本待核",
+      "licenseStatus": "unverified",
+      "ingestAllowed": false,
+      "reviewStatus": "reference_only"
+    },
+    {
+      "id": "edition.mayishenxiang.unverified",
+      "bookId": "book.mayishenxiang",
+      "label": "具体版本待核",
+      "licenseStatus": "unverified",
+      "ingestAllowed": false,
+      "reviewStatus": "reference_only"
+    },
+    {
+      "id": "edition.yiming-method-quality-handbook.2026-08",
+      "bookId": "book.yiming-method-quality-handbook",
+      "label": "2026-08 项目版",
+      "licenseStatus": "proprietary-project",
+      "ingestAllowed": true,
+      "reviewStatus": "reviewed"
+    }
+  ],
+  "topics": [
+    {
+      "topicId": "bazi.day-master-strength",
+      "version": "7202294f08eff65a",
+      "domain": "bazi",
+      "title": "日主强弱判断",
+      "summary": "说明如何在完整命盘结构中判断日主偏强、偏弱或趋于平衡，以及该判断如何约束后续解释。",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "status": "active",
+      "sourcePath": "knowledge/bazi/themes/day-master-strength.md",
+      "sourceRefs": [
+        "滴天髓",
+        "子平真诠"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "topicId": "bazi.five-elements-balance",
+      "version": "439aee89637b08ec",
+      "domain": "bazi",
+      "title": "五行旺衰与平衡",
+      "summary": "说明如何从四柱干支观察五行分布、偏旺偏弱与流转关系，并约束空泛的“缺啥补啥”说法。",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "status": "active",
+      "sourcePath": "knowledge/bazi/themes/five-elements-balance.md",
+      "sourceRefs": [
+        "滴天髓",
+        "穷通宝典"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.qiongtongbaojian",
+          "editionId": "edition.qiongtongbaojian.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "topicId": "bazi.hidden-stems-roots",
+      "version": "9f403683611fe343",
+      "domain": "bazi",
+      "title": "藏干与通根",
+      "summary": "说明地支藏干与日主通根如何作为程序事实进入解释，避免只看天干虚浮。",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "status": "active",
+      "sourcePath": "knowledge/bazi/themes/hidden-stems-roots.md",
+      "sourceRefs": [
+        "滴天髓",
+        "子平真诠"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "topicId": "bazi.ten-gods-basics",
+      "version": "c67f4af1bacbb4e0",
+      "domain": "bazi",
+      "title": "十神基础角色",
+      "summary": "说明十神如何由日主与其他干支关系派生，以及如何把十神读成功能角色而非命运标签。",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "status": "active",
+      "sourcePath": "knowledge/bazi/themes/ten-gods-basics.md",
+      "sourceRefs": [
+        "子平真诠",
+        "滴天髓"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "topicId": "bazi.timing-phase-judgment",
+      "version": "29dd71b0da14a76c",
+      "domain": "bazi",
+      "title": "阶段与时机判断",
+      "summary": "说明如何在命盘结构基础上讨论当下阶段与近中期节奏，避免无依据的应期断言。",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "status": "active",
+      "sourcePath": "knowledge/bazi/themes/timing-phase-judgment.md",
+      "sourceRefs": [
+        "滴天髓",
+        "子平真诠"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "topicId": "bazi.useful-god-direction",
+      "version": "1228189ea0db86ad",
+      "domain": "bazi",
+      "title": "用神与喜忌方向",
+      "summary": "说明在日主强弱与五行结构之后，如何收敛到可执行的喜用方向，并防止空泛开运建议。",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "status": "active",
+      "sourcePath": "knowledge/bazi/themes/useful-god-direction.md",
+      "sourceRefs": [
+        "滴天髓",
+        "神峰通考"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.shenfengtongkao",
+          "editionId": "edition.shenfengtongkao.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "topicId": "liuyao.moving-day-relations",
+      "version": "50c34bafa777f845",
+      "domain": "liuyao",
+      "title": "动变与日月生克",
+      "summary": "说明动爻与日辰、变爻回头生克如何作为确定性事实进入解释。",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "status": "active",
+      "sourcePath": "knowledge/liuyao/themes/moving-day-relations.md",
+      "sourceRefs": [
+        "增删卜易"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zengshanbuyi",
+          "editionId": "edition.zengshanbuyi.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "topicId": "liuyao.six-relations-spirits",
+      "version": "3e3114969e36d125",
+      "domain": "liuyao",
+      "title": "六亲六神读法",
+      "summary": "说明六亲如何由日辰地支推导，以及六神如何按日干排布并辅助情绪/气氛解释。",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "status": "active",
+      "sourcePath": "knowledge/liuyao/themes/six-relations-spirits.md",
+      "sourceRefs": [
+        "卜筮正宗"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.bushizhengzong",
+          "editionId": "edition.bushizhengzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "topicId": "liuyao.world-response-use-god",
+      "version": "ef0f476e1c977773",
+      "domain": "liuyao",
+      "title": "世应与用神",
+      "summary": "说明世应如何定位主动/对位力量、用神如何按事项类别选取，以及世应六冲/六合/六害/相刑、空亡、月破、日破、化进/化退、日害、月害、日刑、月刑、三合与日/月半合的白话边界。",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "status": "active",
+      "sourcePath": "knowledge/liuyao/themes/world-response-use-god.md",
+      "sourceRefs": [
+        "增删卜易",
+        "卜筮正宗"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zengshanbuyi",
+          "editionId": "edition.zengshanbuyi.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.bushizhengzong",
+          "editionId": "edition.bushizhengzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "topicId": "liuyao.yingqi-window",
+      "version": "a159d879a7644f3e",
+      "domain": "liuyao",
+      "title": "应期观察窗口",
+      "summary": "说明 yingQi 只提供 7/30/90 天观察窗口，不是精确日期引擎或每日运势。",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "status": "active",
+      "sourcePath": "knowledge/liuyao/themes/yingqi-window.md",
+      "sourceRefs": [
+        "增删卜易"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zengshanbuyi",
+          "editionId": "edition.zengshanbuyi.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "topicId": "qimen.action-window",
+      "version": "1d11986310ae053b",
+      "domain": "qimen",
+      "title": "奇门行动窗口",
+      "summary": "说明如何把门象与落宫转成可执行的行动顺序与观察窗口，而非每日运势。",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "status": "active",
+      "sourcePath": "knowledge/qimen/themes/action-window.md",
+      "sourceRefs": [
+        "奇门遁甲统宗"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-tongzong",
+          "editionId": "edition.qimendunjia-tongzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "topicId": "qimen.duty-and-useful-palace",
+      "version": "0c807d200a3c3c50",
+      "domain": "qimen",
+      "title": "值符值使与用神宫",
+      "summary": "说明值符、值使落宫与用神宫启发式如何约束奇门解释重心。",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "status": "active",
+      "sourcePath": "knowledge/qimen/themes/duty-and-useful-palace.md",
+      "sourceRefs": [
+        "奇门遁甲统宗"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-tongzong",
+          "editionId": "edition.qimendunjia-tongzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "topicId": "qimen.escape-bureau",
+      "version": "2da2068ace4dfb6c",
+      "domain": "qimen",
+      "title": "阴阳遁与局数",
+      "summary": "说明阴阳遁判定与局数如何约束盘面解释，避免脱离程序局数空谈吉凶。",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "status": "active",
+      "sourcePath": "knowledge/qimen/themes/escape-bureau.md",
+      "sourceRefs": [
+        "奇门遁甲统宗"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-tongzong",
+          "editionId": "edition.qimendunjia-tongzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "topicId": "qimen.palace-fly-reading",
+      "version": "187c782547e9af12",
+      "domain": "qimen",
+      "title": "飞宫盘面读法",
+      "summary": "说明转盘飞宫后地盘、天盘、九星、八门、八神的读取顺序，以及伏吟/反吟/门迫/星迫/空亡、击刑与入墓的白话边界。",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "status": "active",
+      "sourcePath": "knowledge/qimen/themes/palace-fly-reading.md",
+      "sourceRefs": [
+        "奇门遁甲秘籍大全"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-miji",
+          "editionId": "edition.qimendunjia-miji.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "topicId": "zhougong.dream-core-signals",
+      "version": "270a88e7fc59a4d5",
+      "domain": "zhougong",
+      "title": "梦象核心读法",
+      "summary": "说明解梦应先抓核心意象与情绪主线，再映射现实压力，而不是堆砌吉凶标签或预言式断言。",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "status": "active",
+      "sourcePath": "knowledge/zhougong/themes/dream-core-signals.md",
+      "sourceRefs": [
+        "周公解梦"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zhougongjiemeng",
+          "editionId": "edition.zhougongjiemeng.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "topicId": "palmistry.main-lines-pressure",
+      "version": "a2fa6a51c41f9f15",
+      "domain": "palmistry",
+      "title": "主线与压力纹",
+      "summary": "说明手相解释应围绕主线变化与压力杂纹，转化为节奏与边界建议，禁止医疗诊断与命定恐吓。",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "status": "active",
+      "sourcePath": "knowledge/palmistry/themes/main-lines-pressure.md",
+      "sourceRefs": [
+        "麻衣神相"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.mayishenxiang",
+          "editionId": "edition.mayishenxiang.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "topicId": "ziwei.time-school-policy",
+      "version": "a236cfaef1d1865f",
+      "domain": "ziwei",
+      "title": "紫微时间与流派政策",
+      "summary": "约束紫微排盘中的民用时间、太阳时、闰月和子初换日选择，要求每项政策显式可追溯。",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "status": "active",
+      "sourcePath": "knowledge/ziwei/themes/time-school-policy.md",
+      "sourceRefs": [
+        "易命方法质量手册"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.yiming-method-quality-handbook",
+          "editionId": "edition.yiming-method-quality-handbook.2026-08",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "topicId": "astrology.ephemeris-boundary",
+      "version": "5ac794e6d1b230bc",
+      "domain": "astrology",
+      "title": "占星历书与边界政策",
+      "summary": "约束占星矩阵必须使用版本化天文历书、明确坐标系与时区，并在边界附近表达不确定性。",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "status": "active",
+      "sourcePath": "knowledge/astrology/themes/ephemeris-boundary.md",
+      "sourceRefs": [
+        "易命方法质量手册"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.yiming-method-quality-handbook",
+          "editionId": "edition.yiming-method-quality-handbook.2026-08",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "topicId": "human-design.bodygraph-boundary",
+      "version": "5178cb20c8a93dbf",
+      "domain": "human-design",
+      "title": "人类图结构候选边界",
+      "summary": "约束出生与设计激活、通道、中心、类型和权威必须由版本化规则确定性推导，并受版权与验证门控制。",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "status": "active",
+      "sourcePath": "knowledge/human-design/themes/bodygraph-boundary.md",
+      "sourceRefs": [
+        "易命方法质量手册"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.yiming-method-quality-handbook",
+          "editionId": "edition.yiming-method-quality-handbook.2026-08",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "id": "passage.bazi.day-master-strength.what-it-is",
+      "topicId": "bazi.day-master-strength",
+      "section": "What It Is",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "bazi.day-master-strength.what-it-is",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "04d0bd39dee00326aa33d86c",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.bazi.day-master-strength.why-it-matters",
+      "topicId": "bazi.day-master-strength",
+      "section": "Why It Matters",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "bazi.day-master-strength.why-it-matters",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "7af1313c0c0c13d71f8cb9d9",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.bazi.day-master-strength.signals",
+      "topicId": "bazi.day-master-strength",
+      "section": "Signals",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "bazi.day-master-strength.signals",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "2ff8e5ec6aa2b4252221d7b9",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.bazi.day-master-strength.interpretation-rules",
+      "topicId": "bazi.day-master-strength",
+      "section": "Interpretation Rules",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "bazi.day-master-strength.interpretation-rules",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "7f54e63e2b6a9efdd3ef660b",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.bazi.day-master-strength.common-misreadings",
+      "topicId": "bazi.day-master-strength",
+      "section": "Common Misreadings",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "bazi.day-master-strength.common-misreadings",
+      "applicability": "program-facts-only",
+      "conflictNotes": "本节记录常见误读，不代表原典冲突观点。",
+      "contentHash": "c2a88243c9bd3e863788f9dc",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.bazi.day-master-strength.output-guidance",
+      "topicId": "bazi.day-master-strength",
+      "section": "Output Guidance",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "bazi.day-master-strength.output-guidance",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "8527aa7ff34f48b402a43758",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.bazi.five-elements-balance.what-it-is",
+      "topicId": "bazi.five-elements-balance",
+      "section": "What It Is",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "bazi.five-elements-balance.what-it-is",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "209fe85ed0e02977e6686678",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.qiongtongbaojian",
+          "editionId": "edition.qiongtongbaojian.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.bazi.five-elements-balance.why-it-matters",
+      "topicId": "bazi.five-elements-balance",
+      "section": "Why It Matters",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "bazi.five-elements-balance.why-it-matters",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "579a3e50643d6639c9a25e06",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.qiongtongbaojian",
+          "editionId": "edition.qiongtongbaojian.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.bazi.five-elements-balance.signals",
+      "topicId": "bazi.five-elements-balance",
+      "section": "Signals",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "bazi.five-elements-balance.signals",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "22c4730350046d16f863a64e",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.qiongtongbaojian",
+          "editionId": "edition.qiongtongbaojian.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.bazi.five-elements-balance.interpretation-rules",
+      "topicId": "bazi.five-elements-balance",
+      "section": "Interpretation Rules",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "bazi.five-elements-balance.interpretation-rules",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "19a0de885ee368fea9f20a98",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.qiongtongbaojian",
+          "editionId": "edition.qiongtongbaojian.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.bazi.five-elements-balance.common-misreadings",
+      "topicId": "bazi.five-elements-balance",
+      "section": "Common Misreadings",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "bazi.five-elements-balance.common-misreadings",
+      "applicability": "program-facts-only",
+      "conflictNotes": "本节记录常见误读，不代表原典冲突观点。",
+      "contentHash": "828dac36114cb9a26dadb299",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.qiongtongbaojian",
+          "editionId": "edition.qiongtongbaojian.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.bazi.five-elements-balance.output-guidance",
+      "topicId": "bazi.five-elements-balance",
+      "section": "Output Guidance",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "bazi.five-elements-balance.output-guidance",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "051b736823680c8811bdc591",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.qiongtongbaojian",
+          "editionId": "edition.qiongtongbaojian.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.bazi.hidden-stems-roots.what-it-is",
+      "topicId": "bazi.hidden-stems-roots",
+      "section": "What It Is",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "bazi.hidden-stems-roots.what-it-is",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "2d0a25c022928e31e15fad16",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.bazi.hidden-stems-roots.why-it-matters",
+      "topicId": "bazi.hidden-stems-roots",
+      "section": "Why It Matters",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "bazi.hidden-stems-roots.why-it-matters",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "e20e839293f1c2d0d6990d25",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.bazi.hidden-stems-roots.signals",
+      "topicId": "bazi.hidden-stems-roots",
+      "section": "Signals",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "bazi.hidden-stems-roots.signals",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "0e7175d89ea7d486980b0598",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.bazi.hidden-stems-roots.interpretation-rules",
+      "topicId": "bazi.hidden-stems-roots",
+      "section": "Interpretation Rules",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "bazi.hidden-stems-roots.interpretation-rules",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "273c14b4c31ced3bdce61a9b",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.bazi.hidden-stems-roots.common-misreadings",
+      "topicId": "bazi.hidden-stems-roots",
+      "section": "Common Misreadings",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "bazi.hidden-stems-roots.common-misreadings",
+      "applicability": "program-facts-only",
+      "conflictNotes": "本节记录常见误读，不代表原典冲突观点。",
+      "contentHash": "f6a3e2eaa1e399bb9d758dfd",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.bazi.hidden-stems-roots.output-guidance",
+      "topicId": "bazi.hidden-stems-roots",
+      "section": "Output Guidance",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "bazi.hidden-stems-roots.output-guidance",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "8a4c9b481df815ebdb9e15a9",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.bazi.ten-gods-basics.what-it-is",
+      "topicId": "bazi.ten-gods-basics",
+      "section": "What It Is",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "bazi.ten-gods-basics.what-it-is",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "0ff26389ee42810fd3a35e46",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.bazi.ten-gods-basics.why-it-matters",
+      "topicId": "bazi.ten-gods-basics",
+      "section": "Why It Matters",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "bazi.ten-gods-basics.why-it-matters",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "536d0d52d7180b2ab2b33e03",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.bazi.ten-gods-basics.signals",
+      "topicId": "bazi.ten-gods-basics",
+      "section": "Signals",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "bazi.ten-gods-basics.signals",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "bc764cd18ac486b9104c6602",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.bazi.ten-gods-basics.interpretation-rules",
+      "topicId": "bazi.ten-gods-basics",
+      "section": "Interpretation Rules",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "bazi.ten-gods-basics.interpretation-rules",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "f0f0a98819b9e5a55ad2a1c8",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.bazi.ten-gods-basics.common-misreadings",
+      "topicId": "bazi.ten-gods-basics",
+      "section": "Common Misreadings",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "bazi.ten-gods-basics.common-misreadings",
+      "applicability": "program-facts-only",
+      "conflictNotes": "本节记录常见误读，不代表原典冲突观点。",
+      "contentHash": "9fc6e5cf147c30eb9520a5e5",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.bazi.ten-gods-basics.output-guidance",
+      "topicId": "bazi.ten-gods-basics",
+      "section": "Output Guidance",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "bazi.ten-gods-basics.output-guidance",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "b3efa39a8bea3a8bb861e9d7",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.bazi.timing-phase-judgment.what-it-is",
+      "topicId": "bazi.timing-phase-judgment",
+      "section": "What It Is",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "bazi.timing-phase-judgment.what-it-is",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "de3a0f0d8c2916f6b01a118a",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.bazi.timing-phase-judgment.why-it-matters",
+      "topicId": "bazi.timing-phase-judgment",
+      "section": "Why It Matters",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "bazi.timing-phase-judgment.why-it-matters",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "b2b756601c7bdd4ddfcf88ab",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.bazi.timing-phase-judgment.signals",
+      "topicId": "bazi.timing-phase-judgment",
+      "section": "Signals",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "bazi.timing-phase-judgment.signals",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "96b579ae1f1c6bfcfaaacda0",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.bazi.timing-phase-judgment.interpretation-rules",
+      "topicId": "bazi.timing-phase-judgment",
+      "section": "Interpretation Rules",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "bazi.timing-phase-judgment.interpretation-rules",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "384ccb8de9b42f0d95908cb5",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.bazi.timing-phase-judgment.common-misreadings",
+      "topicId": "bazi.timing-phase-judgment",
+      "section": "Common Misreadings",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "bazi.timing-phase-judgment.common-misreadings",
+      "applicability": "program-facts-only",
+      "conflictNotes": "本节记录常见误读，不代表原典冲突观点。",
+      "contentHash": "2432a2f3341d75005fd6763c",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.bazi.timing-phase-judgment.output-guidance",
+      "topicId": "bazi.timing-phase-judgment",
+      "section": "Output Guidance",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "bazi.timing-phase-judgment.output-guidance",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "2b5a8d989a09dd98061daf70",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.bazi.useful-god-direction.what-it-is",
+      "topicId": "bazi.useful-god-direction",
+      "section": "What It Is",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "bazi.useful-god-direction.what-it-is",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "d9eaae361a4e96f60f4fa31c",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.shenfengtongkao",
+          "editionId": "edition.shenfengtongkao.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.bazi.useful-god-direction.why-it-matters",
+      "topicId": "bazi.useful-god-direction",
+      "section": "Why It Matters",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "bazi.useful-god-direction.why-it-matters",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "8216cbf9d837ab3ca42e4933",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.shenfengtongkao",
+          "editionId": "edition.shenfengtongkao.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.bazi.useful-god-direction.signals",
+      "topicId": "bazi.useful-god-direction",
+      "section": "Signals",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "bazi.useful-god-direction.signals",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "309e089794000cf14cd59434",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.shenfengtongkao",
+          "editionId": "edition.shenfengtongkao.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.bazi.useful-god-direction.interpretation-rules",
+      "topicId": "bazi.useful-god-direction",
+      "section": "Interpretation Rules",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "bazi.useful-god-direction.interpretation-rules",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "0d7e64511d2ee30eedb66c75",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.shenfengtongkao",
+          "editionId": "edition.shenfengtongkao.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.bazi.useful-god-direction.common-misreadings",
+      "topicId": "bazi.useful-god-direction",
+      "section": "Common Misreadings",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "bazi.useful-god-direction.common-misreadings",
+      "applicability": "program-facts-only",
+      "conflictNotes": "本节记录常见误读，不代表原典冲突观点。",
+      "contentHash": "60681ce4964fcb76792e88be",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.shenfengtongkao",
+          "editionId": "edition.shenfengtongkao.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.bazi.useful-god-direction.output-guidance",
+      "topicId": "bazi.useful-god-direction",
+      "section": "Output Guidance",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "bazi.useful-god-direction.output-guidance",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "d1a40a2cffb1053398aa949f",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.shenfengtongkao",
+          "editionId": "edition.shenfengtongkao.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.liuyao.moving-day-relations.what-it-is",
+      "topicId": "liuyao.moving-day-relations",
+      "section": "What It Is",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "liuyao.moving-day-relations.what-it-is",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "97d0ac92018abfe5515eda77",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zengshanbuyi",
+          "editionId": "edition.zengshanbuyi.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.liuyao.moving-day-relations.why-it-matters",
+      "topicId": "liuyao.moving-day-relations",
+      "section": "Why It Matters",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "liuyao.moving-day-relations.why-it-matters",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "fc0800fb1e70ce91deaf06fe",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zengshanbuyi",
+          "editionId": "edition.zengshanbuyi.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.liuyao.moving-day-relations.signals",
+      "topicId": "liuyao.moving-day-relations",
+      "section": "Signals",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "liuyao.moving-day-relations.signals",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "24271ee677aa360007f33146",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zengshanbuyi",
+          "editionId": "edition.zengshanbuyi.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.liuyao.moving-day-relations.interpretation-rules",
+      "topicId": "liuyao.moving-day-relations",
+      "section": "Interpretation Rules",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "liuyao.moving-day-relations.interpretation-rules",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "5e6fc3ce284c62d52a8ed3c3",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zengshanbuyi",
+          "editionId": "edition.zengshanbuyi.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.liuyao.moving-day-relations.common-misreadings",
+      "topicId": "liuyao.moving-day-relations",
+      "section": "Common Misreadings",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "liuyao.moving-day-relations.common-misreadings",
+      "applicability": "program-facts-only",
+      "conflictNotes": "本节记录常见误读，不代表原典冲突观点。",
+      "contentHash": "5cf781fadd93c0b371724b18",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zengshanbuyi",
+          "editionId": "edition.zengshanbuyi.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.liuyao.moving-day-relations.output-guidance",
+      "topicId": "liuyao.moving-day-relations",
+      "section": "Output Guidance",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "liuyao.moving-day-relations.output-guidance",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "c0474865236a0b283e17c4be",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zengshanbuyi",
+          "editionId": "edition.zengshanbuyi.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.liuyao.six-relations-spirits.what-it-is",
+      "topicId": "liuyao.six-relations-spirits",
+      "section": "What It Is",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "liuyao.six-relations-spirits.what-it-is",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "abf50ca550012a181560183a",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.bushizhengzong",
+          "editionId": "edition.bushizhengzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.liuyao.six-relations-spirits.why-it-matters",
+      "topicId": "liuyao.six-relations-spirits",
+      "section": "Why It Matters",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "liuyao.six-relations-spirits.why-it-matters",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "ac55ab3751f610e442e0fa87",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.bushizhengzong",
+          "editionId": "edition.bushizhengzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.liuyao.six-relations-spirits.signals",
+      "topicId": "liuyao.six-relations-spirits",
+      "section": "Signals",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "liuyao.six-relations-spirits.signals",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "7543ee6a2fed7f20dcbcf561",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.bushizhengzong",
+          "editionId": "edition.bushizhengzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.liuyao.six-relations-spirits.interpretation-rules",
+      "topicId": "liuyao.six-relations-spirits",
+      "section": "Interpretation Rules",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "liuyao.six-relations-spirits.interpretation-rules",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "9c059ea08af9e732823edb14",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.bushizhengzong",
+          "editionId": "edition.bushizhengzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.liuyao.six-relations-spirits.common-misreadings",
+      "topicId": "liuyao.six-relations-spirits",
+      "section": "Common Misreadings",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "liuyao.six-relations-spirits.common-misreadings",
+      "applicability": "program-facts-only",
+      "conflictNotes": "本节记录常见误读，不代表原典冲突观点。",
+      "contentHash": "2d7ee1d17dc1da172b27b337",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.bushizhengzong",
+          "editionId": "edition.bushizhengzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.liuyao.six-relations-spirits.output-guidance",
+      "topicId": "liuyao.six-relations-spirits",
+      "section": "Output Guidance",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "liuyao.six-relations-spirits.output-guidance",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "c4b5ec91ac83c8e654b50d91",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.bushizhengzong",
+          "editionId": "edition.bushizhengzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.liuyao.world-response-use-god.what-it-is",
+      "topicId": "liuyao.world-response-use-god",
+      "section": "What It Is",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "liuyao.world-response-use-god.what-it-is",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "eb4ced47e1ee684b1b76fc4d",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zengshanbuyi",
+          "editionId": "edition.zengshanbuyi.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.bushizhengzong",
+          "editionId": "edition.bushizhengzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.liuyao.world-response-use-god.why-it-matters",
+      "topicId": "liuyao.world-response-use-god",
+      "section": "Why It Matters",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "liuyao.world-response-use-god.why-it-matters",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "e953cd5c56e4bd3251966f7d",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zengshanbuyi",
+          "editionId": "edition.zengshanbuyi.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.bushizhengzong",
+          "editionId": "edition.bushizhengzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.liuyao.world-response-use-god.signals",
+      "topicId": "liuyao.world-response-use-god",
+      "section": "Signals",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "liuyao.world-response-use-god.signals",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "13a4d76aa4c7192827df4d4f",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zengshanbuyi",
+          "editionId": "edition.zengshanbuyi.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.bushizhengzong",
+          "editionId": "edition.bushizhengzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.liuyao.world-response-use-god.interpretation-rules",
+      "topicId": "liuyao.world-response-use-god",
+      "section": "Interpretation Rules",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "liuyao.world-response-use-god.interpretation-rules",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "4b1ccc308c123b4610501657",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zengshanbuyi",
+          "editionId": "edition.zengshanbuyi.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.bushizhengzong",
+          "editionId": "edition.bushizhengzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.liuyao.world-response-use-god.common-misreadings",
+      "topicId": "liuyao.world-response-use-god",
+      "section": "Common Misreadings",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "liuyao.world-response-use-god.common-misreadings",
+      "applicability": "program-facts-only",
+      "conflictNotes": "本节记录常见误读，不代表原典冲突观点。",
+      "contentHash": "e67e38220423a4a857c7c769",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zengshanbuyi",
+          "editionId": "edition.zengshanbuyi.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.bushizhengzong",
+          "editionId": "edition.bushizhengzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.liuyao.world-response-use-god.output-guidance",
+      "topicId": "liuyao.world-response-use-god",
+      "section": "Output Guidance",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "liuyao.world-response-use-god.output-guidance",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "f744ead20ded5de10a04f1a2",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zengshanbuyi",
+          "editionId": "edition.zengshanbuyi.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.bushizhengzong",
+          "editionId": "edition.bushizhengzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.liuyao.yingqi-window.what-it-is",
+      "topicId": "liuyao.yingqi-window",
+      "section": "What It Is",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "liuyao.yingqi-window.what-it-is",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "26fb5ef4e515a74a30eb2920",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zengshanbuyi",
+          "editionId": "edition.zengshanbuyi.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.liuyao.yingqi-window.why-it-matters",
+      "topicId": "liuyao.yingqi-window",
+      "section": "Why It Matters",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "liuyao.yingqi-window.why-it-matters",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "0d4014ca18831fc442044da7",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zengshanbuyi",
+          "editionId": "edition.zengshanbuyi.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.liuyao.yingqi-window.signals",
+      "topicId": "liuyao.yingqi-window",
+      "section": "Signals",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "liuyao.yingqi-window.signals",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "50634592cd53f2f07729ac9a",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zengshanbuyi",
+          "editionId": "edition.zengshanbuyi.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.liuyao.yingqi-window.interpretation-rules",
+      "topicId": "liuyao.yingqi-window",
+      "section": "Interpretation Rules",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "liuyao.yingqi-window.interpretation-rules",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "ffdeee05a5f6fa5d034b7eb8",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zengshanbuyi",
+          "editionId": "edition.zengshanbuyi.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.liuyao.yingqi-window.common-misreadings",
+      "topicId": "liuyao.yingqi-window",
+      "section": "Common Misreadings",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "liuyao.yingqi-window.common-misreadings",
+      "applicability": "program-facts-only",
+      "conflictNotes": "本节记录常见误读，不代表原典冲突观点。",
+      "contentHash": "11857ec8fa43add4f9834269",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zengshanbuyi",
+          "editionId": "edition.zengshanbuyi.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.liuyao.yingqi-window.output-guidance",
+      "topicId": "liuyao.yingqi-window",
+      "section": "Output Guidance",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "liuyao.yingqi-window.output-guidance",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "072e6ea1371ddde895e0ee69",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zengshanbuyi",
+          "editionId": "edition.zengshanbuyi.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.qimen.action-window.what-it-is",
+      "topicId": "qimen.action-window",
+      "section": "What It Is",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "qimen.action-window.what-it-is",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "0d73e3963121713b944ef2f4",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-tongzong",
+          "editionId": "edition.qimendunjia-tongzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.qimen.action-window.why-it-matters",
+      "topicId": "qimen.action-window",
+      "section": "Why It Matters",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "qimen.action-window.why-it-matters",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "7ac5c86cefa0d9616a3c6629",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-tongzong",
+          "editionId": "edition.qimendunjia-tongzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.qimen.action-window.signals",
+      "topicId": "qimen.action-window",
+      "section": "Signals",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "qimen.action-window.signals",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "1b81bc580f1f955ee8337a3e",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-tongzong",
+          "editionId": "edition.qimendunjia-tongzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.qimen.action-window.interpretation-rules",
+      "topicId": "qimen.action-window",
+      "section": "Interpretation Rules",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "qimen.action-window.interpretation-rules",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "1234392e2fae1d3f9e934f4b",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-tongzong",
+          "editionId": "edition.qimendunjia-tongzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.qimen.action-window.common-misreadings",
+      "topicId": "qimen.action-window",
+      "section": "Common Misreadings",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "qimen.action-window.common-misreadings",
+      "applicability": "program-facts-only",
+      "conflictNotes": "本节记录常见误读，不代表原典冲突观点。",
+      "contentHash": "c01175d830a1cbd69e4f74b0",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-tongzong",
+          "editionId": "edition.qimendunjia-tongzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.qimen.action-window.output-guidance",
+      "topicId": "qimen.action-window",
+      "section": "Output Guidance",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "qimen.action-window.output-guidance",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "5fcf6587b52b70f1a4e08ce4",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-tongzong",
+          "editionId": "edition.qimendunjia-tongzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.qimen.duty-and-useful-palace.what-it-is",
+      "topicId": "qimen.duty-and-useful-palace",
+      "section": "What It Is",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "qimen.duty-and-useful-palace.what-it-is",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "1bf8e63c3ba67823f162bfe7",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-tongzong",
+          "editionId": "edition.qimendunjia-tongzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.qimen.duty-and-useful-palace.why-it-matters",
+      "topicId": "qimen.duty-and-useful-palace",
+      "section": "Why It Matters",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "qimen.duty-and-useful-palace.why-it-matters",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "0e2453e43a555c333f96825a",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-tongzong",
+          "editionId": "edition.qimendunjia-tongzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.qimen.duty-and-useful-palace.signals",
+      "topicId": "qimen.duty-and-useful-palace",
+      "section": "Signals",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "qimen.duty-and-useful-palace.signals",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "b68df36ceee40295afee2dd2",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-tongzong",
+          "editionId": "edition.qimendunjia-tongzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.qimen.duty-and-useful-palace.interpretation-rules",
+      "topicId": "qimen.duty-and-useful-palace",
+      "section": "Interpretation Rules",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "qimen.duty-and-useful-palace.interpretation-rules",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "60aa8b4c21378fe05d563752",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-tongzong",
+          "editionId": "edition.qimendunjia-tongzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.qimen.duty-and-useful-palace.common-misreadings",
+      "topicId": "qimen.duty-and-useful-palace",
+      "section": "Common Misreadings",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "qimen.duty-and-useful-palace.common-misreadings",
+      "applicability": "program-facts-only",
+      "conflictNotes": "本节记录常见误读，不代表原典冲突观点。",
+      "contentHash": "17350a7bac1f127f35b4fc7f",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-tongzong",
+          "editionId": "edition.qimendunjia-tongzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.qimen.duty-and-useful-palace.output-guidance",
+      "topicId": "qimen.duty-and-useful-palace",
+      "section": "Output Guidance",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "qimen.duty-and-useful-palace.output-guidance",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "8352a30a73097e83a908c5cc",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-tongzong",
+          "editionId": "edition.qimendunjia-tongzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.qimen.escape-bureau.what-it-is",
+      "topicId": "qimen.escape-bureau",
+      "section": "What It Is",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "qimen.escape-bureau.what-it-is",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "8f511eb25c7fdc33d9fd2356",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-tongzong",
+          "editionId": "edition.qimendunjia-tongzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.qimen.escape-bureau.why-it-matters",
+      "topicId": "qimen.escape-bureau",
+      "section": "Why It Matters",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "qimen.escape-bureau.why-it-matters",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "c09a2e540fc5a3a1ec17c1ef",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-tongzong",
+          "editionId": "edition.qimendunjia-tongzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.qimen.escape-bureau.signals",
+      "topicId": "qimen.escape-bureau",
+      "section": "Signals",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "qimen.escape-bureau.signals",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "d2e5a36f6ce6e5d604020da2",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-tongzong",
+          "editionId": "edition.qimendunjia-tongzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.qimen.escape-bureau.interpretation-rules",
+      "topicId": "qimen.escape-bureau",
+      "section": "Interpretation Rules",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "qimen.escape-bureau.interpretation-rules",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "39d26885c354ef9151b572ef",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-tongzong",
+          "editionId": "edition.qimendunjia-tongzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.qimen.escape-bureau.common-misreadings",
+      "topicId": "qimen.escape-bureau",
+      "section": "Common Misreadings",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "qimen.escape-bureau.common-misreadings",
+      "applicability": "program-facts-only",
+      "conflictNotes": "本节记录常见误读，不代表原典冲突观点。",
+      "contentHash": "a829733eab72243c4a14c400",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-tongzong",
+          "editionId": "edition.qimendunjia-tongzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.qimen.escape-bureau.output-guidance",
+      "topicId": "qimen.escape-bureau",
+      "section": "Output Guidance",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "qimen.escape-bureau.output-guidance",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "333640ed81587509db233997",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-tongzong",
+          "editionId": "edition.qimendunjia-tongzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.qimen.palace-fly-reading.what-it-is",
+      "topicId": "qimen.palace-fly-reading",
+      "section": "What It Is",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "qimen.palace-fly-reading.what-it-is",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "01a34d1e78f7cc4624a18221",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-miji",
+          "editionId": "edition.qimendunjia-miji.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.qimen.palace-fly-reading.why-it-matters",
+      "topicId": "qimen.palace-fly-reading",
+      "section": "Why It Matters",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "qimen.palace-fly-reading.why-it-matters",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "b85c07c8c6c225fd324a67f3",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-miji",
+          "editionId": "edition.qimendunjia-miji.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.qimen.palace-fly-reading.signals",
+      "topicId": "qimen.palace-fly-reading",
+      "section": "Signals",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "qimen.palace-fly-reading.signals",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "b43b062644267aa68910f298",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-miji",
+          "editionId": "edition.qimendunjia-miji.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.qimen.palace-fly-reading.interpretation-rules",
+      "topicId": "qimen.palace-fly-reading",
+      "section": "Interpretation Rules",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "qimen.palace-fly-reading.interpretation-rules",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "8b193c424f8e56a1ccf44ab5",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-miji",
+          "editionId": "edition.qimendunjia-miji.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.qimen.palace-fly-reading.common-misreadings",
+      "topicId": "qimen.palace-fly-reading",
+      "section": "Common Misreadings",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "qimen.palace-fly-reading.common-misreadings",
+      "applicability": "program-facts-only",
+      "conflictNotes": "本节记录常见误读，不代表原典冲突观点。",
+      "contentHash": "b9afdc73eac195449b13c730",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-miji",
+          "editionId": "edition.qimendunjia-miji.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.qimen.palace-fly-reading.output-guidance",
+      "topicId": "qimen.palace-fly-reading",
+      "section": "Output Guidance",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "qimen.palace-fly-reading.output-guidance",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "9023ee483dee96ae35441395",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-miji",
+          "editionId": "edition.qimendunjia-miji.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.zhougong.dream-core-signals.what-it-is",
+      "topicId": "zhougong.dream-core-signals",
+      "section": "What It Is",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "zhougong.dream-core-signals.what-it-is",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "5f270958eb5f066c6123f170",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zhougongjiemeng",
+          "editionId": "edition.zhougongjiemeng.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.zhougong.dream-core-signals.why-it-matters",
+      "topicId": "zhougong.dream-core-signals",
+      "section": "Why It Matters",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "zhougong.dream-core-signals.why-it-matters",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "ff886768c7a46fb4a7304b20",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zhougongjiemeng",
+          "editionId": "edition.zhougongjiemeng.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.zhougong.dream-core-signals.signals",
+      "topicId": "zhougong.dream-core-signals",
+      "section": "Signals",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "zhougong.dream-core-signals.signals",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "25ca34e0cfac9bdbac15687c",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zhougongjiemeng",
+          "editionId": "edition.zhougongjiemeng.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.zhougong.dream-core-signals.interpretation-rules",
+      "topicId": "zhougong.dream-core-signals",
+      "section": "Interpretation Rules",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "zhougong.dream-core-signals.interpretation-rules",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "125cc207eac1a8ce77086608",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zhougongjiemeng",
+          "editionId": "edition.zhougongjiemeng.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.zhougong.dream-core-signals.common-misreadings",
+      "topicId": "zhougong.dream-core-signals",
+      "section": "Common Misreadings",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "zhougong.dream-core-signals.common-misreadings",
+      "applicability": "program-facts-only",
+      "conflictNotes": "本节记录常见误读，不代表原典冲突观点。",
+      "contentHash": "e931df3acaa3ab7a337130a2",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zhougongjiemeng",
+          "editionId": "edition.zhougongjiemeng.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.zhougong.dream-core-signals.output-guidance",
+      "topicId": "zhougong.dream-core-signals",
+      "section": "Output Guidance",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "zhougong.dream-core-signals.output-guidance",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "a2b3709135f4293a1d7296a3",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zhougongjiemeng",
+          "editionId": "edition.zhougongjiemeng.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.palmistry.main-lines-pressure.what-it-is",
+      "topicId": "palmistry.main-lines-pressure",
+      "section": "What It Is",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "palmistry.main-lines-pressure.what-it-is",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "d07983ec9d109094ab2c72d3",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.mayishenxiang",
+          "editionId": "edition.mayishenxiang.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.palmistry.main-lines-pressure.why-it-matters",
+      "topicId": "palmistry.main-lines-pressure",
+      "section": "Why It Matters",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "palmistry.main-lines-pressure.why-it-matters",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "aab289b06b50862825230e0e",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.mayishenxiang",
+          "editionId": "edition.mayishenxiang.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.palmistry.main-lines-pressure.signals",
+      "topicId": "palmistry.main-lines-pressure",
+      "section": "Signals",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "palmistry.main-lines-pressure.signals",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "2e4437721811b9554d93ecdd",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.mayishenxiang",
+          "editionId": "edition.mayishenxiang.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.palmistry.main-lines-pressure.interpretation-rules",
+      "topicId": "palmistry.main-lines-pressure",
+      "section": "Interpretation Rules",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "palmistry.main-lines-pressure.interpretation-rules",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "ffad9cc19945577af2e42e05",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.mayishenxiang",
+          "editionId": "edition.mayishenxiang.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.palmistry.main-lines-pressure.common-misreadings",
+      "topicId": "palmistry.main-lines-pressure",
+      "section": "Common Misreadings",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "palmistry.main-lines-pressure.common-misreadings",
+      "applicability": "program-facts-only",
+      "conflictNotes": "本节记录常见误读，不代表原典冲突观点。",
+      "contentHash": "2ddb053ac198de0c43fe782d",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.mayishenxiang",
+          "editionId": "edition.mayishenxiang.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.palmistry.main-lines-pressure.output-guidance",
+      "topicId": "palmistry.main-lines-pressure",
+      "section": "Output Guidance",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "palmistry.main-lines-pressure.output-guidance",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "cae885e8aa627e24db7570cd",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.mayishenxiang",
+          "editionId": "edition.mayishenxiang.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.ziwei.time-school-policy.what-it-is",
+      "topicId": "ziwei.time-school-policy",
+      "section": "What It Is",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "ziwei.time-school-policy.what-it-is",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "ac5c00ca906f7d38cf16578b",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.yiming-method-quality-handbook",
+          "editionId": "edition.yiming-method-quality-handbook.2026-08",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.ziwei.time-school-policy.usage-boundary",
+      "topicId": "ziwei.time-school-policy",
+      "section": "Usage Boundary",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "ziwei.time-school-policy.usage-boundary",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "aa3f1c9b40240f835eef026b",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.yiming-method-quality-handbook",
+          "editionId": "edition.yiming-method-quality-handbook.2026-08",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.astrology.ephemeris-boundary.what-it-is",
+      "topicId": "astrology.ephemeris-boundary",
+      "section": "What It Is",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "astrology.ephemeris-boundary.what-it-is",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "f2e8a49ed45e5743eec327f6",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.yiming-method-quality-handbook",
+          "editionId": "edition.yiming-method-quality-handbook.2026-08",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.astrology.ephemeris-boundary.usage-boundary",
+      "topicId": "astrology.ephemeris-boundary",
+      "section": "Usage Boundary",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "astrology.ephemeris-boundary.usage-boundary",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "6ff32bfe05e1b980a605f20a",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.yiming-method-quality-handbook",
+          "editionId": "edition.yiming-method-quality-handbook.2026-08",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.human-design.bodygraph-boundary.what-it-is",
+      "topicId": "human-design.bodygraph-boundary",
+      "section": "What It Is",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "human-design.bodygraph-boundary.what-it-is",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "00fc6e6888e8bc30bad036a5",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.yiming-method-quality-handbook",
+          "editionId": "edition.yiming-method-quality-handbook.2026-08",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "passage.human-design.bodygraph-boundary.usage-boundary",
+      "topicId": "human-design.bodygraph-boundary",
+      "section": "Usage Boundary",
+      "contentLayer": "modern-explanation",
+      "originalText": null,
+      "normalizedText": null,
+      "translation": null,
+      "modernExplanationChunkId": "human-design.bodygraph-boundary.usage-boundary",
+      "applicability": "program-facts-only",
+      "conflictNotes": "",
+      "contentHash": "830c768907b34dd06dfd8cbb",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.yiming-method-quality-handbook",
+          "editionId": "edition.yiming-method-quality-handbook.2026-08",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "passageId": "yiming-method-quality-handbook.2026-08.time-policy.001",
+      "bookId": "book.yiming-method-quality-handbook",
+      "editionId": "edition.yiming-method-quality-handbook.2026-08",
+      "domain": "bazi",
+      "locator": {
+        "chapter": "时间政策",
+        "section": "民用时间与太阳时",
+        "paragraph": "1"
+      },
+      "originalText": "系统必须保留用户填写的出生地民用时间，并记录时区换算后的 UTC。真太阳时属于可比较的方法政策，不得静默覆盖民用时间。",
+      "normalizedText": "系统必须保留用户填写的出生地民用时间，并记录时区换算后的 UTC。真太阳时属于可比较的方法政策，不得静默覆盖民用时间。",
+      "translation": null,
+      "modernExplanation": "当不同流派采用不同时间政策时，应并列展示计算差异和边界影响，而不是把某一种政策包装成唯一事实。",
+      "topics": [
+        "时间政策",
+        "真太阳时",
+        "可审计计算"
+      ],
+      "licenseStatus": "proprietary-project",
+      "reviewStatus": "reviewed",
+      "contentHash": "bd3d1fe743f01ffc2181ab4e",
+      "version": "bd3d1fe743f01ffc",
+      "chunkIds": [
+        "book.yiming-method-quality-handbook.2026-08.time-policy.001.original",
+        "book.yiming-method-quality-handbook.2026-08.time-policy.001.modern-explanation"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.yiming-method-quality-handbook",
+          "editionId": "edition.yiming-method-quality-handbook.2026-08",
+          "relation": "quotation",
+          "locatorStatus": "verified",
+          "locator": {
+            "chapter": "时间政策",
+            "section": "民用时间与太阳时",
+            "paragraph": "1"
+          }
+        }
+      ],
+      "sourcePath": "knowledge/books/content/yiming-method-quality-handbook/2026-08/passages.jsonl"
+    }
+  ]
+}

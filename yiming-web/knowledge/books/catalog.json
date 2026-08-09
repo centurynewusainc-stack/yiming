@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 2,
+  "policyVersion": "destiny-knowledge-v2",
+  "books": [
+    { "id": "book.ditiansui", "title": "滴天髓", "domains": ["bazi"], "workStatus": "classical-reference", "reviewStatus": "reference_only" },
+    { "id": "book.zipingzhenquan", "title": "子平真诠", "domains": ["bazi"], "workStatus": "classical-reference", "reviewStatus": "reference_only" },
+    { "id": "book.qiongtongbaojian", "title": "穷通宝典", "domains": ["bazi"], "workStatus": "classical-reference", "reviewStatus": "reference_only" },
+    { "id": "book.shenfengtongkao", "title": "神峰通考", "domains": ["bazi"], "workStatus": "classical-reference", "reviewStatus": "reference_only" },
+    { "id": "book.zengshanbuyi", "title": "增删卜易", "domains": ["liuyao"], "workStatus": "classical-reference", "reviewStatus": "reference_only" },
+    { "id": "book.bushizhengzong", "title": "卜筮正宗", "domains": ["liuyao"], "workStatus": "classical-reference", "reviewStatus": "reference_only" },
+    { "id": "book.qimendunjia-tongzong", "title": "奇门遁甲统宗", "domains": ["qimen"], "workStatus": "classical-reference", "reviewStatus": "reference_only" },
+    { "id": "book.qimendunjia-miji", "title": "奇门遁甲秘籍大全", "domains": ["qimen"], "workStatus": "reference-title-unverified", "reviewStatus": "reference_only" },
+    { "id": "book.zhougongjiemeng", "title": "周公解梦", "domains": ["zhougong"], "workStatus": "reference-title-unverified", "reviewStatus": "reference_only" },
+    { "id": "book.mayishenxiang", "title": "麻衣神相", "domains": ["palmistry"], "workStatus": "classical-reference", "reviewStatus": "reference_only" },
+    { "id": "book.yiming-method-quality-handbook", "title": "易命方法质量手册", "domains": ["bazi", "liuyao", "qimen", "ziwei", "astrology", "human-design"], "workStatus": "project-handbook", "reviewStatus": "reviewed" }
+  ],
+  "editions": [
+    { "id": "edition.ditiansui.unverified", "bookId": "book.ditiansui", "label": "具体版本待核", "licenseStatus": "unverified", "ingestAllowed": false, "reviewStatus": "reference_only" },
+    { "id": "edition.zipingzhenquan.unverified", "bookId": "book.zipingzhenquan", "label": "具体版本待核", "licenseStatus": "unverified", "ingestAllowed": false, "reviewStatus": "reference_only" },
+    { "id": "edition.qiongtongbaojian.unverified", "bookId": "book.qiongtongbaojian", "label": "具体版本待核", "licenseStatus": "unverified", "ingestAllowed": false, "reviewStatus": "reference_only" },
+    { "id": "edition.shenfengtongkao.unverified", "bookId": "book.shenfengtongkao", "label": "具体版本待核", "licenseStatus": "unverified", "ingestAllowed": false, "reviewStatus": "reference_only" },
+    { "id": "edition.zengshanbuyi.unverified", "bookId": "book.zengshanbuyi", "label": "具体版本待核", "licenseStatus": "unverified", "ingestAllowed": false, "reviewStatus": "reference_only" },
+    { "id": "edition.bushizhengzong.unverified", "bookId": "book.bushizhengzong", "label": "具体版本待核", "licenseStatus": "unverified", "ingestAllowed": false, "reviewStatus": "reference_only" },
+    { "id": "edition.qimendunjia-tongzong.unverified", "bookId": "book.qimendunjia-tongzong", "label": "具体版本待核", "licenseStatus": "unverified", "ingestAllowed": false, "reviewStatus": "reference_only" },
+    { "id": "edition.qimendunjia-miji.unverified", "bookId": "book.qimendunjia-miji", "label": "具体版本待核", "licenseStatus": "unverified", "ingestAllowed": false, "reviewStatus": "reference_only" },
+    { "id": "edition.zhougongjiemeng.unverified", "bookId": "book.zhougongjiemeng", "label": "具体版本待核", "licenseStatus": "unverified", "ingestAllowed": false, "reviewStatus": "reference_only" },
+    { "id": "edition.mayishenxiang.unverified", "bookId": "book.mayishenxiang", "label": "具体版本待核", "licenseStatus": "unverified", "ingestAllowed": false, "reviewStatus": "reference_only" },
+    { "id": "edition.yiming-method-quality-handbook.2026-08", "bookId": "book.yiming-method-quality-handbook", "label": "2026-08 项目版", "licenseStatus": "proprietary-project", "ingestAllowed": true, "reviewStatus": "reviewed" }
+  ]
+}

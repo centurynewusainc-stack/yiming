@@ -1,0 +1,508 @@
+# 连续研发进度（对齐总纲 v2）
+
+总纲：`docs/superpowers/specs/2026-07-16-ai-destiny-os-product-expectation-v2.md`
+
+## 已完成（不越界）
+
+- G4 工程准备与发布硬化（2026-08-05）：新增 Node 22 + PostgreSQL 16 CI 门禁，覆盖知识确定性构建、migration、生产配置契约、lint、方法质量、全量测试和生产构建；生产环境强制 PostgreSQL、明确 HTTPS Origin 与可信代理，并补安全响应头。知识引用改用 16 主题轻量清单，AI 报告合并显式保留结构化引用；已形成 10–20 人试运行脚本、记录模板、严重级别和量化通过门槛。**真实用户样本尚未回收，G4 仍为待验证，不得据此启动后置能力。**
+- 工程发布门禁收口（2026-08-05）：修复 TypeScript 类型断裂、失效导入与 Hooks 命名误报；`npm run lint`、`npm run build`、`npm run test` 全绿（135 个测试文件 / 1086 用例），并消除报告页按需加载的循环 chunk 警告
+- 可信数据 P1 收口（2026-08-05）：PostgreSQL schema、幂等 migration、旧 JSON 导入、账号/会话、咨询记录、匿名绑定与分享快照全部具备 `DATA_STORE=postgres` 路径；隔离库已验证重跑、旧版本不覆盖新记录、匿名→账号的咨询与分享迁移。登录改为 HttpOnly Cookie，浏览器不再持久化可复用 Bearer token；默认 JSON 兼容模式保留为可回滚路径
+- P1 隐私与持续数据收口（2026-08-05）：补齐账号数据导出/删除事务、出生档案、用户确认记忆事件、最小审计日志、登录限流与会话轮换；数据库 migration 已推进至 `002_privacy_audit.sql`
+- P1 验收演练（2026-08-05）：隔离 PostgreSQL 并发写入测试通过，较新的已解锁记录保持单调；已完成 `pg_dump` 备份并恢复至新建验证库，恢复库核对到 2 个 migration、3 个账号和 6 条咨询记录
+- P2 知识底座 v1.5（2026-08-05）：五域 Markdown 已构建为 96 个确定性 chunk（16 个主题），每段带主题 ID、来源与内容哈希版本；构建器校验元数据/来源/章节/唯一性。兜底报告记录主题版本与匹配理由，报告页仅展示中文标题和可读理由，不泄漏内部 slug
+- P3 方法质量收口（2026-08-05）：固定 Asia/Shanghai、真太阳时关闭、立春/节气换柱、23:00 晚子换日政策；五法统一质量门禁覆盖有效盘可追溯与空壳拒绝，纳入八字黄金四柱、奇门阴阳遁/值符值使、六爻用神动变、解梦/手相边界。运行期记录兜底率、确定性信号覆盖与空壳拒绝计数
+- P4 持续陪伴研发收口（2026-08-05）：账号出生档案与确认记忆支持云端幂等同步、跨设备合并、引用授权、单条禁用与删除；咨询仅引用最多 3 条同议题已确认记忆，并在报告明确展示。本机提供 30 天阶段回顾与 7 天手动提醒。隔离 PostgreSQL 已验证跨客户端档案/记忆读取和删除；G4 等待真实用户小范围验证
+- 方法质量：八字/六爻/奇门盘要对 + 晚子时对齐 + 专项报告程序→白话
+- 梅花早子/立春/晚子边界；动爻/回头更多生克用例；fortune→官鬼用神映射
+- 知识主题加深（应期/动变/世应用神/六亲六神/奇门用神宫/飞宫伏吟/行动窗口/局数/解梦手相）
+- 可信记录 + 免费程序盘面摘要；分享摘要优先程序字段（含梦象/主线/通根/月令长生/纳音/局数）
+- 匿名 lastMethod；方法切换（已解锁 sync）；记录/Profile/荐法页习惯方法+表达风格
+- 咨询入口补齐 family/fortune/dream；preferredStyle 入口+Profile+prompt+追问语气
+- 追问知识提示按盘面信号挑主题；追问程序线索含伏吟/通根/变爻
+- 奇门专项伏吟白话；解梦情绪底色去恐吓化；手相白话边界
+- 综合运势+出生信息 → 八字推荐
+- 咨询起盘：解梦走 `analyzeDream`；手相咨询路径无掌图时不伪造四条主线（仅 notes 边界提醒）
+- 兜底报告补解梦/手相/八字通根·月令长生·日柱纳音；奇门局数程序信号
+- 八字专项报告展示月令长生与日柱纳音；通根柱位中文化
+- 六爻兜底补变爻/六亲程序信号；八字缺出生信息时明确跳过提示与行动
+- 报告页八字跳过横幅（链到 /profile）；追问线索含纳音/局数/跳过提示
+- 荐法页八字缺出生信息警告；咨询入口 fortune/career 缺出生提示
+- 记录详情展示表达风格与八字跳过横幅；追问补动爻日辰线索
+- 六爻兜底补动爻日辰程序信号；报告页展示表达风格
+- 六爻六神、奇门值使门/值符星进程序信号；prompt 强化纳音/通根/局数约束
+- 追问线索补六神/值使门/值符星/月令长生
+- 奇门值符/值使落宫并入门星程序信号（兼顾 5 条上限与局数）
+- 奇门伏吟进兜底程序信号/线索，并同步免费报告与分享过滤
+- 追问知识：伏吟优先飞宫主题；prompt 强化伏吟白话边界
+- 奇门专项报告值使/值符展示带落宫，whyThisMatters 同步落点
+- 六爻兜底六神信号落到初爻神名；prompt 禁六神恐吓断语
+- 手相兜底补感情线程序信号，并同步免费/分享过滤
+- 六亲信号落到世爻/初爻；追问线索同步世爻六亲与六神初爻
+- 六爻专项世应展示带六亲；白话/whyThisMatters 同步落点
+- 六亲程序信号合并为「世·应」短标签；追问/专项白话同步
+- 追问：有用神时优先世应用神主题；解梦/手相补程序线索
+- 解梦情绪底色进程序信号/追问/prompt；手相补掌纹整体摘要
+- 手相 prompt 标明启发式非图像识别/非医疗诊断
+- 八字日主+强弱合并信号；月柱十神进兜底/追问；纳音优先保留线索
+- 追问知识：有月柱十神时优先十神主题
+- 八字专项突出月柱十神；日主展示带强弱；prompt 强化合并标签
+- 咨询入口家庭议题也提示补全出生信息
+- 家庭/财运用神黄金路径（父母/妻财）贯通兜底与专项
+- 长期家庭+出生信息优先八字荐法；世应用神知识补类别映射
+- 六爻 prompt 固化家庭/财运/事业用神类别映射
+- 奇门家庭/财运用神宫黄金路径（休门/生门）；prompt/知识固化门象映射
+- 分享摘要按方法定制海报钩子；优先覆盖情绪底色/十神/伏吟/世应六亲
+- 报告页解梦/手相阅读边界横幅；表达风格标签抽公共 helper
+- 荐法页/记录页统一复用 preferredStyleLabel
+- 解梦/手相阅读边界抽公共组件，记录详情与报告页共用
+- 云端记录详情与追问页同步阅读边界；解梦专项情绪底色复用 helper
+- 解梦/手相 prompt/知识固化类别映射；分享摘要携带 method 并展示阅读边界
+- 解梦/手相追问知识提示优先 Interpretation Rules（类别映射）
+- 六爻/奇门用神类别黄金路径补齐感情/事业/综合
+- 咨询入口解梦提示；荐法页同步阅读边界
+- 解梦/手相独立页去恐吓化文案与阅读边界；知识主题固化类别映射断言
+- 六爻 dream→父母用神用例；荐法文案强调非预言
+- 解梦/手相兜底结论按方法定制；八字十神类别映射进知识与 prompt
+- 八字追问知识提示优先类别回扣句；分享快照持久化 method 并保留解梦边界脚本
+- 六爻/奇门专项用神白话带类别锚点；六爻/奇门追问提示优先类别映射句
+- 八字月柱十神白话带功能角色锚点；记录列表展示议题类别芯片
+- 免费报告 explanation 保留程序伏吟摘要
+- 方法知识 Interpretation Rules 深度断言
+- 分享摘要类别文案与 reportTemplate 统一；记录详情展示议题类别芯片
+- 咨询入口类别标签与档案/分享同源（categoryLabel）
+- 解梦/手相专项白话带议题类别锚点
+- 六爻/奇门/八字专项用神·门象·十神白话按 intake 议题消歧
+- 议题消歧文案抽公共 categoryGloss；兜底程序线索同步消歧
+- 追问盘面线索按议题消歧；解梦/手相锚点并入 categoryGloss
+- 知识主题补同象消歧；免费 explanation 优先保留程序线索段
+- 报告 prompt 注入议题消歧提示；报告页展示议题类别芯片
+- 荐法/追问页展示议题芯片；荐法理由与 categoryLabel 同源
+- 分享摘要携带 categoryLabel；追问知识提示追加议题回扣
+- 兜底结论按方法+议题消歧（用神/门象/十神/解梦手相）
+- 兜底机会/阻力/即时动作/追问建议按议题定制
+- 兜底 shortTerm/avoid 按议题定制；Profile 展示本机习惯议题
+- 议题动作文案抽公共 categoryActionPlan；prompt/分享海报钩子对齐议题
+- Profile 时间线议题改中文标签
+- 兜底 riskWarnings 按议题定制；追问兜底动作对齐议题
+- 兜底 timeline 按议题定制（应期窗口仍可覆盖对应段）
+- 兜底 currentState 按议题定制
+- 兜底 hiddenFactors 按议题定制；分享 action 附带 avoid；荐法理由带行动钩子
+- 报告 prompt 注入隐性因素议题提示
+- 追问知识/追问页/记录详情展示议题行动提示
+- 荐法页同步展示议题行动提示
+- 报告页/咨询入口同步议题行动提示与方向钩子
+- CategoryActionHint 组件同源复用；六爻知识补议题行动/时间窗对齐
+- 五法核心知识补议题行动对齐；综合运势海报钩子；报告 prompt 硬性要求议题行动对齐
+- 专项报告 getPrimaryAction/时间窗理由按议题对齐
+- 免费报告保留议题阻力；记录列表本机摘要带议题行动；档案页展示习惯议题
+- 云端同步摘要同源携带议题行动；专项 detail 时间窗按议题
+- 云端记录详情页展示议题行动提示（与本机同源）
+- asConsultationCategory / categoryFromLabel 收窄 helper；档案页/记录列表/分享页同步议题行动提示
+- 综合运势 fortune 议题行动/时间窗/风险/隐性因素定制；公开分享快照透传 categoryLabel
+- 知识主题议题行动对齐补综合运势；程序信号匹配抽公共 programSignals
+- 解梦/手相议题消歧补综合运势锚点；解梦/手相知识议题行动对齐补综合运势
+- 云端列表摘要缺议题行动时按类别补齐（ensureSummaryCategoryAction）
+- 免费 explanation 程序线索判定并入 programSignals
+- 咨询偏好 lastCategory 校验改用 asConsultationCategory 同源
+- 云端方法 slug 归一为中文标签（displayMethodLabel）；偏好/记忆/分享方法校验同源 asConsultationMethod
+- 云端详情摘要同步补齐议题行动
+- 全量知识主题补议题行动/时间窗对齐并加覆盖断言
+- 手相独立页阅读边界改用 MethodReadingBoundary 同源文案
+- 本机详情摘要与列表同源带议题行动；asConsultationMethod 认中文标签
+- 公开分享壳手相边界文案对齐前端；知识主题去恐吓化全量断言
+- 阅读边界文案抽常量并断言与分享壳同源
+- 分享白话拼机会+阻力；快照携带 categoryActionHint；公开壳渲染议题行动
+- 奇门值使/值符补程序线索；游戏页记忆按问题推断议题；档案时间线挂议题行动
+- 公开分享 API 透传 categoryActionHint；六爻/奇门/八字导语去恐吓化
+- 八字游戏记忆按问句推断议题；记录详情程序信号优先展示
+- 云端详情展示程序信号芯片；专项证据/行动链接优先程序信号
+- 游戏解盘统一 recordGameMemory（记忆+习惯偏好）；手相记忆沿用习惯议题
+- 五法阅读边界贯通（六爻/奇门/八字常量 + 报告/分享/云端详情）；公开壳按 methodLabel 兜底
+- 公开分享壳缺 categoryActionHint 时按 categoryLabel 回填议题行动（与前端同源）
+- 云端详情头部同源「程序盘面摘要」（证据区不再重复芯片）
+- 匿名记忆可选 programHint；咨询创建/换法/追问与五法游戏写入；档案时间线展示
+- 六爻/奇门/八字游戏页挂载 MethodReadingBoundary；列表摘要带程序线索；追问页头部程序盘面摘要
+- 五法游戏页挂 CategoryActionHint；云端 sync/详情透传 preferredStyle（表达风格）
+- 游戏解盘注入 knowledge/*PromptContext + 阅读边界后缀；五法模板去恐吓化（去成功率/改运恐吓口径）
+- 游戏解盘 prompt 同步本机 preferredStyle + 议题消歧/行动（与咨询同源）
+- 手相游戏模板去恐吓化收尾；分享壳「依据线索」改「程序盘面摘要」；记录列表卡片展示 preferredStyle
+- 荐法页挂程序盘面摘要；追问语气改用 preferredStylePromptHint 同源文案
+- 阅读边界 prompt 同源：`readingBoundaryPromptHint` 注入咨询报告与五法游戏解盘
+- 分享摘要/快照/公开壳透传 preferredStyle（表达风格芯片）
+- 云端详情底部标题改为「云端报告摘要」（与追问记录区分）
+- 追问回复注入阅读边界；五法追问知识提示追加 Common Misreadings（避免误判）
+- 云端摘要 `ensureSummaryProgramHint` 回填程序线索；详情八字跳过横幅贯通云端
+- 兜底盘面写入「知识依据：主题 ID」（与追问选题同源，不挤掉满额程序信号）
+- 云端列表透传 `basisSignals` 并回填程序线索；用户侧盘面优先隐藏知识 slug
+- 五法知识 prompt 统一「使用边界 + 知识依据标记」口径
+- 报告页/分享壳/列表投影同步隐藏知识 slug；游戏知识边界改「解盘正文点明」
+- 追问知识提示改用主题中文标题；云端「依据对应建议」过滤知识 slug
+- `mergeProgramBasis` 盘面优先，知识依据仅在空位追加
+- explanation 清洗知识 slug；兜底知识依据写中文标题；专项报告追加 Common Misreadings
+- prompt/知识边界统一要求「知识依据：中文主题名」，禁止 slug
+- 列表摘要仅有知识依据时回填「知识框架」；云端 list 透传知识标记供前端改写
+- 分享快照：中文知识依据改写为知识框架，slug 丢弃
+- 档案记忆：仅有知识依据时写入知识框架；展示改写旧 slug，区分程序线索/知识框架
+- 免费报告：盘面用 preferProgramSignals（含知识框架）；正文字段清洗知识 slug
+- 云端列表投影与分享同源改写知识标记；排除「知识框架」被应期等词误判为程序线索
+- 分享摘要/快照正文清洗知识 slug；仅有知识依据时落知识框架；专项报告结论等同源清洗
+- 云端详情：结论/白话/警告/依据建议等清洗；知识证据改写为知识框架
+- AI 报告解析入库时清洗正文（coreSignals 审计标记保留）；同步 title 清洗
+- 追问消息写入/展示、记录页消息、公开分享加载、游戏 StreamingMarkdown 同源清洗知识 slug
+- 全量知识主题 Output Guidance 改为「知识依据：中文标题」，禁止 slug 契约
+- 奇门程序检出反吟（对冲宫）并写入盘面信号/追问线索；飞宫知识主题同步白话边界
+- 奇门专项报告/报告 prompt/追问选题贯通反吟（结果卡·白话·whyThisMatters）
+- 分享摘要：伏吟/反吟优先展示并覆盖海报钩子；游戏解盘注入程序伏吟/反吟约束
+- 奇门程序检出门迫（门克宫，优先值使落宫）并贯通兜底/追问/专项/分享/prompt/阅读边界
+- 免费 explanation：格局线索（伏吟/反吟/门迫/星迫）最多占 1 条，避免挤掉用神宫
+- 奇门程序检出星迫（星克宫，优先值符落宫）并贯通兜底/追问/专项/分享/游戏约束/知识主题
+- 奇门程序检出时支空亡（日旬空）并贯通兜底/追问/专项/分享/阅读边界/prompt
+- 六爻程序检出世应地支六冲/六合并贯通兜底/追问/专项/分享/阅读边界/prompt
+- 六爻游戏解盘注入程序世应六冲/六合约束；追问选题优先世应主题；知识主题同步白话边界
+- 六爻程序检出用神/世/应空亡（日旬空，优先用神）并贯通兜底/追问/专项/游戏约束/阅读边界；旬空表抽公共 shared/xunKong
+- 八字程序检出日月六冲/六合并贯通兜底/追问/专项/分享/游戏约束/阅读边界；地支冲合表抽公共 shared/earthlyBranchRelations
+- 八字程序检出月/时/年支空亡（日旬空，优先月支）并贯通兜底/追问/专项/游戏约束；追问选题优先阶段主题
+- 六爻程序检出用神/世/应月破（月建冲，优先用神）并贯通兜底/追问/专项/分享/游戏约束/阅读边界/知识主题
+- 六爻程序检出用神/世/应日破（日辰冲，优先用神）并贯通兜底/追问/专项/分享/游戏约束/阅读边界/知识主题
+- 八字程序检出日时六冲/六合并贯通兜底/追问/专项/分享/游戏约束/阅读边界/知识主题
+- 八字程序检出年日六冲/六合并贯通兜底/追问/专项/分享/游戏约束/阅读边界/知识主题
+- 八字程序检出月时六冲/六合并贯通兜底/追问/专项/分享/游戏约束/阅读边界/知识主题
+- 八字程序检出年月六冲/六合并贯通兜底/追问/专项/分享/游戏约束/阅读边界/知识主题
+- 八字程序检出年时六冲/六合并贯通兜底/追问/专项/分享/游戏约束/阅读边界/知识主题（四柱地支冲合对齐全）
+- 六爻程序检出动爻化进/化退（进神/退神简表，优先用神）并贯通兜底/追问/专项/分享/游戏约束/阅读边界/知识主题
+- 六爻程序检出用神/世/应日半合（三合局半合，优先用神）并贯通兜底/追问/专项/分享/游戏约束/阅读边界/知识主题
+- 六爻程序检出用神/世/应月半合（三合局半合，优先用神）并贯通兜底/追问/专项/分享/游戏约束/阅读边界/知识主题
+- 六爻程序检出用神/世/应与日建、月建恰成三合局（优先用神；线索优先于日/月半合）并贯通兜底/追问/专项/分享/游戏约束/阅读边界/知识主题
+- 六爻程序检出用神/世/应日害（地支六害，优先用神）并贯通兜底/追问/专项/分享/游戏约束/阅读边界/知识主题
+- 六爻程序检出用神/世/应月害（地支六害，优先用神）并贯通兜底/追问/专项/分享/游戏约束/阅读边界/知识主题
+- 六爻程序检出用神/世/应日刑（子卯/三刑两两/自刑，优先用神）并贯通兜底/追问/专项/分享/游戏约束/阅读边界/知识主题
+- 六爻程序检出用神/世/应月刑（子卯/三刑两两/自刑，优先用神）并贯通兜底/追问/专项/分享/游戏约束/阅读边界/知识主题
+- 六爻程序检出世应六害（地支六害）并贯通兜底/追问/专项/分享/游戏约束/阅读边界/知识主题
+- 六爻程序检出世应相刑（子卯/三刑两两/自刑；优先级冲>合>害>刑）并贯通兜底/追问/专项/分享/游戏约束/阅读边界/知识主题
+- 八字程序检出日月六害（地支六害；优先级冲>合>害）并贯通兜底/追问/专项/分享/游戏约束/阅读边界/知识主题
+- 八字程序检出日时六害（地支六害；优先级冲>合>害）并贯通兜底/追问/专项/分享/游戏约束/阅读边界/知识主题
+- 八字程序检出年日六害（地支六害；优先级冲>合>害）并贯通兜底/追问/专项/分享/游戏约束/阅读边界/知识主题
+- 八字程序检出月时六害（地支六害；优先级冲>合>害）并贯通兜底/追问/专项/分享/游戏约束/阅读边界/知识主题
+- 八字程序检出年月六害、年时六害（地支六害；四柱地支六害对齐全）并贯通兜底/追问/专项/分享/游戏约束/阅读边界/知识主题
+- 八字程序检出日月/日时/年日/月时/年月/年时相刑（子卯/三刑两两/自刑；优先级冲>合>害>刑；四柱地支相刑对齐全）并贯通兜底/追问/专项/分享/游戏约束/阅读边界/知识主题
+- 八字程序检出日月/日时/年日/月时/年月/年时半合（三合局半合；优先级冲>合>害>刑>半合；四柱地支半合对齐全）并贯通兜底/追问/专项/分享/游戏约束/阅读边界/知识主题
+- 奇门程序检出天盘干击刑（优先用神宫）并贯通兜底/追问/专项/分享/游戏约束/阅读边界/知识主题
+- 奇门程序检出天盘干入墓（优先用神宫）并贯通兜底/追问/专项/分享/游戏约束/阅读边界/知识主题
+- 咨询记录同步可用化（路线 A）：列表云端模式不混本机卡、角标统一「云端记录/本机记录」；详情云端模式不因本机更新/解锁覆盖，单一来源叙事
+- backend_ready 列表/详情态均不携带本机 threads，状态层单一叙事
+- 无匿名用户且本机为空时进入 `local_only_empty`（与有 owner 双空同源空态）
+- 匿名用户 localStorage key 迁到 `yiming-anon-user-id`，兼容读取并清理旧 `zhouwenwang-anon-user-id`
+- 咨询线程 localStorage key 迁到 `yiming-consultation-threads`，兼容读取并清理旧 key
+- 核心 StorageKeys 迁到 `yiming_*`，getItem/setItem/removeItem 兼容旧 `zhouwenwang_*`
+- zustand 应用 store 持久化键迁到 `yiming-app-store`，兼容迁移旧键
+- 设置导出文件名改用 `yiming-records-*.json`
+- 列表页初始态改用 `local_only_empty`，避免加载前闪「本机记录」提示
+- 八字追问知识提示：冲合刑害半合/空亡优先对应白话句；藏干通根主题优先通根白话；补齐日月冲合刑害半合/空亡单测
+- 奇门追问知识提示贯通门迫/星迫/时空亡（与击刑/入墓/伏吟/反吟同链）
+- 云端列表/分享/详情 basisSignals 与正文同源清洗知识 slug；strip 抽公共 knowledgeTopicTitles
+- 知识根 README + 五法域 README；后端主题标题表与 themes frontmatter 同步断言
+- 分享快照 title/posterHook 同源 strip 知识 slug
+- 本机记忆时间线写入/读取时改写知识 slug 为知识框架
+- sync 客户端 title/summary 双端 strip；payload 单测覆盖知识 slug 清洗
+- 后端 knowledgeTopicTitles 单测（slug 改写/去重/正文 strip）
+- 连续执行规则已落地
+- 历史清理键补 `yiming-history`；故障排查文档 persist 键改 `yiming-app-store`
+- 本机存储命名断言覆盖 app-store / 记忆时间线 / 咨询偏好 / 出生档案
+- 云端详情文案改为「仅展示云端摘要、不与本机追问合并」；未找到态改「本机」口径
+- Gradio 客户端 README 对齐 yiming 目录与命名
+- 六爻追问知识：用神空亡优先对应白话句（补断言）
+- 云端详情清洗补齐 whyThisMatters / timing / resultCard 嵌套正文，避免 API 泄漏知识 slug
+- 八字追问知识：仅年月半合时优先对应白话句（补断言）
+- 八字追问知识：仅年时半合时优先对应白话句（补断言）
+- 后端 PM2 进程名迁到 `yiming-dev` / `yiming-prod`，README 同步
+- 八字追问知识：月时/日时/年日半合单测补齐（四柱半合追问选型收口）
+- 六爻追问知识：化退与化进分选白话句（修复化退误命中化进条）
+- 记录详情加载中态：避免异步完成前误闪「未找到」空态
+- 记录列表加载中态：避免异步完成前误闪「暂无咨询档案」
+- 奇门追问知识：伏吟/反吟白话句选型断言收紧
+- 八字追问知识：仅年月六害时优先对应白话句（补断言）
+- 八字追问知识：仅年月相刑时优先对应白话句（补断言）
+- 八字追问知识：仅年时六害时优先对应白话句（补断言）
+- 八字追问知识：仅月时六害时优先对应白话句（补断言）
+- 八字追问知识：日时/年日六害选型断言补齐（非日月柱对六害收口）
+- 八字追问知识：仅年时相刑时优先对应白话句（补断言）
+- 八字追问知识：月时/日时/年日相刑选型断言补齐（四柱相刑追问选型收口）
+- 六爻追问知识：世应六冲/六合白话句分测收紧
+- 八字追问知识：仅年月六合时优先对应白话句（补断言）
+- 八字追问知识：仅年月六冲时优先对应白话句（补断言）
+- 八字追问知识：仅年时六合时优先对应白话句（补断言）
+- 八字追问知识：月时/日时/年日六合选型断言补齐（四柱六合追问选型收口）
+- 云端列表标题展示前再 strip 知识 slug（与后端清洗双保险）
+- 云端详情标题展示前再 strip 知识 slug
+- 八字追问知识：仅年时六冲时优先对应白话句（补断言）
+- 八字追问知识：月时/日时/年日六冲选型断言补齐（四柱六冲追问选型收口）
+- 云端详情摘要兜底路径再 strip 知识 slug
+- 公开分享页 title/posterHook 展示前再 strip 知识 slug
+- 公开分享页 basisSignals 用 preferProgramSignals 同源改写
+- 分享摘要视图 title/posterHook 展示前再 strip 知识 slug
+- 云端详情八字跳过横幅 explanation 同源 sanitize，避免 slug 旁路泄漏
+- 分享摘要视图正文（title/posterHook/conclusion/translation/action/timeline）strip 回归断言
+- 报告页正文（标题/结论/时间窗/避免/专项字段）同源 strip，防止主报告页泄漏知识 slug
+- 荐法页/追问页程序盘面 explanation 展示前 strip 知识 slug
+- 本机列表摘要 `buildRecordListSummary` 结论截断前 strip，与云端摘要对称
+- 追问页建议追问按钮展示/提交前 strip 知识 slug
+- 奇门追问：有宫位但无格局信号时，白话选型改中性「先确认局数/读宫顺序」，避免误命中伏吟/反吟
+- 八字追问：仅有日主强弱、无冲合空亡时，阶段主题改中性「先结构后时机/7·30·90」，避免整段泄漏未检出格局白话
+- 导出记录 description 与演示页/后端 README 去「周文王占卜」旧品牌文案
+- 六爻应期选型：空 `yingQi`/`{}` 不再误命中应期主题；动变与应期主题拆开注入
+- 档案记忆时间线 title 写入/读取同源 strip 知识 slug
+- 本机记录列表/详情标题优先报告 title 再 question，展示前 strip
+- `index.html` 标题改为「易明」；GitHub 角标无 `VITE_GITHUB_REPO_URL` 时隐藏（不再链旧仓）
+- 解梦/手相追问白话优先类别消歧句，再落边界句（避免误命中靠前通用规则）
+- 本机详情标题 strip 回归断言；荐法/追问页「原始问题」展示前 strip
+- 荐法页背景文案 strip；兜底报告 title 从 question 生成时同源 strip
+- 云端详情标题 strip 回归断言；本机八字跳过原因展示前 strip
+- 后端启动日志去旧品牌
+- 六爻空盘追问中性选型反例收紧（tipBody 不含未检出格局词）
+- 荐法：长期八字仅 fortune/career/family；感情六爻不再被其它议题关键词误触发
+- 手相游戏记忆/议题提示固定 fortune，不再沿用 lastCategory 污染时间线
+- 删除未挂载的 HistoryList 死代码；skippedReason 写入线索/追问前 strip
+- 手相/空问句游戏 prompt 议题固定 fortune，不吃 lastCategory；六爻/奇门/八字页 CategoryActionHint 同源
+- 设置页导出文案改为「咨询记录」
+- 侧栏品牌「AI易明」、移动端提示与游戏页错误文案去「占卜」用户可见旧词
+- 换法重生报告时清空 messages 并重置追问次数，避免旧追问与新方法盘面不一致
+- 云端 sync：已解锁记录忽略后到的锁定态 payload（解锁态单调，防创建 sync 晚到打回）
+- 公开分享创建前重读本机 thread，避免 React 陈旧锁定态/旧方法生成过期快照
+- 报告页解锁：去掉双发 sync（service 已 sync），解锁后重读 storage 对齐 UI
+- 换法 sync：已解锁只走 unlock sync、未解锁只走 created sync（去双发）
+- 报告/荐法/追问页进入时按 location.key 重读本机 thread，避免换法后 history 复用仍显示旧盘
+- 记录列表/详情进入时按 location.key 重载，解锁/换法/追问返回后与 storage/云端对齐
+- Profile 页按 location.key 重读本机档案/习惯/时间线
+- 记录详情：本机 updatedAt 新于云端时优先本机（解锁/换法 sync 滞后）
+- 记录列表：applyNewerLocalListOverrides 对本机更新覆盖云端卡片字段
+- 创建咨询/换法合并本机出生档案；补档后同法八字重排（荐法/报告/追问/记录详情页自动对账）
+- 八字跳过排盘：不注入知识主题/议题回扣/知识依据信号，避免与「请先补全出生信息」矛盾
+- 荐法八字门槛与起盘对齐（出生日期 + male/female）；缺性别不推八字、不习惯延续到八字
+- 八字对账门槛与起盘同源（可解析公历日 + male/female），避免 other/非法日反复空转重排
+- 记录列表加载前对账本机八字跳过态，补档返回后卡片摘要与详情对齐
+- 公开分享创建前对账八字跳过态，避免固化「出生信息：待补全」过期快照
+- 咨询入口按 location.key 重读本机出生字段，避免表单旧值覆盖刚补全的档案
+- 合并本机档案时：thread 内脏日期/性别回退档案，避免对账链空转
+- 抽出 `baziChartInputs`：荐法/起盘/对账共用可解析公历日+male/female 门槛
+- 事业决策（含「适合跳槽」）在已有出生信息时仍优先奇门，不被长期八字规则抢先
+- 本机分享预览页进页对账八字跳过态，与公开分享创建路径对齐
+- 荐法/报告/详情的「需补出生信息」提示改为合并档案后 `canChartBaziConsultationIntake` 判定，档案已够起盘不再误导补档
+- 八字排盘跳过时不采纳 AI 报告，保留「八字盘尚未生成」兜底，避免幻觉日主信号
+- 云端 sync 透传客户端 `updatedAt` 并拒收更旧版本，避免晚到的创建 sync 覆盖已换法记录
+- 换法落盘前重读本机 thread，避免 AI 等待期间解锁态被打回锁定
+- 列表/详情本机优先：同时间戳下本机已解锁而云端仍锁定时也优先本机
+- 财富议题命中合作/时机/选择等决策词时主推奇门（与事业对称）
+- 游戏页议题推断：财富关键词先于事业，避免「投资项目」误归事业；事业补「创业」；财富补「合伙|生意」
+- 财富决策荐法补「合伙|生意」走奇门（与分类语义对齐）
+- backend_ready 下列表并入 sync 未落云的本机-only thread，避免丢单
+- 详情：本机有追问且 updatedAt≥云端时优先本机；云端叙事下本机已解锁仍露出追问/分享入口
+- 列表与详情对齐：有追问时本机优先；本机已解锁不被更晚云端锁定态盖回
+- 同法八字补档对账保留追问；对账未完成时 addFollowUp 拒收（避免旧 skipped 盘扣次数）
+- 追问页对账中禁用发送/建议追问，submit 先 await 进页对账 Promise
+- 报告页解锁/分享同样 await 对账；unlockConsultationThread 对账未完成时拒收
+- 同法补档对账晚到时若用户已跨法换走，放弃落盘，避免盖回八字
+- 普通换法 AI 晚到同理：本机 method 已被改写则放弃落盘
+- 并发同法八字对账：第二路若发现已对账完成则放弃落盘
+- 永久跳过盘的八字：本地可解锁/追问，但不 syncUnlocked，避免云端固化无盘深度态
+- 换法落到 skipped 八字时同样不 syncCreated/syncUnlocked
+- 六爻知识选题：静卦 `movingLines: []` 不再误注入动变主题
+- 奇门知识选题：`palaces: []` 不再误注入飞宫主题
+- 八字知识选题：空壳 `tenGods` 不再误注入十神主题
+- 六爻知识选题：空 `sixRelations`/`sixSpirits` 不再误注入六亲六神主题
+- 六爻专报：空六亲/六神不再渲染空行或「待补」假信号
+- 八字专报：空壳十神不再渲染「十神概览」假信号
+- 六爻应期：空白 primaryWindow 不再生成假「应期窗口」信号（兜底+专项+追问线索与知识层对齐）
+- 六爻知识选题：空壳 `changedRelations`/`movingRelations`（无有效 relation）不再误注入动变主题
+- 六爻六亲/六神：空白标签壳不再注入知识主题，也不再生成「程序已标定」假信号（知识/兜底/追问/专项对齐）
+- 六爻动变：空白 changedRelations/movingRelations 壳不再生成变爻/动爻日辰假信号（知识/兜底/追问/专项对齐）
+- 八字 tenGods 空壳：兜底/追问与知识层对齐，空白月柱十神不再造假信号
+- 八字 twelveStages 空壳：月令长生四层对齐（知识/兜底/追问/专项），空白不再造假信号
+- 八字 dayMasterStrength 空壳：强弱四层对齐，空白/非法 label 不再造假信号
+- 八字 dayMasterRoots/hiddenStems 空壳：通根/藏干四层对齐，空壳不再误注入主题或假信号
+- 八字 naYin 空壳：日柱纳音三层对齐（兜底/追问/专项），空白不再造假信号
+- 奇门 usefulGod/palaces 空壳：用神宫/飞宫四层对齐，空白不再造假信号或误注入主题
+- 奇门值符/值使/落宫空壳：四层对齐，空白门星与非法落宫不再造假信号
+- 奇门局数空壳：阴阳遁+局数须同时有效才出程序信号（知识/兜底/追问/专项对齐）
+- 奇门伏吟空壳：须有效干支+宫位锚点才检出伏吟，空白/无落宫不再误报
+- 解梦/手相空壳：空白关键词/类别/掌纹主线不再生成程序信号（兜底/追问对齐）
+- 解梦/手相空壳程序标签：专项/列表 preferProgramSignals 过滤「核心意象：」「生命线：」等无取值假信号
+- 分享摘要：posterHook 同源过滤空壳格局标签，避免「伏吟：」等误覆盖默认钩子
+- 云端/公开分享：后端 sanitizeBasisSignals 对齐过滤空壳格局标签（列表/详情/分享 API）
+- 记忆时间线/Profile：programHint 读写与展示同源过滤空壳格局标签
+- 奇门游戏页记忆写入：`recordGameMemory` 走 `buildFallbackReport` + `resolveMemoryProgramHint`，空值使/值符不再写「值使门 · 值符星」假线索
+- 六爻/八字/解梦/手相游戏页记忆写入同源对齐：六爻补用神/应期；解梦走 `analyzeDream`；不再手写「应期窗口 · 卦名」「日主强弱」「核心意象：梦象」「掌纹整体 · 节奏边界」假壳
+- 本机列表覆盖/补缺云端：`basisSignals` 改走 `sanitizeBasisSignals`（与后端同源），空壳程序标签不再漏进列表卡片
+- 解锁 mergeProgramBasis：仅空壳不误触发合并；restSignals 过滤空壳，避免「伏吟：」等混入完整报告
+- 换法同戳竞态：列表/详情在本机与云端 updatedAt 相同时，若 method 不一致则优先本机，避免展示云端旧法
+- ensureSummaryProgramHint：已固化的空壳「程序线索：」/ slug「知识框架：」会剥离并用 sanitizeBasisSignals 重写
+- 公开分享：stale「知识框架：slug」前后端同源改写/丢弃；PublicSharePage 加载再 sanitize
+- 本机分享预览/构建：buildShareSummary 与 SharePage 展示先 sanitizeBasisSignals，空壳与 slug 不再漏出
+- 报告/追问/详情/专项证据区：同源 displayChartSignals / displayChartSignalLabel，空壳与 stale 知识框架 slug 不再展示
+- 荐法页/freeReport 写入：程序盘面摘要同源 displayChartSignals，空壳与 slug 不再漏出
+- 六爻空白 useGod 空壳：hasValidUseGodSignal 贯通报告/追问/专项/知识选题，不再造「用神：（）」假信号
+- 八字空白 dayMaster 空壳：hasValidDayMasterSignal 贯通报告/追问/专项/游戏记忆，不再造「日主：」假信号
+- 本机已有追问时：列表/详情不因云端更高 updatedAt 盖回（云端不含 messages，追问以本机为准）
+- 解锁 mergeProgramBasis：restSignals 排除 stale「知识框架：slug」，不再混入合并后的 coreSignals
+- 八字知识选题：显式空白 dayMaster 且无有效强弱时不再注入 day-master-strength 主题
+- 奇门用神宫：palacePosition 须 1–9 整数（与值符/值使落宫对齐），0/10/NaN 不再造假信号或误选题
+- 奇门知识选题：局数空壳时不再注入 escape-bureau（阴阳遁与局数），与程序信号/追问选题对齐
+- 八字 skipped 跳过盘：污染残留日主/十神/通根不再进兜底程序信号，知识依据亦短路
+- 创建咨询：永久跳过八字盘不再 syncCreated；追问线索对 skipped 优先短路防污染
+- 八字专项报告：skipped 跳过盘 getBaziSource 直接 null，残留四柱/十神不再富化假结果卡
+- 追问写记忆：skipped 盘不直接信 fullReport 残留信号，改走兜底同源重算 programHint
+- 换法落盘二次读本机 + updatedAt 单调；create/switch 记忆写入同源 resolveConsultationMemoryProgramHint
+- 换法/追问并发：追问落盘前 method 已变则拒收；跨法换盘等待期间有追问则放弃覆盖
+- 解锁落盘前重读本机 + updatedAt 单调，避免盖掉并发换法/追问结果
+- 云端 sync 异步上云前重读本机最新态；永久跳过八字盘短路；sync 门槛抽 recordSync 同源
+- 公开分享创建：ensureAnonymousShareOwnerId 等待后重读本机再构建快照，避免固化陈旧锁定态
+- 云端 sync：异步等待后 pickFreshestConsultationThread（storage 与入参取较新），与分享创建同源
+- 解梦/手相空壳盘面：hasValidDream/PalmistryChartSignal 门禁，空壳不再注入知识依据与追问知识提示
+- 解梦/手相报告/游戏 prompt 主路径：空壳盘面同样不注入结构化知识主题
+- 六爻/奇门空壳盘面：hasValidLiuyao/QimenChartSignal 门禁，报告/追问/兜底不再误注入知识主题
+- 八字空壳盘面：hasValidBaziChartSignal 门禁，与五法对齐；空壳不再注入知识主题或假记忆线索
+- 五法统一 chartSignalGate：空壳不再补「问题背景/当前时间」占位；记忆写入对空壳亦兜底重算
+- create/switch：空壳或 skipped 盘 shouldUseFallbackReportOnly，跳过 AI/mergeProgramBasis，避免假信号落盘
+- unlock：空壳/跳过盘解锁前重算兜底报告再落盘与 sync；追问文案改在重读本机后生成
+- 列表/sync 摘要：空壳/跳过盘 resolveRecordSummarySignals 从盘面重算，不信报告残留假线索
+- 分享创建：buildShareSummary 同源 resolveRecordSummarySignals，空壳污染信号不再进快照
+- 本机详情程序摘要：有效盘面但报告只剩空壳时从盘面重算信号与 explanation
+- 报告/追问/荐法页程序摘要：同源 resolveRecordSummarySignals，空壳污染报告不再直接展示
+- 专项报告/记忆写入：空壳污染报告同源重算证据与 programHint，避免假信号进专报与时间线
+- 解锁：有效盘面但报告仅剩空壳时重写依据并保留 AI 叙事，避免假信号 sync 上云
+- 六爻专报：空白本卦/变卦名不再进入富化结果卡（须 trim 非空）
+- 八字专报：空白干支柱（stem/branch）或空白生肖不再富化；星座改为可选（不起盘阻断）；解梦专报空 keywords 回退通用骨架
+- 八字专报：keyPoints 与奇门对齐（须非空）；六爻专报空白日辰/月建/日干支/爻支与空白动变地支不再进结果卡
+- 六爻应期：空白日辰/月建不再写入「日辰在…/月建在…」假理由；兜底 readYingQi 拒收空白 reasons
+- 兜底盘面：readChartString 过滤空白日辰/月建/日干支与八字干支壳，空白四柱不再造日月冲合假信号
+- 追问线索：空白 yingQi reasons 不再冒充应期窗口；用神 note 空白壳丢弃
+- 共享 readChartString：地支冲合害刑/三合与日破月破/世应关系拒收空白壳；旬首解析 trim 日柱
+- 六爻害/刑/半合/三合/空亡/化进退与八字六对冲合、八字空亡：统一 readChartString，返回值去空白壳
+- 六爻动爻日辰/变爻关系：空白干支不再经 getWuxing 默认「土」伪造生克；奇门时空亡/门迫星迫/击刑入墓 trim 空白；兜底 yaoBranches 须 6 支皆非空
+- getWuxing：空白壳返回空串不再默认「土」；六亲/六神/盘面 enrich 与追问线索统一 readChartString/readYaoBranches
+- 八字强弱：空白日主/月支不再评估；天干同类统计拒空白干；readNamedPillarBranch/DayGanZhi 同源贯通兜底/追问/知识选题/游戏约束
+- 八字通根/藏干/纳音/十神：空白干支跳过或返回空壳，不再抛错或伪造；十神推导 trim 日主与柱干
+- 十二长生：trim 日主/柱支，空白拒推；起盘适配层 splitGanZhi trim，年支空白不再默认「鼠」
+- 六爻/奇门知识选题与游戏约束：日辰月建/旬首时干支/宫字段走 readChartString；空白纳甲拒写格局约束；追问宫象同源清洗
+- 奇门反吟：空白天地盘干壳不再误报；门迫/星迫优先值使值符时 trim 空白；专报拒收空白旬首/时干支；游戏约束同源
+- 八字专报：十神/十二长生/纳音柱位 trim；十神概览跳过空白年/月/时柱壳，不再拼出「月  /」假标签
+- 六爻专报：六亲/六神 trim 后展示跳过空白爻位壳；世应不挂空白六亲；八字日支藏干过滤空白干
+- 奇门起盘 keyPoints：空白值符/值使/旬首/中宫门星与无效用神宫不再写入假要点
+- 专报源清洗：奇门宫位/要点 trim 后再匹配值使；解梦/手相字段 trim；六爻动爻 enrich 拒收空白纳甲壳
+- 八字起盘派生星座（getXingZuo）；专报不再因空白星座壳拒富化，空白生肖仍拒
+- 共享 readGanZhiParts：奇门飞宫拒空白日/时干支；六爻 enrich 空白卦名/干支短路；专报空白生肖拒富化断言
+- 奇门 composePalaceContents / 旬首解析与六爻六神：空白旬首/时干支/值符/日柱干支壳一律拒收
+- 奇门局数层 getXunShou / 兼容时支门象与天盘/值符入口：空白日柱·时支·时干壳拒收并 trim
+- 六爻纳甲 resolveTrigrams trim 卦名并拒空白；奇门值使落宫 getZhiShiPalace 同源拒空白旬支/时支
+- 奇门 flyStars/flyDoors 拒空白值符/值使门；共享 resolveXunShou 改走 readGanZhiParts
+- 奇门专报宫位须非空门/星；findPalaceByStem 拒空白天干壳
+- 奇门专报宫位须非空天地盘干；空壳程序信号识别扩到「用神：（）」「六亲：·」等仅标点取值
+- 后端 knowledgeTopicTitles 空壳识别与前端同源（标点-only 取值一并丢弃）
+- 奇门反吟展示：formatQimenFanYinLabel 统一 trim 宫名/地盘干，空白壳不写信号（兜底/追问/专报/游戏约束同源）
+- 奇门宫位标签：formatQimenPalaceLabel 贯通门迫/星迫/击刑/入墓/伏吟，拒 `?宫` 与空白宫名壳
+- 实质文本门禁：readSubstantialChartString 拒「—/·/（）」；解梦/手相/变爻标签与兜底 coreSignals 同源过滤空壳
+- 专报 isNonEmptyString 改走实质文本门禁，解梦/手相仅标点字段不再富化
+- 六亲/六神/日主/十神与后端 sync/share isNonEmptyString 同源拒仅标点；兜底/追问/专报读取一并清洗
+- 十二长生/纳音/藏干/强弱证据、值使值符与五法 chart 门禁拒仅标点；readGanZhiParts 拒「——」假干支
+- 用神/用神宫/通根/应期与奇门宫标签同源拒仅标点；伏吟锚点宫名亦走实质文本
+- 应期生成拒空白日辰月建写假理由；追问线索/知识选题/六爻专报卦名·应期同源实质门禁
+- 八字专报十神/十二长生/纳音/藏干清洗拒仅标点；游戏奇门约束值使值符改走 dutyAnchor
+- 八字引擎入口 tenGodBetween/getNaYin/getHiddenStems 拒仅标点干支壳；藏干「—」回空数组
+- 奇门 toQimenPalaceLites 抽公共并贯通专报/知识选题/游戏约束；宫名/干/门/星拒仅标点
+- 兜底线索 service 亦改走 toQimenPalaceLites；门迫/星迫/空亡/击刑/入墓读字段改实质门禁
+- 专报/兜底日辰月建旬首时辰改读实质文本，拒「—」假支假干支
+- 共享 readYaoBranches / readNamedPillarBranch / readNamedDayGanZhi 改走实质门禁（含 pillars 日柱走 readGanZhiParts）
+- getWuxing 拒仅标点与未识别干支，不再默认成「土」伪造生克
+- 八字派生（十神/纳音/十二长生/通根/强弱）与六爻六亲六神入口改走实质干支
+- 共享地支关系与八字柱关系/空亡、六爻日辰月建关系、纳甲/变爻/飞宫局数入口改走实质门禁
+- 知识选题/游戏约束日辰月建旬首改实质门禁；parseReportJson 拒仅标点标题/结论/信号壳
+- 八字 skippedReason 抽 readBaziSkippedReason/hasBaziSkippedReason，空白/仅标点不再误判跳过排盘
+- 知识底座加深 Common Misreadings（拒空壳标点假信号）；门禁抬到 ≥120 字；兜底 skippedReason 写入亦走实质门禁
+- 知识 Signals/Output Guidance 补空壳拒收与未检出诚实输出；深度门禁 Signals/Guidance ≥100；记录摘要拒「用神：—」固化线索
+- 分享海报钩子内部拒空壳格局标签；前后端实质文本/空壳门禁增同源同步测
+- 记忆时间线拒仅标点线索并改写知识框架 slug；分享格局排序跳过空壳；五法 chart 门禁补仅标点用例；PROGRAM_SIGNAL_MARKERS 前后端同步导出
+- 知识底座加深最短 Why It Matters（≥90）/ What It Is（≥70）；兜底 explanationSuffix 拒空壳/仅标点线索
+- 知识主题 Common Misreadings / Output Guidance 全量要求空壳拒收表述；分享页拒仅标点类别/风格标签与结论壳；列表摘要省略仅标点结论
+- 报告页/记录详情展示拒仅标点结论与空壳 resultCard；知识 Signals 全量要求实质/空壳拒收表述
+- 报告页误判/行动/窗口与详情 why/timing 拒空壳列表项；追问建议按钮拒仅标点；Interpretation Rules 全量补空壳拒收并抬门禁
+- 免费报告投影拒仅标点结论/建议/时线壳并给安全回退；知识 What It Is≥80 / Why It Matters≥100
+- 新增 sanitizeDisplayProse：记录列表/云端摘要补齐/记忆时间线标题与线索展示同源拒仅标点壳
+- 后端 sanitizeDisplayProse 与 sync/分享快照同源；详情页与公开分享页标题/正文走实质门禁
+- 分享构建/追问页/记忆标题/列表 explanation 同源 sanitizeDisplayProse；仅标点分享 prose 给安全回退
+- sync 上传标题/专报结论/荐法页问题与背景同源拒仅标点，并给安全回退
+- 报告页/详情/流式 Markdown/parseReportJson/免费报告统一 sanitizeDisplayProse；知识 What≥90 / Why≥110
+- 咨询入口拒仅标点问题；方法/议题标签反查与展示改实质门禁；知识 Signals 门禁抬到 ≥110
+- 游戏问事/解梦入口与记忆写入拒仅标点；档案出生地与 masters 议题推断同源；share 测去重键警告
+- 前后端 sanitizeBasisSignal 拒仅标点；人生K线姓名实质门禁；知识 What It Is 门禁抬到 ≥100
+- 八字姓名入口/排盘拒仅标点；知识 Why≥120 / Output Guidance≥110
+- 咨询偏好 focusAreas 拒仅标点空壳；知识 Signals / Interpretation Rules 门禁抬到 ≥120
+- 追问入口与 addFollowUp 拒仅标点；知识 What It Is 门禁抬到 ≥110
+- 创建咨询 normalizeIntake 拒仅标点问题并清洗背景/关注点；荐法关键词忽略空壳；Output Guidance≥120
+- 报告 prompt 与起盘写入拒仅标点问题/背景/关注点；知识 What It Is 门禁抬到 ≥120
+- 本机线程读取清洗 intake 空壳；专报句子拼接拒仅标点；知识 Why / Misreadings ≥130
+- 匿名档案出生地与线程写入同源清洗；知识 Signals 门禁抬到 ≥130
+- 解梦 analyzeDream 拒仅标点假盘；摘要嵌入线索拒标点壳；知识 Output Guidance ≥130
+- 手相咨询起盘无掌图时不伪造四条主线（仅 notes）；知识 What / Interpretation Rules 门禁抬到 ≥130（含八字主题纳入统一深度测）
+- 解梦盘门禁：仅有情绪底色不算有效盘；兜底/追问不再单凭 fortune 写程序梦象；知识 Misreadings / Output Guidance ≥140
+- 手相追问无实质主线时不写盘面程序线索（议题回扣不单独冒充）；知识 Signals 门禁抬到 ≥140
+- 追问知识：空壳盘/仅 fortune 梦象不再注入方法「议题回扣」，仅保留议题行动
+- 兜底结论：空壳解梦/手相不再冒充已读意象或主线；知识 What / Why 门禁抬到 ≥140
+- 报告 prompt：无实质主线/梦象时改写指令禁编造，并降级议题消歧；Interpretation Rules ≥200
+- 游戏解盘偏好提示接入盘面门禁（空壳手相/解梦降级消歧）；知识 What It Is 门禁抬到 ≥150
+- 议题消歧提示五法统一：空壳盘/跳过八字不再注入用神·门象·十神消歧；知识 Why ≥150
+- 报告方法指令五法统一：空壳盘/跳过八字改写为禁编造；知识 Signals / Misreadings ≥150
+- 游戏解盘：空壳手相/解梦注入程序主线·梦象约束禁编造；知识 Output Guidance ≥150
+- 游戏解盘：空壳六爻/奇门/八字（含跳过排盘）注入盘面约束禁编造；知识 What It Is ≥160
+- 游戏记忆：空壳盘不写 programHint；知识 Why / Signals / Misreadings ≥160
+- 咨询记忆：空壳盘不写 programHint（与游戏同源）；知识 Output Guidance ≥160
+- 记录列表摘要：空壳手相不冒充程序线索；知识 What / Why / Signals / Misreadings / Output Guidance ≥170
+- 五法游戏流式解盘：仅实质正文才写入/切结果（拒空壳与仅标点）；知识深度门禁抬到 ≥180
+- 五法游戏历史落盘：解盘正文经实质门禁再写入（拒空壳/仅标点）；知识深度门禁抬到 ≥190
+- 本机历史读写：`sanitizeHistoryRecord` 拒空壳解盘正文（含旧数据读时剥离）；知识深度门禁抬到 ≥200
+- 解盘 API 返回统一 `requireSubstantialAnalysisText`（拒空壳/仅标点）；人生 K 线展示与落盘同源；知识深度门禁抬到 ≥210
+- 八字本命佛未提供：解盘载荷省略空字段，并注入禁止编造约束；知识深度门禁抬到 ≥220
+- 咨询报告 prompt：剥离空壳本命佛 JSON，并同源注入禁编造约束；知识深度门禁抬到 ≥230
+- 云端/列表摘要：剥离仅标点程序线索嵌入段（前后端同源）；知识深度门禁抬到 ≥240
+- 八字 prompt/游戏载荷：嵌套 chartData 空壳本命佛与空性格数组一并剥离；知识深度门禁抬到 ≥250
+- 游戏解盘 prompt JSON：八字写入前同源剥离空壳装饰字段；知识 What/Why/Signals/Misreadings/Output ≥260，Interpretation Rules ≥280
+- 人生 K 线：空壳评语不默认「平」，插值点不伪造大吉/凶；去掉解盘 buildPrompt DEBUG 噪声；知识 ≥270 / Interpretation Rules ≥290
+- 人生 K 线模拟兜底：同样不伪造大吉/凶与顺遂断语；知识 ≥280 / Interpretation Rules ≥300
+- 云端/列表摘要：剥离空壳「议题行动」嵌入段（前后端同源，前端可按类别回填）；知识 ≥290 / Interpretation Rules ≥310
+- 分享快照：空壳「议题行动：—」落盘/读出按类别回填，公开壳与 Share 页拒展示；知识 ≥300 / Interpretation Rules ≥320
+- 报告解析/解锁：`coreSignals` 入口剥离标签空壳；解锁闸门检查 fullReport；merge 早退也清洗；知识 ≥310 / Interpretation Rules ≥330
+- 知识框架 sanitizer：拒「知识框架：— / 知识依据：···」仅标点 payload（前后端同源，摘要不回填）；知识 ≥320 / Interpretation Rules ≥340
+- 云端/列表摘要：句中空壳嵌入仅剥标签+首 token，保留后续正文（前后端同源）；知识 ≥330 / Interpretation Rules ≥350
+- 云端详情：`actionLinks.evidence` 字符串空壳（用神：— / 伏吟：）同源 sanitize，拒落库；知识 ≥340 / Interpretation Rules ≥360
+- 详情 verdict.conclusion / 分享 conclusion：句中空壳嵌入与列表摘要同源剥离；知识 ≥350 / Interpretation Rules ≥370
+- 本机结论链（parse/列表/分享/专报）与云端详情长文、分享 translation/action/timeline 同源 sanitizeConsultationSummary；知识 ≥360 / Interpretation Rules ≥380
+- 报告 parse / ReportPage / 专报：explanation、timeline、actionPlan 等长文同源剥离句中空壳；知识 ≥370 / Interpretation Rules ≥390
+- 正式账号 v1（总纲第 14 节第 4 项）：邮箱+密码注册/登录/登出/me；scrypt 哈希 + 30 天 Bearer 会话；独立 `auth-state.json` 原子写
+- 匿名数据绑定：`/auth/bind-anonymous` 把匿名 owner 的咨询记录/分享快照迁移到账号 owner；幂等、留痕 `boundAnonymousOwnerIds`、目标较新记录不被旧匿名版覆盖
+- 注册/登录携带 `anonymousOwnerId` 自动绑定本机匿名数据；分享快照 owner 校验放宽为匿名用户或正式账号
+- consultationSync 记录表抬为模块级共享（与 shareSnapshots 同源模式），迁移钩子直接改写内存态，避免内存盖回磁盘迁移结果
+- 前端 `core/account` 会话（`yiming-account-session`，过期/非法即清除）+ `account/authApi`（401 清会话、登出尽力通知）
+- 云端 owner 单一来源 `resolveCloudOwnerId`：登录态优先账号 id，未登录回退匿名；记录列表/详情、记录 sync、公开分享四处统一切换
+- Profile 页账号区：注册/登录表单（成功即自动绑定并显示迁移计数）、已登录视图（手动绑定/登出/已绑定匿名身份数）
+- node 测试环境无 localStorage：账号会话读写走 getStorage 防御（与 getApiBase 的 typeof window 同源）
+- 前端重设计「长河 · 拾级」方案定稿（docs/superpowers/specs/2026-07-23-frontend-redesign-river-steps-v1-design.md）：夜澜×曦金双轨色、PC/Pad/手机三端壳、PWA 路线
+- P0 tokens：`src/styles/designTokens.ts` 单一来源 + index.html tailwind 内联 config + index.css CSS 变量三处同源断言；Noto Serif SC 宋体接入
+- P1 三态壳：`useShellMode` 断点（mobile <768 / pad 768–1279 / pc ≥1280）；BottomTabShell（顶栏宋体字标 + 底部四 Tab，问事=曦金圆钮 + ☰ 抽屉）、RailShell（72px 图标 Rail + ☰ 抽屉）、PC 沿用 Sidebar；导航配置抽 `navConfig.ts` 三壳同源
+- 退役 MobileDetector 劝退弹窗：手机端成为一等体验（源码断言防回潮）
+- P2 首页：RiverCanvas 长河流光（正弦流线+星点，透明底透夜航渐变，reduced-motion 不渲染/隐藏暂停/移动端 30fps）+ 宋体主标语「命如长河，人自拾级」+ 破晓 CTA + 议题卡拾级错位 + 咨询流四级台阶卡；删除与底部 Tab 冲突的移动端固定 CTA
+- P3 咨询流：ConsultationStepper 拾级步进（问事→择法→报告→追问，逐级抬升点亮，aria-current=step）四页挂载；报告页头图换夜航渐变+宋体；解锁态双区标签「观澜 · 盘面与依据」/「拾级 · 行动与时间窗」
+- P3 壳层集成修复：页面临行固定底栏（报告页/咨询入口）改 `page-action-bar-mobile`，手机端抬到底部 Tab 之上悬浮
+- P4：记录页长河时间轴（md+ 竖向流线 + 渡口节点，已解锁=曦金点亮）；后端分享壳换肤（玄基底+夜航渐变+宋体标题+夜澜 meta/曦金 hook），tokens 同源断言
+- P5 PWA：manifest.webmanifest（易明/standalone/#050507/192·512·maskable 图标/问事快捷方式）、sw.js（app shell 预缓存 + 静态 SWR + 导航 network-first 离线兜底 + /api 不缓存）、main.tsx 仅生产注册、InstallHint 安装引导卡（iOS 手动指引 / beforeinstallprompt / 7 天抑制）、viewport-fit=cover 与 apple-touch-icon
+- 报告页双区深化：解锁态 PC 两栏 lg:grid-cols-[1.1fr_0.9fr]——左「观澜 · 盘面与依据」（证据/白话/结果卡/why），右「拾级 · 行动与时间窗」（误判提醒/依据建议/时间窗）；移动端保持观澜先、拾级后
+- ProfilePage 头图换肤：夜航渐变 + 宋体主标题 + 夜澜图标章（文案/表单结构不动）
+- 术法符号 MethodGlyph（几何 SVG：六爻爻线/奇门九宫/八字四柱/解梦月相/手相掌弧/K线趋势，currentColor 夜澜描边）六术法页头挂载 + 标题宋体化
+- 生产冒烟：vite preview 验证 index/manifest/sw.js/图标/SPA fallback 全 200
+
+### 验证
+- **1106 vitest / 142 个测试文件全部通过**，包含使用隔离库运行的 PostgreSQL 并发集成用例
+- `npm run lint`、`npm run quality:check`（46/46）、`npm run build` 全部通过；生产配置正例通过、反例按预期拒绝
+- 本机后端冒烟 `/api/health` 返回 200，nosniff、deny frame 与 referrer policy 响应头已实际核对
+- 构建主入口包由约 817 kB 降至 687.15 kB；后端生产依赖审计 0 漏洞。前端残余 2 个 React Router high 属未使用的 RSC/SSR 路径，已记录为仅允许封闭 G4 试运行的发布阻断项
+
+## 明确后置
+
+真太阳时、RAG、每日运势、多 Agent、企业版；账号侧后置：OAuth/手机号/找回密码、出生档案与记忆时间线云同步

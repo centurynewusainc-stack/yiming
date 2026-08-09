@@ -1,0 +1,234 @@
+{
+  "runs": [
+    {
+      "date": "2026-08-08",
+      "scope": "destiny-natal-responsive-fidelity-v5",
+      "macrostructure": "Celestial Instrument Diptych",
+      "genre": "atmospheric luxury observatory",
+      "theme": "studied-DNA from mingpan.png as the sole visual standard",
+      "nav": "shared seven-module product rail with H5 BottomTab and Pad Rail",
+      "footer": "Ft5 reference disclaimer",
+      "references": ["mingpan.png"],
+      "brief": "保留宽屏49/51命盘双区，在1090px以下切换为分层工作台，并用正常文档流重排标题、SVG命盘、出生资料、行星图例、六宫卡片与报告入口；完成320、375、414、768、1280、1920六档实机浏览器截图和零横向溢出验收"
+    },
+    {
+      "date": "2026-08-08",
+      "scope": "destiny-natal-visual-density-v4",
+      "macrostructure": "Celestial Instrument Diptych",
+      "genre": "atmospheric luxury observatory",
+      "theme": "studied-DNA from mingpan.png as the sole visual standard",
+      "nav": "shared seven-module product rail",
+      "footer": "Ft5 reference disclaimer",
+      "references": ["mingpan.png"],
+      "brief": "在不调整布局、路由、数据或业务逻辑的前提下完成第二轮材质精修：背景升级为六层星云星芒系统，真实SVG命盘增加144刻度、十二扇区、同心轨道、节点与分层相位线，六宫卡片增加渐变描边、内光、颗粒和多环图标；2048x1152截图对照后继续局部校色，并完成390、768、1440与2048宽度无横向溢出验证"
+    },
+    {
+      "date": "2026-08-08",
+      "scope": "destiny-natal-mingpan-pixel-fidelity-v3",
+      "macrostructure": "Celestial Instrument Diptych",
+      "genre": "atmospheric luxury observatory",
+      "theme": "studied-DNA from mingpan.png as the sole visual standard",
+      "nav": "shared seven-module product rail",
+      "footer": "Ft5 reference disclaimer",
+      "references": ["mingpan.png"],
+      "brief": "按2048x1152参考构图重建命盘首屏：左侧真实出生数据驱动的多层SVG星盘，右侧两列三行六宫解读与金紫报告入口；隔离共享行星背景，补齐轴线、宫位、星体、相位、图例、卡片材质与克制微动效，并通过320至1920宽度检查"
+    },
+    {
+      "date": "2026-08-07",
+      "scope": "platform-governance-closure",
+      "macrostructure": "Reference Workbench",
+      "genre": "atmospheric",
+      "theme": "design.md locked Destiny OS",
+      "nav": "shared product rail plus H5 BottomTab and Pad Rail",
+      "footer": "application shell",
+      "brief": "补齐社区屏蔽自助、数据保留策略、企业席位与匿名聚合入口；三页统一为深靛星历治理工作台并保持全部发布门关闭"
+    },
+    {
+      "date": "2026-08-07",
+      "scope": "release-candidate-account-share-and-shell-closure",
+      "macrostructure": "Unified Celestial Workbench + Privacy Ledger + Share Archive",
+      "genre": "atmospheric luxury instrument panel",
+      "theme": "design.md locked Destiny OS",
+      "nav": "desktop seven-module product rail plus H5 BottomTab and Pad Rail",
+      "footer": "Ft5 single-line mystical statement",
+      "brief": "统一桌面、Pad 与 H5 页面壳，隐藏未启用商业与社区入口；接通账号数据导出删除、隐私授权、分享列表延期撤销，并补齐 404 与页面载入失败状态"
+    },
+    {
+      "date": "2026-08-07",
+      "scope": "destiny-overview-luxury-fidelity-v2",
+      "macrostructure": "Chart Instrument + Six-Domain Reading Matrix",
+      "genre": "atmospheric luxury observatory",
+      "theme": "studied-DNA from mingpan.png with gold violet cyan rose green domain light",
+      "nav": "shared seven-module product rail",
+      "footer": "Ft5 single-line mystical statement",
+      "references": ["mingpan.png"],
+      "brief": "将真实出生数据驱动的 SVG 本命盘改为容器自适应，建立星盘、出生资料牌与图例的零重叠安全区；删除黑色行星圆盘，行星符号按角距自动分层避让，将主要相位收敛到六条，并让四条主轴止于中心圆外缘；按参考图重构六宫卡片层级并完成多断点检查"
+    },
+    {
+      "date": "2026-08-07",
+      "scope": "destiny-observatory-career-atlas-and-product-audit",
+      "macrostructure": "Chart Instrument + Occupation Atlas",
+      "genre": "atmospheric luxury instrument panel",
+      "theme": "studied-DNA from mingpan.png qinggan.png and zhiye.png",
+      "nav": "shared seven-module product rail",
+      "footer": "Ft5 single-line mystical statement",
+      "references": ["mingpan.png", "qinggan.png", "zhiye.png"],
+      "brief": "扩大确定性命盘主视觉并加入四体系入口；职业顾问补齐15个职业家族、120个代表岗位和动态升迁路径；统一星座选择器、单行页脚与功能页面审计"
+    },
+    {
+      "date": "2026-08-06",
+      "scope": "relationship-reference-reconstruction",
+      "macrostructure": "Three-tier Love Fortune Instrument",
+      "genre": "atmospheric editorial instrument panel",
+      "theme": "studied-DNA from qinggan.png",
+      "enrichment": "cropped celestial heart imagery",
+      "nav": "shared seven-module product rail",
+      "footer": "application shell",
+      "references": ["qinggan.png"],
+      "brief": "按参考图重建三张运势卡、星座配对分析带和左窄右宽情感问答台，并用可溯源历史案例替代虚构匹配分"
+    },
+    {
+      "date": "2026-08-06",
+      "scope": "cross-product-historical-case-and-gold-motion",
+      "macrostructure": "Six factual celestial workbenches with one shared historical record",
+      "genre": "atmospheric editorial instrument panel",
+      "theme": "studied-DNA from five supplied full-page references",
+      "nav": "one shared seven-module product rail",
+      "footer": "application shell",
+      "references": ["mingpan.png", "liunian.png", "zhiye.png", "qinggan.png", "mingzi.png"],
+      "brief": "以同一份可溯源爱因斯坦出生与生平资料覆盖命盘、流年、职业、情感、咨询与档案空状态；情感首屏重新对齐；金色标题和案例条使用低频窄高光扫过"
+    },
+    {
+      "date": "2026-08-06",
+      "scope": "pixel-aligned-secondary-workbenches-and-shared-header",
+      "macrostructure": "Five Reference-Specific Celestial Workbenches",
+      "genre": "atmospheric editorial instrument panel",
+      "theme": "studied-DNA from five supplied full-page references",
+      "nav": "one shared homepage and secondary-page product rail",
+      "footer": "application shell",
+      "references": ["mingpan.png", "liunian.png", "zhiye.png", "qinggan.png", "mingzi.png"],
+      "brief": "移除二级页多余标题层，恢复命盘双栏、流年三栏、职业上下工作台、情感三段工作台与咨询三栏控制台；首页和全部二级页复用同一个顶部组件"
+    },
+    {
+      "date": "2026-08-06",
+      "scope": "consultation-archive-ledger",
+      "macrostructure": "Archive Ledger with sourced historical demonstration",
+      "genre": "atmospheric editorial instrument panel",
+      "theme": "studied-DNA from five supplied full-page references",
+      "nav": "shared seven-module product navigation",
+      "footer": "application shell",
+      "brief": "统一首页与二级页产品导航；将咨询档案改造成可信记录账册；空状态展示有来源、不会写入用户数据的爱因斯坦四柱演示"
+    },
+    {
+      "date": "2026-08-06",
+      "scope": "five-secondary-products-v2",
+      "macrostructure": "Specialized Celestial Workbench Suite",
+      "genre": "atmospheric editorial instrument panel",
+      "theme": "studied-DNA from five supplied full-page references",
+      "nav": "one seven-module product navigation plus profile",
+      "footer": "application shell",
+      "references": ["mingpan.png", "liunian.png", "zhiye.png", "qinggan.png", "mingzi.png"],
+      "brief": "统一五张参考图互不一致的顶部分类；按真实 birth profile、time signals、advisor workspaces 和 consultations 重建五套不同页面结构，不展示虚构评分、合盘或结论"
+    },
+    {
+      "date": "2026-08-06",
+      "scope": "five-product-portals",
+      "macrostructure": "Constellation Workbench",
+      "genre": "atmospheric editorial instrument panel",
+      "theme": "studied-DNA with mingpan as the primary backbone",
+      "nav": "shared life-context navigation + desktop shell + mobile bottom tabs",
+      "footer": "application shell",
+      "references": ["mingpan.png", "liunian.png", "zhiye.png", "qinggan.png", "mingzi.png"],
+      "generatedAssets": [
+        "/portals/destiny-wheel.jpg",
+        "/portals/annual-trajectory.jpg",
+        "/portals/career-compass.jpg",
+        "/portals/relationship-heart.jpg",
+        "/portals/advisor-oracle.jpg"
+      ],
+      "brief": "重组命盘、流年、职业、情感和命运咨询五个产品门户；视觉来自五张参考图，但所有数字、信号与结论只读取真实计算或后端状态"
+    },
+    {
+      "date": "2026-08-06",
+      "scope": "app-secondary-pages",
+      "macrostructure": "Celestial Instrument Workbench + Long Document + Reference Workbench",
+      "genre": "atmospheric editorial instrument panel",
+      "theme": "design.md locked Destiny OS",
+      "nav": "desktop context bar + mobile bottom tabs",
+      "footer": "Ft5 Statement",
+      "generatedAssets": [
+        "/secondary/celestial-chart-instrument.jpg",
+        "/secondary/celestial-almanac.jpg",
+        "/secondary/celestial-oracle-archive.jpg"
+      ],
+      "brief": "二级页从统一换色升级为命盘仪器、历法运势与 AI 灵境三套场景；核心页使用独立视觉头图和业务事实区，其余术数页由路由视觉家族统一覆盖"
+    },
+    {
+      "date": "2026-08-06",
+      "scope": "app",
+      "macrostructure": "Workbench + Long Document + Reference Workbench",
+      "genre": "atmospheric",
+      "theme": "design.md locked Destiny OS",
+      "nav": "desktop context bar + pad rail + mobile bottom tabs",
+      "footer": "Ft5 Statement",
+      "brief": "全站桌面、H5 与安装版 PWA 统一重构；保留业务逻辑与后端契约"
+    },
+    {
+      "date": "2026-08-06",
+      "macrostructure": "Workbench",
+      "genre": "atmospheric luxury",
+      "theme": "studied-DNA",
+      "nav": "custom dashboard navigation",
+      "footer": "Ft5 Statement",
+      "generatedAssets": ["/home/destiny-cosmos-bg.jpg", "/home/celestial-emblems.jpg"]
+    },
+    {
+      "date": "2026-08-06",
+      "scope": "annual-forecast-reference-reconstruction",
+      "macrostructure": "Year Rail + Trajectory Observatory + Evidence Report",
+      "genre": "atmospheric editorial instrument panel",
+      "theme": "studied-DNA from liunian.png",
+      "nav": "shared seven-module product navigation",
+      "footer": "application shell",
+      "references": ["liunian.png"],
+      "generatedAssets": ["/portals/annual-trajectory.jpg"],
+      "brief": "按参考图重建流年三栏工作台，以有依据节点替代虚构运势分数；历史演示显示公开事实，用户数据存在时继续绘制真实时间信号"
+    },
+    {
+      "date": "2026-08-06",
+      "scope": "destiny-overview-reference-reconstruction",
+      "macrostructure": "Chart Instrument + Six-Domain Reading Matrix",
+      "genre": "atmospheric editorial instrument panel",
+      "theme": "studied-DNA from mingpan.png",
+      "nav": "shared seven-module product navigation",
+      "footer": "application shell",
+      "references": ["mingpan.png"],
+      "generatedAssets": ["/portals/destiny-wheel.jpg"],
+      "brief": "按参考图重建命盘双区页面；左侧高质感命盘体系导航仪、出生资料与四套确定性计算入口，右侧六领域解读矩阵及综合报告入口；导航仪明确不冒充个人排盘结果"
+    },
+    {
+      "date": "2026-08-06",
+      "scope": "advisor-conversation-reference-reconstruction",
+      "macrostructure": "History Rail + Advisor Dialogue + Guidance Profile",
+      "genre": "atmospheric editorial instrument panel",
+      "theme": "studied-DNA from mingzi.png",
+      "nav": "shared seven-module product navigation",
+      "footer": "application shell",
+      "references": ["mingzi.png"],
+      "generatedAssets": ["/portals/advisor-portrait-v2.png"],
+      "brief": "按参考图将命运咨询重建为三块独立工作面板；生成原创顾问肖像，并在真实咨询为空时展示带来源的爱因斯坦历史案例，保留计算、知识依据和记录边界"
+    },
+    {
+      "date": "2026-08-06",
+      "scope": "career-advisor-reference-reconstruction-v2",
+      "macrostructure": "Career Evidence Workbench",
+      "genre": "atmospheric editorial instrument panel",
+      "theme": "studied-DNA from zhiye.png under locked design.md",
+      "nav": "shared seven-module product navigation",
+      "footer": "application shell",
+      "references": ["zhiye.png"],
+      "generatedAssets": ["/portals/career-compass.jpg"],
+      "brief": "按参考图压缩为首屏职业证据仪、待验证方向与行动路径；雷达只统计真实工作区记录或可核对公开履历，拒绝虚构能力分和岗位匹配百分比"
+    }
+  ]
+}

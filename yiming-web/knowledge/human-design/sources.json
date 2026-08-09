@@ -1,0 +1,9 @@
+{
+  "method": "human-design",
+  "contentPolicy": "reference-only-until-license-and-trademark-review",
+  "sources": [
+    { "id": "human-design-official-materials", "title": "Human Design official educational materials", "role": "system-reference", "editionVerified": false, "ingestAllowed": false },
+    { "id": "human-design-policy-project", "title": "易明人类图基础层计算政策", "role": "project-policy", "editionVerified": true, "ingestAllowed": true }
+  ],
+  "notes": ["Human Design 名称、图形和教学材料需单独完成版权与商标评审。", "未获许可前不摄入原文、不复刻受保护图形。"]
+}

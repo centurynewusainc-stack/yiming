@@ -1,0 +1,11 @@
+{
+  "policyVersion": "ziwei-core-v1",
+  "verificationStatus": "pending-z1-cross-check",
+  "cases": [
+    { "id": "lunar-new-year-2024-noon", "input": { "birthDate": "2024-02-10", "birthTime": "12:00", "gender": "male" }, "expected": { "lunar": "甲辰年正月初一", "lifePalace": "申", "bodyPalace": "申", "lifeGanZhi": "壬申", "bureau": "金四局", "candidateZiwei": "亥" } },
+    { "id": "lunar-new-year-2023-zi", "input": { "birthDate": "2023-01-22", "birthTime": "00:00", "gender": "female" }, "expected": { "lunar": "癸卯年正月初一", "lifePalace": "寅", "bodyPalace": "寅", "lifeGanZhi": "甲寅", "bureau": "水二局", "candidateZiwei": "丑" } },
+    { "id": "mid-autumn-2024-you", "input": { "birthDate": "2024-09-17", "birthTime": "18:00", "gender": "female" }, "expected": { "lunar": "甲辰年八月十五", "lifePalace": "子", "bodyPalace": "午", "lifeGanZhi": "丙子", "bureau": "水二局", "candidateZiwei": "申" } },
+    { "id": "leap-month-rejected", "input": { "birthDate": "2023-03-22", "birthTime": "12:00", "gender": "male" }, "expectedError": "闰月出生" },
+    { "id": "zi-hour-start", "input": { "birthDate": "2024-02-10", "birthTime": "23:00", "gender": "male" }, "expected": { "hourBranch": "子", "dayBoundary": "civil-midnight" } }
+  ]
+}

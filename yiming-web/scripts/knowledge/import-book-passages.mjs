@@ -1,0 +1,10 @@
+import fs from 'node:fs'
+import path from 'node:path'
+
+const args = process.argv.slice(2); const value = (name) => { const index=args.indexOf(name); return index>=0?args[index+1]:undefined }; const has=(name)=>args.includes(name)
+const inputPath=value('--input'); const outputPath=value('--output'); if(!inputPath) throw new Error('用法：node scripts/knowledge/import-book-passages.mjs --input <json|jsonl> [--output <jsonl>] [--write]')
+const raw=fs.readFileSync(path.resolve(inputPath),'utf8'); const records=inputPath.endsWith('.jsonl')?raw.split('\n').filter(Boolean).map((line,index)=>{try{return JSON.parse(line)}catch{throw new Error(`输入第 ${index+1} 行不是有效 JSON`)}}):(()=>{const parsed=JSON.parse(raw);return Array.isArray(parsed)?parsed:parsed.passages||[parsed]})()
+const required=['passageId','bookId','editionId','domain','locator','originalText','normalizedText','licenseStatus','reviewStatus']; const ids=new Set()
+for(const [index,item] of records.entries()){for(const key of required)if(item[key]===undefined||item[key]==='')throw new Error(`第 ${index+1} 条缺少 ${key}`);if(ids.has(item.passageId))throw new Error(`重复 passageId: ${item.passageId}`);ids.add(item.passageId);if(!item.locator||typeof item.locator!=='object'||Array.isArray(item.locator)||!Object.keys(item.locator).length)throw new Error(`${item.passageId}: locator 不能为空`);if(item.originalText!==item.normalizedText&&item.ocrConfidence===undefined&&!['ai-suggested-human-approved','human-corrected-text'].includes(item.correctionProvenance))throw new Error(`${item.passageId}: 原文与校订文不同时必须记录 OCR 置信度或文字校订来源`)}
+const normalized=`${records.map((item)=>JSON.stringify(item)).join('\n')}\n`; console.log(`Validated ${records.length} passages; write=${has('--write')?'yes':'no'}`)
+if(has('--write')){if(!outputPath)throw new Error('--write 必须同时提供 --output');const target=path.resolve(outputPath);if(fs.existsSync(target)&&!has('--overwrite'))throw new Error('目标已存在；如确认覆盖请增加 --overwrite');fs.mkdirSync(path.dirname(target),{recursive:true});fs.writeFileSync(target,normalized);console.log(`Wrote ${target}`)}

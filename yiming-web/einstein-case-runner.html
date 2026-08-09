@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>爱因斯坦历史案例生成器</title>
+    <style>
+      :root { color-scheme: dark; font-family: Inter, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #080914; color: #ece7db; }
+      main { width: min(860px, calc(100vw - 48px)); padding: 32px; border: 1px solid #7d6338; border-radius: 20px; background: linear-gradient(145deg, #121426, #0b0c18); box-shadow: 0 24px 80px #000a; }
+      h1 { margin: 0 0 10px; color: #e9c884; font-family: Georgia, "Songti SC", serif; }
+      p { color: #aaa4b9; line-height: 1.7; }
+      button { padding: 12px 22px; border: 1px solid #d5ad5e; border-radius: 999px; color: #100d08; background: linear-gradient(135deg, #f4dea5, #c6933e); font-weight: 700; cursor: pointer; }
+      button:disabled { opacity: .55; cursor: wait; }
+      pre { min-height: 280px; max-height: 56vh; overflow: auto; white-space: pre-wrap; border-radius: 14px; padding: 18px; background: #050610; color: #c8c0d7; line-height: 1.6; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>阿尔伯特·爱因斯坦 · 真实命理案例</h1>
+      <p>使用项目现有确定性八字/大运流年引擎、DeepSeek 解读链路、本机历史记录与 PostgreSQL 咨询档案同步。执行过程会自动去重。</p>
+      <button id="run" type="button">开始实际计算并存储</button>
+      <pre id="status">等待执行。</pre>
+    </main>
+    <script type="module" src="/src/dev/einsteinCaseSeed.ts"></script>
+  </body>
+</html>

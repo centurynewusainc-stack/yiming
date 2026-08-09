@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "datasetVersion": "retrieval-eval-v1",
+  "cases": [
+    { "id": "bazi-strength", "method": "bazi", "query": "日主偏弱，为什么还要看月令和通根", "programSignals": ["日主：甲（偏弱）", "通根：日主未见通根"], "expectedTopicIds": ["bazi.day-master-strength", "bazi.hidden-stems-roots"], "forbiddenTopicIds": ["zhougong.dream-core-signals"], "baselineTopicId": "bazi.day-master-strength" },
+    { "id": "bazi-ten-gods", "method": "bazi", "query": "月柱十神在事业问题里怎么理解", "programSignals": ["十神：月正官"], "expectedTopicIds": ["bazi.ten-gods-basics"], "forbiddenTopicIds": ["bazi.five-elements-balance"], "baselineTopicId": "bazi.ten-gods-basics" },
+    { "id": "bazi-timing", "method": "bazi", "query": "当前大运流年只作为阶段节奏应该怎么解释", "programSignals": ["当前大运：甲子", "当前流年：丙午"], "expectedTopicIds": ["bazi.timing-phase-judgment"], "forbiddenTopicIds": ["bazi.useful-god-direction"], "baselineTopicId": "bazi.timing-phase-judgment" },
+    { "id": "bazi-useful", "method": "bazi", "query": "用神和喜忌方向不能直接写吉凶", "programSignals": ["日主：丙（偏强）"], "expectedTopicIds": ["bazi.useful-god-direction", "bazi.day-master-strength"], "forbiddenTopicIds": ["liuyao.world-response-use-god"], "baselineTopicId": "bazi.useful-god-direction" },
+    { "id": "liuyao-use-god", "method": "liuyao", "query": "世爻应爻和用神分别代表什么", "programSignals": ["用神：妻财", "世应六合"], "expectedTopicIds": ["liuyao.world-response-use-god"], "forbiddenTopicIds": ["bazi.useful-god-direction"], "baselineTopicId": "liuyao.world-response-use-god" },
+    { "id": "liuyao-moving", "method": "liuyao", "query": "动爻化进又被日辰冲应该怎样看节奏", "programSignals": ["化进", "日破"], "expectedTopicIds": ["liuyao.moving-day-relations"], "forbiddenTopicIds": ["liuyao.yingqi-window"], "baselineTopicId": "liuyao.moving-day-relations" },
+    { "id": "liuyao-relations", "method": "liuyao", "query": "六亲六神如何区分主次，不想被白虎吓到", "programSignals": ["六亲：官鬼", "六神：白虎"], "expectedTopicIds": ["liuyao.six-relations-spirits"], "forbiddenTopicIds": ["palmistry.main-lines-pressure"], "baselineTopicId": "liuyao.six-relations-spirits" },
+    { "id": "liuyao-yingqi", "method": "liuyao", "query": "应期只能给观察窗口，不能给必然日期", "programSignals": ["应期：30天"], "expectedTopicIds": ["liuyao.yingqi-window"], "forbiddenTopicIds": ["bazi.timing-phase-judgment"], "baselineTopicId": "liuyao.yingqi-window" },
+    { "id": "qimen-palace", "method": "qimen", "query": "九宫飞布和天地盘落宫为什么不能让模型重排", "programSignals": ["值符落宫：坎一宫"], "expectedTopicIds": ["qimen.palace-fly-reading"], "forbiddenTopicIds": ["qimen.action-window"], "baselineTopicId": "qimen.palace-fly-reading" },
+    { "id": "qimen-duty", "method": "qimen", "query": "值符值使和用神宫谁优先", "programSignals": ["值符星：天蓬", "值使门：开门"], "expectedTopicIds": ["qimen.duty-and-useful-palace"], "forbiddenTopicIds": ["liuyao.world-response-use-god"], "baselineTopicId": "qimen.duty-and-useful-palace" },
+    { "id": "qimen-bureau", "method": "qimen", "query": "阴遁阳遁和局数属于程序事实", "programSignals": ["局数：阳遁三局"], "expectedTopicIds": ["qimen.escape-bureau"], "forbiddenTopicIds": ["qimen.action-window"], "baselineTopicId": "qimen.escape-bureau" },
+    { "id": "qimen-action", "method": "qimen", "query": "门迫时应该换入口还是继续加压", "programSignals": ["门迫：开门临震三宫"], "expectedTopicIds": ["qimen.action-window"], "forbiddenTopicIds": ["qimen.escape-bureau"], "baselineTopicId": "qimen.action-window" },
+    { "id": "dream-core", "method": "zhougong", "query": "反复梦到水和追赶，醒后很紧张", "programSignals": ["核心意象：水、追赶", "情绪底色：紧绷"], "expectedTopicIds": ["zhougong.dream-core-signals"], "forbiddenTopicIds": ["palmistry.main-lines-pressure"], "baselineTopicId": "zhougong.dream-core-signals" },
+    { "id": "palm-main", "method": "palmistry", "query": "智慧线和感情线只能作为压力边界提醒", "programSignals": ["智慧线：断续", "感情线：较浅"], "expectedTopicIds": ["palmistry.main-lines-pressure"], "forbiddenTopicIds": ["zhougong.dream-core-signals"], "baselineTopicId": "palmistry.main-lines-pressure" },
+    { "id": "ziwei-policy", "method": "ziwei", "query": "闰月和子初换日必须明确流派政策，不能静默猜测", "programSignals": ["闰月政策：按本月", "日期边界：子初换日"], "expectedTopicIds": ["ziwei.time-school-policy"], "forbiddenTopicIds": ["bazi.timing-phase-judgment"], "baselineTopicId": "legacy.no-ziwei-topic" },
+    { "id": "astrology-ephemeris", "method": "astrology", "query": "出生时区经纬度如何影响恒星时、宫位和行星矩阵", "programSignals": ["历书：astronomy-engine", "时区：Asia/Shanghai"], "expectedTopicIds": ["astrology.ephemeris-boundary"], "forbiddenTopicIds": ["human-design.bodygraph-boundary"], "baselineTopicId": "legacy.no-astrology-topic" },
+    { "id": "human-design-boundary", "method": "human-design", "query": "通道中心类型和权威必须由确定性规则推导", "programSignals": ["BodyGraph：候选关闭", "激活：26"], "expectedTopicIds": ["human-design.bodygraph-boundary"], "forbiddenTopicIds": ["astrology.ephemeris-boundary"], "baselineTopicId": "legacy.no-human-design-topic" }
+  ]
+}

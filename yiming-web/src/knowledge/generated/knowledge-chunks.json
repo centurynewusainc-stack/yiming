@@ -1,0 +1,2914 @@
+{
+  "schemaVersion": 3,
+  "policyVersion": "destiny-knowledge-v2",
+  "buildId": "knowledge_0d2dbbcb6d85226044de",
+  "generatedAt": "deterministic",
+  "chunks": [
+    {
+      "id": "bazi.day-master-strength.what-it-is",
+      "topicId": "bazi.day-master-strength",
+      "version": "7202294f08eff65a",
+      "domain": "bazi",
+      "title": "日主强弱判断",
+      "section": "What It Is",
+      "content": "日主强弱是八字解释的第一层结构性判断：以日干为中心，结合月令、通根、生扶与克泄耗，评估日主在全盘中的承压与得气程度。它是路由判断，不是最终人生结论；强弱标签若缺少实质盘面依据，不得单独外推到性格或命运断言。\n\n解释必须以程序给出的实质字段为准，空白与仅标点壳一律视为缺失。\n\n仅标点壳不得充当主题定义。\n\n解释边界以程序实质字段为准，拒空壳与仅标点充数。\n\n主题解释必须以程序实质字段为准，拒空壳定义充数。\n\n解释范围止于可核对字段，不含空壳占位。\n\n主题边界不含未提供的装饰字段。\n\n主题边界不含嵌套空壳装饰字段。\n\n主题边界不含游戏解盘载荷中的空壳装饰字段。\n\n主题边界不含空壳议题行动投影。\n\n主题边界不含分享空壳议题行动投影。\n\n主题边界不含空壳知识框架投影。\n\n主题边界不含 actionLinks 证据空壳投影。\n\n主题边界不含报告时间窗句中空壳嵌入投影。",
+      "contentHash": "04d0bd39dee00326aa33d86c",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "滴天髓",
+        "子平真诠"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "bazi.day-master-strength.why-it-matters",
+      "topicId": "bazi.day-master-strength",
+      "version": "7202294f08eff65a",
+      "domain": "bazi",
+      "title": "日主强弱判断",
+      "section": "Why It Matters",
+      "content": "强弱决定后续权重：同样是财星、官杀或食伤，在日主偏强与偏弱时，含义与建议方向会完全不同。没有可靠强弱判断，十神与用神解释容易变成标签堆砌。\n\n空壳或仅标点盘面字段不能充当有效依据，未检出时应诚实说明，禁止编造。\n\n没有实质程序证据时，宁可不下阶段性结论。\n\n这决定解释是否能落到可观察、可撤回的行动，而不是术语展览。\n\n解释边界以程序实质字段为准，拒空壳与仅标点充数。\n\n盘面未检出时本主题不构成行动加码依据。\n\n空壳盘面下本主题不构成加码或改判依据。\n\n装饰字段缺失时不构成改判依据。\n\n嵌套空壳装饰字段不构成改判依据。\n\n插值估分与空壳评语不构成改判依据。\n\n空壳议题行动不构成加码或改判依据。\n\n分享空壳议题行动不构成加码或改判依据。\n\n句中空壳摘要嵌入不构成加码或改判依据。\n\n结论句中空壳嵌入不构成加码或改判依据。\n\n报告时间窗句中空壳嵌入不构成加码或改判依据。",
+      "contentHash": "7af1313c0c0c13d71f8cb9d9",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "滴天髓",
+        "子平真诠"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "bazi.day-master-strength.signals",
+      "topicId": "bazi.day-master-strength",
+      "version": "7202294f08eff65a",
+      "domain": "bazi",
+      "title": "日主强弱判断",
+      "section": "Signals",
+      "content": "- 月令是否对日主当令、生扶或克制（月支须实质，拒空壳）\n- 日干在地支是否通根，根气深浅与远近（日主拒仅标点）\n- 同类（比劫）与印星是否形成有效生扶链\n- 官杀、食伤、财星是否形成过重克泄耗\n- 表面多见同类，是否只是虚浮无根\n- dayMasterStrength.evidence 是否为实质证据句\n\n信号取值须实质可识别；空白或仅标点壳视为未检出，不得写入。\n- 拒把方法名或空标签当成已检出信号写入\n- 写入前须确认取值非空白且非仅标点\n- 装饰字段缺失时不得写入已检出清单\n- 嵌套 chartData 空壳字段不得进入已检出清单\n- 模拟估分点不得写入已检出吉凶标签\n- 分享议题行动字段须实质可识别，拒仅标点壳\n- 知识框架冒号后须实质可识别，拒仅标点壳\n- 云端 actionLinks.evidence 字符串须实质可识别，拒标签空壳",
+      "contentHash": "2ff8e5ec6aa2b4252221d7b9",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "滴天髓",
+        "子平真诠"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "bazi.day-master-strength.interpretation-rules",
+      "topicId": "bazi.day-master-strength",
+      "version": "7202294f08eff65a",
+      "domain": "bazi",
+      "title": "日主强弱判断",
+      "section": "Interpretation Rules",
+      "content": "- 先看月令，再看通根与生扶，最后看克泄耗，禁止只凭单一天干断强弱。\n- 用“偏强 / 偏弱 / 趋于平衡”表达，避免绝对化。\n- 强而有制与强而无制、弱而有生与弱而无救，必须分开陈述。\n- 强弱结论只作为后续用神与十神解释的输入，不得直接翻译成吉凶命运，也不是每日运势。\n- 证据冲突时，明确写出不确定，并列出主要支持与反对信号。\n- 议题行动对齐：强弱只服务结构解释；行动建议须贴合议题（感情低压力试探、事业先验证条件、财运先定止损与观察窗、家庭先谈清一件事、综合运势先稳住节奏再加减码），不得把强弱写成命定吉凶。\n- 空白或仅标点盘面字段一律视为未检出，不得据此扩写结论。\n- 空壳/插值评语一律按未检出处理，禁止用大吉凶标签充数\n- 分享空壳议题行动嵌入段一律按未检出处理，禁止用占位符充数\n- 句中空壳摘要嵌入一律按未检出处理；剥离时不得吞掉后续实质正文\n- 报告 timeline/actionPlan/explanation 句中空壳嵌入一律按未检出处理",
+      "contentHash": "7f54e63e2b6a9efdd3ef660b",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "滴天髓",
+        "子平真诠"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "bazi.day-master-strength.common-misreadings",
+      "topicId": "bazi.day-master-strength",
+      "version": "7202294f08eff65a",
+      "domain": "bazi",
+      "title": "日主强弱判断",
+      "section": "Common Misreadings",
+      "content": "- 看见一个比肩就断身强\n- 只数地支个数，忽略月令季节\n- 身弱却不检查是否有印比救援\n- 把“身强/身弱”直接当成性格或运势口号\n- 证据冲突时仍给出斩钉截铁的强弱判决\n- 把空白/仅标点日主或证据壳（如「日主：—」「证据：·」）当成有效强弱依据\n\n把空壳或仅标点字段当成已检出证据，属于高频误读。\n\n把空白/仅标点字段当成已检出证据继续扩写，属于高频误读。\n- 无实质盘面时不得把空壳标签写成已读结论\n- 不得用空壳标签冒充已完成盘面核对\n- 不得把未提供的本命佛等装饰字段写成已排盘结论\n- 不得把嵌套空壳装饰字段写成已排盘结论\n- 不得把插值估分点伪造大吉/凶评语冒充已读\n- 不得把分享快照空壳议题行动当成已给出行动建议\n- 不得把知识框架：— 或知识依据仅标点当成已给出知识框架\n- 不得把详情/分享结论句中空壳嵌入当成有效判断正文",
+      "contentHash": "c2a88243c9bd3e863788f9dc",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "滴天髓",
+        "子平真诠"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "bazi.day-master-strength.output-guidance",
+      "topicId": "bazi.day-master-strength",
+      "version": "7202294f08eff65a",
+      "domain": "bazi",
+      "title": "日主强弱判断",
+      "section": "Output Guidance",
+      "content": "- 先给出强弱判断，再给主要证据链（月令、根气、生扶或克泄）。\n- 证据不足时使用“倾向”措辞，并指出还缺什么关键信息。\n- 在 `divinationBasis.coreSignals` 中可用“知识依据：日主强弱判断”标记。\n- 禁止恐吓式表达，禁止把强弱写成必然人生结局。\n- 空壳或仅标点字段一律视为未检出，诚实说明后跳过，禁止编造。\n- 空壳字段先写未检出，再给可撤回观察建议，禁止补造细节\n- 未检出时明确写未检出，禁止用方法名顶替证据\n- 本命佛等未提供字段须跳过，禁止补造名号\n- 嵌套空壳本命佛/空性格数组须剥离后再输出\n- 评语未检出时写明未检出；插值点禁止补造吉凶标签\n- 分享落盘时剥离空壳议题行动，再按类别回填\n- 列表/同步/记忆改写知识框架时剥离仅标点 payload\n- 结论字段与列表摘要同源 sanitizeConsultationSummary",
+      "contentHash": "8527aa7ff34f48b402a43758",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "滴天髓",
+        "子平真诠"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "bazi.five-elements-balance.what-it-is",
+      "topicId": "bazi.five-elements-balance",
+      "version": "439aee89637b08ec",
+      "domain": "bazi",
+      "title": "五行旺衰与平衡",
+      "section": "What It Is",
+      "content": "五行平衡主题关注金木水火土在命盘中的分布、当令与生克流转。它不是简单计数游戏，而是判断哪一类力量过旺、过弱，以及力量是否形成可用的流通。\n\n解释必须以程序给出的实质字段为准，空白与仅标点壳一律视为缺失；未识别干支不得默认成「土」参与旺衰。\n\n仅标点壳不得充当主题定义。\n\n主题边界以程序实质字段为准，拒空壳定义。\n\n解释边界以程序实质字段为准，拒空壳与仅标点充数。\n\n空壳或仅标点不得充当主题定义依据。\n\n解释范围止于可核对字段，不含空壳占位。\n\n主题边界不含未提供的装饰字段。\n\n主题解释不含云端空壳线索投影。\n\n主题边界不含游戏解盘载荷中的空壳装饰字段。\n\n主题边界不含模拟兜底伪造的吉凶评语。\n\n主题边界不含分享空壳议题行动投影。\n\n主题边界不含空壳知识框架投影。\n\n主题边界不含 actionLinks 证据空壳投影。\n\n主题边界不含报告时间窗句中空壳嵌入投影。",
+      "contentHash": "209fe85ed0e02977e6686678",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "滴天髓",
+        "穷通宝典"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.qiongtongbaojian",
+          "editionId": "edition.qiongtongbaojian.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "bazi.five-elements-balance.why-it-matters",
+      "topicId": "bazi.five-elements-balance",
+      "version": "439aee89637b08ec",
+      "domain": "bazi",
+      "title": "五行旺衰与平衡",
+      "section": "Why It Matters",
+      "content": "五行结构决定后续调候与方向感：过旺之行容易霸局，过弱之行难以成用。报告若只报“缺水”“火多”而不说明结构意义，就会沦为空话。\n\n空壳或仅标点盘面字段不能充当有效依据，未检出时应诚实说明，禁止编造。\n\n没有实质程序证据时，宁可不下阶段性结论。\n\n这决定解释是否能落到可观察、可撤回的行动，而不是术语展览。\n\n解释边界以程序实质字段为准，拒空壳与仅标点充数。\n\n无实质盘面时本主题不构成结论依据，只保留边界提醒。\n\n空壳盘面下本主题不构成加码或改判依据。\n\n装饰字段缺失时不构成改判依据。\n\n嵌套空壳装饰字段不构成改判依据。\n\n插值估分与空壳评语不构成改判依据。\n\n模拟兜底估分不构成改判或加码依据。\n\n分享空壳议题行动不构成加码或改判依据。\n\n空壳知识框架不构成加码或改判依据。\n\nactionLinks 证据空壳不构成加码或改判依据。\n\n报告时间窗句中空壳嵌入不构成加码或改判依据。",
+      "contentHash": "579a3e50643d6639c9a25e06",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "滴天髓",
+        "穷通宝典"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.qiongtongbaojian",
+          "editionId": "edition.qiongtongbaojian.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "bazi.five-elements-balance.signals",
+      "topicId": "bazi.five-elements-balance",
+      "version": "439aee89637b08ec",
+      "domain": "bazi",
+      "title": "五行旺衰与平衡",
+      "section": "Signals",
+      "content": "- 天干地支五行计数与重复度（干支须实质可识别）\n- 月令所属五行及其对全局的主导作用\n- 生克链条是否顺畅（有生、有泄、有制）\n- 某一行是否既无根又无生，或既当令又重叠\n- 与日主强弱判断是否同向或冲突\n- 未识别干支不得默认成「土」参与旺衰统计\n\n信号取值须实质可识别，拒仅标点空壳充数。\n- 未识别干支不得默认成「土」后继续做旺衰加减\n- 取值须实质可识别；空白与仅标点一律视为未检出\n- 空壳取值不得进入 Signals 输出清单\n- 装饰字段缺失时不得写入已检出清单\n- 列表摘要嵌入线索须实质可识别，拒仅标点壳\n- 空壳评语与插值点不得写入已检出吉凶标签\n- 议题行动嵌入段须实质可识别，拒仅标点壳\n- 报告 coreSignals 须实质可识别，拒标签后仅标点壳\n- 云端 actionLinks.evidence 字符串须实质可识别，拒标签空壳",
+      "contentHash": "22c4730350046d16f863a64e",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "滴天髓",
+        "穷通宝典"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.qiongtongbaojian",
+          "editionId": "edition.qiongtongbaojian.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "bazi.five-elements-balance.interpretation-rules",
+      "topicId": "bazi.five-elements-balance",
+      "version": "439aee89637b08ec",
+      "domain": "bazi",
+      "title": "五行旺衰与平衡",
+      "section": "Interpretation Rules",
+      "content": "- 先识别月令主导，再看全局分布，禁止只按八个字简单加减。\n- 区分“数量多”与“真正有力”：有根、得令、得生者优先。\n- 讲平衡时必须说明对日主的影响，而不是孤立谈五行美学。\n- 调候与流通优先于口号式“缺啥补啥”。\n- 与日主强弱结论冲突时，以结构化证据重估，不得强行圆场。\n- 议题行动对齐：五行平衡只解释结构流通；行动建议须贴合议题（感情低压力试探、事业先验证条件、财运先定止损与观察窗、家庭先谈清一件事、综合运势先稳住节奏再加减码），禁止把缺行写成人生领域必然失败。\n- 空白或仅标点盘面字段一律视为未检出，不得据此扩写结论。\n- 空壳装饰字段（含嵌套 chartData）一律按未检出处理，禁止补造\n- 空壳议题行动嵌入段一律按未检出处理\n- 报告 coreSignals 标签空壳一律按未检出处理；解锁闸门须检查 fullReport\n- 本机与云端结论/长文句中空壳嵌入一律按未检出处理，禁止本机覆盖回脏列表",
+      "contentHash": "19a0de885ee368fea9f20a98",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "滴天髓",
+        "穷通宝典"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.qiongtongbaojian",
+          "editionId": "edition.qiongtongbaojian.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "bazi.five-elements-balance.common-misreadings",
+      "topicId": "bazi.five-elements-balance",
+      "version": "439aee89637b08ec",
+      "domain": "bazi",
+      "title": "五行旺衰与平衡",
+      "section": "Common Misreadings",
+      "content": "- 把五行统计百分比直接当命运结论\n- 看见某行计数为 0 就断言人生对应领域必然失败\n- 忽略月令，只看天干亮出的五行\n- 用现代鸡汤替换生克逻辑\n- 把“补某行”理解成消费迷信，而不是结构方向提示\n- 把空白/仅标点五行证据壳当成旺衰统计结果去断言领域成败\n- 把未识别干支默认成「土」后继续做旺衰加减，伪造流通结论\n- 缺四柱或干支空壳时仍输出「五行占比结论」，把未排盘当成已统计旺衰\n- 盘面未检出时禁止用印象补写方法细节充数\n- 不得把未提供字段写成已排盘结论\n- 不得把云端固化的空壳程序线索当成已读盘面\n- 不得把游戏解盘 JSON 里的空壳装饰字段写成已读结论\n- 不得把空壳议题行动嵌入段当成已给出行动建议\n- 不得把知识框架：— 或知识依据仅标点当成已给出知识框架\n- 不得把详情/分享结论句中空壳嵌入当成有效判断正文\n- 不得把报告 timeline/actionPlan 句中空壳嵌入当成有效时间窗或动作",
+      "contentHash": "828dac36114cb9a26dadb299",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "滴天髓",
+        "穷通宝典"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.qiongtongbaojian",
+          "editionId": "edition.qiongtongbaojian.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "bazi.five-elements-balance.output-guidance",
+      "topicId": "bazi.five-elements-balance",
+      "version": "439aee89637b08ec",
+      "domain": "bazi",
+      "title": "五行旺衰与平衡",
+      "section": "Output Guidance",
+      "content": "- 指出最旺、最弱与关键流转关系，并说明它们如何影响当前问题。\n- 建议方向必须能回溯到结构证据，不能只给颜色/方位娱乐项。\n- 引用本主题时标记“知识依据：五行旺衰与平衡”。\n- 保持克制：平衡是解释框架，不是医疗或投资保证。\n- 空壳或仅标点字段一律视为未检出，诚实说明后跳过，禁止编造。\n- 无实质五行证据时，不得凭印象补写旺衰或领域成败。\n- 空壳字段先写未检出，再给可撤回观察建议，禁止补造细节\n- 未检出时明确写未检出，禁止用方法名顶替证据\n- 本命佛等未提供字段须跳过，禁止补造名号\n- 嵌套空壳本命佛/空性格数组须剥离后再输出\n- 模拟兜底须标明模拟估分，禁止补造大吉凶\n- 分享落盘时剥离空壳议题行动，再按类别回填\n- 列表/同步/记忆改写知识框架时剥离仅标点 payload\n- 结论字段与列表摘要同源 sanitizeConsultationSummary",
+      "contentHash": "051b736823680c8811bdc591",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "滴天髓",
+        "穷通宝典"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.qiongtongbaojian",
+          "editionId": "edition.qiongtongbaojian.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "bazi.hidden-stems-roots.what-it-is",
+      "topicId": "bazi.hidden-stems-roots",
+      "version": "9f403683611fe343",
+      "domain": "bazi",
+      "title": "藏干与通根",
+      "section": "What It Is",
+      "content": "藏干是地支内部的天干成分；通根指日主或某干在地支中得到同气支撑。二者决定天干力量是否扎实，是强弱判断的底层证据，而不是额外装饰字段或空壳标签。\n\n解释必须以程序给出的实质字段为准，空白与仅标点壳一律视为缺失；无根透干不得写成强旺定论。\n\n仅标点壳不得充当主题定义。\n\n主题边界以程序实质字段为准，拒空壳定义。\n\n解释边界以程序实质字段为准，拒空壳与仅标点充数。\n\n空壳或仅标点不得充当主题定义依据。\n\n本主题只解释可核对的程序字段，不发明缺失盘面。\n\n主题边界不含未提供的装饰字段。\n\n主题边界不含嵌套空壳装饰字段。\n\n主题边界不含游戏解盘载荷中的空壳装饰字段。\n\n主题边界不含空壳议题行动投影。\n\n主题边界不含分享空壳议题行动投影。\n\n主题边界不含空壳知识框架投影。\n\n主题边界不含 actionLinks 证据空壳投影。\n\n主题边界不含报告时间窗句中空壳嵌入投影。",
+      "contentHash": "2d0a25c022928e31e15fad16",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "滴天髓",
+        "子平真诠"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "bazi.hidden-stems-roots.why-it-matters",
+      "topicId": "bazi.hidden-stems-roots",
+      "version": "9f403683611fe343",
+      "domain": "bazi",
+      "title": "藏干与通根",
+      "section": "Why It Matters",
+      "content": "只看天干透出容易虚断。通根与藏干把“看得见的字”和“站得住的气”分开，避免把虚浮透干写成命定强旺，也避免把无根财官误判为可任。\n\n空壳或仅标点盘面字段不能充当有效依据，未检出时应诚实说明，禁止编造。\n\n没有实质程序证据时，宁可不下阶段性结论。\n\n这决定解释是否能落到可观察、可撤回的行动，而不是术语展览。\n\n解释边界以程序实质字段为准，拒空壳与仅标点充数。\n\n无实质盘面时本主题不构成结论依据，只保留边界提醒。\n\n空壳盘面下本主题不构成加码或改判依据。\n\n装饰字段缺失时不构成改判依据。\n\n嵌套空壳装饰字段不构成改判依据。\n\n插值估分与空壳评语不构成改判依据。\n\n空壳议题行动不构成加码或改判依据。\n\n分享空壳议题行动不构成加码或改判依据。\n\n句中空壳摘要嵌入不构成加码或改判依据。\n\n结论句中空壳嵌入不构成加码或改判依据。\n\n报告时间窗句中空壳嵌入不构成加码或改判依据。",
+      "contentHash": "e20e839293f1c2d0d6990d25",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "滴天髓",
+        "子平真诠"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "bazi.hidden-stems-roots.signals",
+      "topicId": "bazi.hidden-stems-roots",
+      "version": "9f403683611fe343",
+      "domain": "bazi",
+      "title": "藏干与通根",
+      "section": "Signals",
+      "content": "- hiddenStems：各支藏干列表（干支标签须实质，拒仅标点空壳）\n- dayMasterRoots：日主通根所在柱位（日主字段拒空壳与仅标点）\n- 月令藏干是否当令，是否与日主同气（当令权重大于远程通根）\n- 透干是否有根，根气远近深浅；无根透干不得写成强旺定论\n- 信号取值须实质可识别；空白或仅标点壳视为未检出，不得写入\n- 通根柱位为空壳时不得写「有根/无根」定论或伪造柱位列表\n- 空壳取值不得进入 Signals 输出清单\n- 装饰字段缺失时不得写入已检出清单\n- 列表摘要嵌入线索须实质可识别，拒仅标点壳\n- 空壳评语与插值点不得写入已检出吉凶标签\n- 议题行动嵌入段须实质可识别，拒仅标点壳\n- 报告 coreSignals 须实质可识别，拒标签后仅标点壳\n- 云端 actionLinks.evidence 字符串须实质可识别，拒标签空壳",
+      "contentHash": "0e7175d89ea7d486980b0598",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "滴天髓",
+        "子平真诠"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "bazi.hidden-stems-roots.interpretation-rules",
+      "topicId": "bazi.hidden-stems-roots",
+      "version": "9f403683611fe343",
+      "domain": "bazi",
+      "title": "藏干与通根",
+      "section": "Interpretation Rules",
+      "content": "- 必须以程序给出的 hiddenStems 与 dayMasterRoots 为准，不得凭印象补根或改藏干。\n- 先报通根位置与深浅，再谈日主强弱与十神任事能力；无根透干不得写成强旺定论。\n- 月令藏干当令时权重大，远程通根与月令通根要分开陈述，避免混为一谈。\n- 通根证据冲突时，明确写出不确定，并列出支持与反对信号，而不是强行定论。\n- 议题行动对齐：通根证据只服务结构解释；行动建议须贴合议题（感情低压力试探、事业先验证条件、财运先定止损与观察窗、家庭先谈清一件事、综合运势先稳住节奏再加减码），不得写成命定强弱终身不变。\n- 空白或仅标点盘面字段一律视为未检出，不得据此扩写结论。\n- 模拟兜底与插值估分一律按未检出评语处理，禁止吉凶标签充数\n- 报告 coreSignals 标签空壳一律按未检出处理；解锁闸门须检查 fullReport\n- 本机与云端结论/长文句中空壳嵌入一律按未检出处理，禁止本机覆盖回脏列表",
+      "contentHash": "273c14b4c31ced3bdce61a9b",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "滴天髓",
+        "子平真诠"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "bazi.hidden-stems-roots.common-misreadings",
+      "topicId": "bazi.hidden-stems-roots",
+      "version": "9f403683611fe343",
+      "domain": "bazi",
+      "title": "藏干与通根",
+      "section": "Common Misreadings",
+      "content": "- 看见比肩就断身强，不检查地支是否通根，把虚浮同类写成可任财官。\n- 把所有藏干都当成已经透干的同等力量，忽略本气、中气、余气权重差异。\n- 忽略月令当令，只数地支里有没有同气字，导致季节权重大小颠倒。\n- 把程序启发式通根证据直接翻译成“命定强弱终身不变”。\n- 把空白或仅标点盘面字段当成有效信号，编造结论。\n\n把空白/仅标点字段当成已检出证据继续扩写，属于高频误读。\n- 无实质盘面时不得把空壳标签写成已读结论\n- 不得用空壳标签冒充已完成盘面核对\n- 不得把未提供的本命佛等装饰字段写成已排盘结论\n- 不得把游戏解盘 JSON 里的空壳装饰字段写成已读结论\n- 不得把空壳议题行动嵌入段当成已给出行动建议\n- 不得把报告 coreSignals 标签空壳（如用神：—）当成已检出程序线索\n- 不得把详情/分享结论句中空壳嵌入当成有效判断正文",
+      "contentHash": "f6a3e2eaa1e399bb9d758dfd",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "滴天髓",
+        "子平真诠"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "bazi.hidden-stems-roots.output-guidance",
+      "topicId": "bazi.hidden-stems-roots",
+      "version": "9f403683611fe343",
+      "domain": "bazi",
+      "title": "藏干与通根",
+      "section": "Output Guidance",
+      "content": "- 在解释强弱或十神时，至少引用一处通根或藏干证据，并说明它如何约束结论边界。\n- 若日主无根或通根冲突，必须明确写出不确定，并提示用户以现实反馈复盘，而不是强行定论。\n- 标记“知识依据：藏干与通根”，避免把启发式通根写成绝对命运。\n- 空壳或仅标点字段一律视为未检出，诚实说明后跳过，禁止编造。\n- 无实质通根/藏干证据时，不得凭印象补根或改藏干。\n- 空壳字段先写未检出，再给可撤回观察建议，禁止补造细节\n- 未检出时明确写未检出，禁止用方法名顶替证据\n- 本命佛等未提供字段须跳过，禁止补造名号\n- 写入解盘 JSON 前须剥离空壳本命佛与空性格数组\n- 模拟兜底须标明模拟估分，禁止补造大吉凶\n- 解析报告 JSON 时剥离空壳 coreSignals；解锁时以 full 面空壳为准重写\n- 结论字段与列表摘要同源 sanitizeConsultationSummary",
+      "contentHash": "8a4c9b481df815ebdb9e15a9",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "滴天髓",
+        "子平真诠"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "bazi.ten-gods-basics.what-it-is",
+      "topicId": "bazi.ten-gods-basics",
+      "version": "c67f4af1bacbb4e0",
+      "domain": "bazi",
+      "title": "十神基础角色",
+      "section": "What It Is",
+      "content": "十神是以日干为基准，将其他天干（及可延伸的地支藏干）映射为比劫、印星、食伤、财星、官杀等功能角色的关系语言。它描述“关系与作用”，不是固定人设；同一十神在不同格局与问题上的权重也不同，必须依附盘面再落到行动。\n\n解释必须以程序给出的实质字段为准，空白与仅标点壳一律视为缺失。\n\n仅标点壳不得充当主题定义。\n\n解释边界以程序实质字段为准，拒空壳与仅标点充数。\n\n主题解释必须以程序实质字段为准，拒空壳定义充数。\n\n解释范围止于可核对字段，不含空壳占位。\n\n主题边界不含未提供的装饰字段。\n\n主题边界不含嵌套空壳装饰字段。\n\n主题边界不含游戏解盘载荷中的空壳装饰字段。\n\n主题边界不含空壳议题行动投影。\n\n主题边界不含分享空壳议题行动投影。\n\n主题边界不含空壳知识框架投影。\n\n主题边界不含 actionLinks 证据空壳投影。\n\n主题边界不含报告时间窗句中空壳嵌入投影。",
+      "contentHash": "0ff26389ee42810fd3a35e46",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "子平真诠",
+        "滴天髓"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "bazi.ten-gods-basics.why-it-matters",
+      "topicId": "bazi.ten-gods-basics",
+      "version": "c67f4af1bacbb4e0",
+      "domain": "bazi",
+      "title": "十神基础角色",
+      "section": "Why It Matters",
+      "content": "十神把抽象五行关系转成可解释的行动语义：资源、输出、约束、财富、同伴等。没有十神层，报告只能重复五行名词，难以回答用户的现实问题。\n\n空壳或仅标点盘面字段不能充当有效依据，未检出时应诚实说明，禁止编造。\n\n没有实质程序证据时，宁可不下阶段性结论。\n\n这决定解释是否能落到可观察、可撤回的行动，而不是术语展览。\n\n解释边界以程序实质字段为准，拒空壳与仅标点充数。\n\n盘面未检出时本主题不构成行动加码依据。\n\n空壳盘面下本主题不构成加码或改判依据。\n\n装饰字段缺失时不构成改判依据。\n\n空壳摘要线索不构成加码或改判依据。\n\n游戏解盘空壳装饰字段不构成加码依据。\n\n模拟兜底估分不构成改判或加码依据。\n\n分享空壳议题行动不构成加码或改判依据。\n\n空壳知识框架不构成加码或改判依据。\n\nactionLinks 证据空壳不构成加码或改判依据。\n\n报告时间窗句中空壳嵌入不构成加码或改判依据。",
+      "contentHash": "536d0d52d7180b2ab2b33e03",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "子平真诠",
+        "滴天髓"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "bazi.ten-gods-basics.signals",
+      "topicId": "bazi.ten-gods-basics",
+      "version": "c67f4af1bacbb4e0",
+      "domain": "bazi",
+      "title": "十神基础角色",
+      "section": "Signals",
+      "content": "- 日主确定后，各可见天干对应的十神\n- 某类十神是否重复、得根、透出或受制\n- 十神组合是否与日主强弱同向（如身强任财官，身弱累财官）\n- 主导十神与问题域（事业、关系、现金流等）是否相关\n- 程序派生的十神列表与命盘结构是否一致\n- 信号字段须为实质文本；空白或仅标点壳视为未检出，不得写入\n- 无实质干支时不得按十神词典外推性格或命运\n- 取值须实质可识别；空白与仅标点一律视为未检出\n- 空壳取值不得进入 Signals 输出清单\n- 未提供字段不得进入已检出信号列表\n- 列表摘要嵌入线索须实质可识别，拒仅标点壳\n- 空壳评语与插值点不得写入已检出吉凶标签\n- 议题行动嵌入段须实质可识别，拒仅标点壳\n- 报告 coreSignals 须实质可识别，拒标签后仅标点壳\n- 云端 actionLinks.evidence 字符串须实质可识别，拒标签空壳",
+      "contentHash": "bc764cd18ac486b9104c6602",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "子平真诠",
+        "滴天髓"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "bazi.ten-gods-basics.interpretation-rules",
+      "topicId": "bazi.ten-gods-basics",
+      "version": "c67f4af1bacbb4e0",
+      "domain": "bazi",
+      "title": "十神基础角色",
+      "section": "Interpretation Rules",
+      "content": "- 必须先定日主，再推十神；不得凭印象贴标签。\n- 十神是功能角色：先讲结构作用，再翻译成生活语言。\n- 优先解读重复、得令、有根的十神，弱化孤立虚浮者。\n- 同一十神在身强/身弱下意义不同，必须结合强弱主题。\n- 类别回扣：事业→官杀与食伤输出，财运→财星与资源节奏，感情→财星/食伤与互动边界，家庭→印星与责任承托；不得脱题堆砌十神词典。\n- 同十神消歧：财星在感情侧重互动付出边界，在财运侧重资源收益；官杀在事业侧重岗位规则，在综合侧重外部压力节奏；印星在家庭侧重承托支持。\n- 议题行动对齐：行动建议须贴合议题（感情低压力试探、事业先验证条件、财运先定止损与观察窗、家庭先谈清一件事、综合运势先稳住节奏再加减码），十神只解释功能角色，不得写成命定宣判。\n- 输出时区分“盘面信号”与“生活建议”，建议必须能回到信号。\n- 空白或仅标点盘面字段一律视为未检出，不得据此扩写结论。",
+      "contentHash": "f0f0a98819b9e5a55ad2a1c8",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "子平真诠",
+        "滴天髓"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "bazi.ten-gods-basics.common-misreadings",
+      "topicId": "bazi.ten-gods-basics",
+      "version": "c67f4af1bacbb4e0",
+      "domain": "bazi",
+      "title": "十神基础角色",
+      "section": "Common Misreadings",
+      "content": "- 正官=当官、偏财=横财等词典式迷信\n- 忽视强弱，把官杀一律当压力或机会\n- 只看一个透干，忽略整体组合\n- 用十神名称替代论证过程\n- 把十神当固定人格标签，否认情境差异\n- 把空壳十神标签（如「十神：月—」「summary 仅含 ·」）当成程序派生结果去扩写\n- 在缺少实质干支时仍按十神词典外推性格或命运断言\n\n把空白/仅标点字段当成已检出证据继续扩写，属于高频误读。\n- 无实质盘面时不得把空壳标签写成已读结论\n- 不得把未提供字段写成已排盘结论\n- 不得把未提供的本命佛等装饰字段写成已排盘结论\n- 不得把游戏解盘 JSON 里的空壳装饰字段写成已读结论\n- 不得把空壳议题行动嵌入段当成已给出行动建议\n- 不得把报告 coreSignals 标签空壳（如用神：—）当成已检出程序线索\n- 不得把详情/分享结论句中空壳嵌入当成有效判断正文",
+      "contentHash": "9fc6e5cf147c30eb9520a5e5",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "子平真诠",
+        "滴天髓"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "bazi.ten-gods-basics.output-guidance",
+      "topicId": "bazi.ten-gods-basics",
+      "version": "c67f4af1bacbb4e0",
+      "domain": "bazi",
+      "title": "十神基础角色",
+      "section": "Output Guidance",
+      "content": "- 点名与当前问题最相关的一到三个十神，并说明其结构功能；月柱十神可写成“十神：月劫财”这类短标签。\n- 把术语翻译成用户能懂的现实语言，但保留可追溯的术数依据。\n- 引用本主题时标记“知识依据：十神基础角色”。\n- 若输入 JSON 已含 `tenGods`，必须以该确定性结果为准，不得改算。\n- 空壳或仅标点字段一律视为未检出，诚实说明后跳过，禁止编造。\n- 无实质字段时只保留边界提醒，禁止补造盘面细节\n- 未检出时明确写未检出，禁止用方法名顶替证据\n- 本命佛等未提供字段须跳过，禁止补造名号\n- 写入解盘 JSON 前须剥离空壳本命佛与空性格数组\n- 模拟兜底须标明模拟估分，禁止补造大吉凶\n- 解析报告 JSON 时剥离空壳 coreSignals；解锁时以 full 面空壳为准重写\n- 结论字段与列表摘要同源 sanitizeConsultationSummary",
+      "contentHash": "b3efa39a8bea3a8bb861e9d7",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "子平真诠",
+        "滴天髓"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "bazi.timing-phase-judgment.what-it-is",
+      "topicId": "bazi.timing-phase-judgment",
+      "version": "29dd71b0da14a76c",
+      "domain": "bazi",
+      "title": "阶段与时机判断",
+      "section": "What It Is",
+      "content": "时机主题关注“现在处于什么结构阶段、近中期更适合进取还是收束”。`bazi-time-v1` 已提供顺逆排、起运时间、大运、流年和当前流月/流日/流时的确定性结构；解释必须依附这些程序字段与问题上下文，没有实质盘面线索时不编造应期或阶段结论，也不输出逐日运势。\n\n解释必须以程序给出的实质字段为准，空白与仅标点壳一律视为缺失。\n\n仅标点壳不得充当主题定义。\n\n解释边界以程序实质字段为准，拒空壳与仅标点充数。\n\n主题解释必须以程序实质字段为准，拒空壳定义充数。\n\n解释范围止于可核对字段，不含空壳占位。\n\n主题边界不含未提供的装饰字段。\n\n主题边界不含嵌套空壳装饰字段。\n\n主题边界不含游戏解盘载荷中的空壳装饰字段。\n\n主题边界不含空壳议题行动投影。\n\n主题边界不含分享空壳议题行动投影。\n\n主题边界不含空壳知识框架投影。\n\n主题边界不含 actionLinks 证据空壳投影。\n\n主题边界不含报告时间窗句中空壳嵌入投影。",
+      "contentHash": "de3a0f0d8c2916f6b01a118a",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "滴天髓",
+        "子平真诠"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "bazi.timing-phase-judgment.why-it-matters",
+      "topicId": "bazi.timing-phase-judgment",
+      "version": "29dd71b0da14a76c",
+      "domain": "bazi",
+      "title": "阶段与时机判断",
+      "section": "Why It Matters",
+      "content": "总纲要求产品回答“你现在在哪一阶段”。没有阶段意识，报告会变成静态性格素描，无法支持决策；仅标点阶段壳也不能冒充已有阶段判断。\n\n空壳或仅标点盘面字段不能充当有效依据，未检出时应诚实说明，禁止编造。\n\n没有实质程序证据时，宁可不下阶段性结论，也不编造应期窗口或逐日运势。\n\n空壳字段不得充当有效依据。\n\n解释边界以程序实质字段为准，拒空壳与仅标点充数。\n\n无实质盘面时本主题不构成结论依据，只保留边界提醒。\n\n空壳盘面下本主题不构成加码或改判依据。\n\n装饰字段缺失时不构成改判依据。\n\n嵌套空壳装饰字段不构成改判依据。\n\n游戏解盘空壳装饰字段不构成加码依据。\n\n模拟兜底估分不构成改判或加码依据。\n\n分享空壳议题行动不构成加码或改判依据。\n\n空壳知识框架不构成加码或改判依据。\n\nactionLinks 证据空壳不构成加码或改判依据。\n\n报告时间窗句中空壳嵌入不构成加码或改判依据。",
+      "contentHash": "b2b756601c7bdd4ddfcf88ab",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "滴天髓",
+        "子平真诠"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "bazi.timing-phase-judgment.signals",
+      "topicId": "bazi.timing-phase-judgment",
+      "version": "29dd71b0da14a76c",
+      "domain": "bazi",
+      "title": "阶段与时机判断",
+      "section": "Signals",
+      "content": "- `currentTime.daYun / liuNian / transit` 及其 `policyVersion`\n- 大运与流年天干相对日主的十神、流转地支与本命四支的冲合刑害半合\n- 当前问题的时间敏感度（紧急/可等待）\n- 日主强弱与用神方向是否支持主动扩张\n- 十神组合提示的压力期、积累期或表达期特征\n- 日支与月支六冲/六合/六害/相刑/半合（程序启发式）\n- 日支与时支六冲/六合/六害/相刑/半合（程序启发式）\n- 日支与年支六冲/六合/六害/相刑/半合（程序启发式）\n- 月支与时支六冲/六合/六害/相刑/半合（程序启发式）\n- 年支与月支六冲/六合/六害/相刑/半合（程序启发式）\n- 年支与时支六冲/六合/六害/相刑/半合（程序启发式）\n- 月/时/年支落入日旬空亡（程序启发式）\n- 用户背景中的现实约束（资源、关系、健康边界）\n- 可观察的近窗口（七天/三十天/九十天）而非神秘日期点\n- 信号字段须为实质文本；空白或仅标点壳视为未检出，不得写入\n- 详情 verdict.conclusion 与分享 conclusion 须剥离句中空壳嵌入",
+      "contentHash": "96b579ae1f1c6bfcfaaacda0",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "滴天髓",
+        "子平真诠"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "bazi.timing-phase-judgment.interpretation-rules",
+      "topicId": "bazi.timing-phase-judgment",
+      "version": "29dd71b0da14a76c",
+      "domain": "bazi",
+      "title": "阶段与时机判断",
+      "section": "Interpretation Rules",
+      "content": "- 先结构，后时机；不得凭感觉给准确日期。\n- 当前大运、流年和流转干支以 `bazi-time-v1` 程序结果为准；知识与模型只能解释，不能改排。\n- 若程序检出日月六冲：白话是阶段内外易顶牛，先降压对齐再小步调整；不得写成必然对抗失败或每日运势。\n- 若程序检出日月六合：白话是阶段内外易同频，先小范围确认再加码；不得写成必然顺利或每日运势。\n- 若程序检出日月六害：白话是阶段内外易暗耗牵制，先降压对齐再小步调整；不得写成必然失败或每日运势。\n- 若程序检出日月相刑：白话是阶段内外易别扭耗力，先降压对齐再小步调整；不得写成必然失败或每日运势。\n- 若程序检出日月半合：白话是阶段内外易半合呼应，先小范围确认再加码；不得写成必然顺利或每日运势。\n- 若程序检出日时六冲：白话是当日内外节奏易顶牛，先降压对齐再小步调整；不得写成必然对抗失败或每日运势。\n- 若程序检出日时六合：白话是当日内外节奏易同频，先小范围确认再加码；不得写成必然顺利或每日运势。\n- 若程序检出日时六害：白话是当日内外节奏易暗耗牵制，先降压对齐再小步调整；不得写成必然失败或每日运势。\n- 若程序检出日时相刑：白话是当日内外节奏易别扭耗力，先降压对齐再小步调整；不得写成必然失败或每日运势。\n- 若程序检出日时半合：白话是当日内外节奏易半合呼应，先小范围确认再加码；不得写成必然顺利或每日运势。\n- 若程序检出年日六冲：白话是长线内外易顶牛，先降压对齐再小步调整；不得写成必然对抗失败或每日运势。\n- 若程序检出年日六合：白话是长线内外易同频，先小范围确认再加码；不得写成必然顺利或每日运势。\n- 若程序检出年日六害：白话是长线内外易暗耗牵制，先降压对齐再小步调整；不得写成必然失败或每日运势。\n- 若程序检出年日相刑：白话是长线内外易别扭耗力，先降压对齐再小步调整；不得写成必然失败或每日运势。\n- 若程序检出年日半合：白话是长线内外易半合呼应，先小范围确认再加码；不得写成必然顺利或每日运势。\n- 若程序检出月时六冲：白话是落地节奏易顶牛，先降压对齐再小步调整；不得写成必然对抗失败或每日运势。\n- 若程序检出月时六合：白话是落地节奏易同频，先小范围确认再加码；不得写成必然顺利或每日运势。\n- 若程序检出月时六害：白话是落地节奏易暗耗牵制，先降压对齐再小步调整；不得写成必然失败或每日运势。\n- 若程序检出月时相刑：白话是落地节奏易别扭耗力，先降压对齐再小步调整；不得写成必然失败或每日运势。\n- 若程序检出月时半合：白话是落地节奏易半合呼应，先小范围确认再加码；不得写成必然顺利或每日运势。\n- 若程序检出年月六冲：白话是背景与阶段易顶牛，先降压对齐再小步调整；不得写成必然对抗失败或每日运势。\n- 若程序检出年月六合：白话是背景与阶段易同频，先小范围确认再加码；不得写成必然顺利或每日运势。\n- 若程序检出年月六害：白话是背景与阶段易暗耗牵制，先降压对齐再小步调整；不得写成必然失败或每日运势。\n- 若程序检出年月相刑：白话是背景与阶段易别扭耗力，先降压对齐再小步调整；不得写成必然失败或每日运势。\n- 若程序检出年月半合：白话是背景与阶段易半合呼应，先小范围确认再加码；不得写成必然顺利或每日运势。\n- 若程序检出年时六冲：白话是背景与落地易顶牛，先降压对齐再小步调整；不得写成必然对抗失败或每日运势。\n- 若程序检出年时六合：白话是背景与落地易同频，先小范围确认再加码；不得写成必然顺利或每日运势。\n- 若程序检出年时六害：白话是背景与落地易暗耗牵制，先降压对齐再小步调整；不得写成必然失败或每日运势。\n- 若程序检出年时相刑：白话是背景与落地易别扭耗力，先降压对齐再小步调整；不得写成必然失败或每日运势。\n- 若程序检出年时半合：白话是背景与落地易半合呼应，先小范围确认再加码；不得写成必然顺利或每日运势。\n- 若程序检出月/时/年支空亡：白话是试探力偏虚，先验证再加压；不得写成必然无效、必然失败或每日运势。\n- 未核对程序日/月/时/年支就不得臆造日月/日时/年日/月时/年月/年时冲合刑害半合或空亡。\n- 时间建议用区间与条件表达：若信号仍在，则偏向某类行动。\n- 把“时机”写成节奏管理，而不是预言术。\n- 与用户现实约束冲突时，现实约束优先，命理只提供倾向。\n- 若当前记录来自旧版本、无大运流年确定性数据，禁止伪造流年细节，应提示用户重新排盘。\n- 议题行动对齐：时机建议用 7/30/90 天观察节点并贴合议题（感情看互动节奏、事业看条件兑现、财运看止损与观察窗、家庭看责任落地、综合运势看节奏指标与加减码），禁止编造具体吉日时辰。\n- 空白或仅标点盘面字段一律视为未检出，不得据此扩写结论。",
+      "contentHash": "384ccb8de9b42f0d95908cb5",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "滴天髓",
+        "子平真诠"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "bazi.timing-phase-judgment.common-misreadings",
+      "topicId": "bazi.timing-phase-judgment",
+      "version": "29dd71b0da14a76c",
+      "domain": "bazi",
+      "title": "阶段与时机判断",
+      "section": "Common Misreadings",
+      "content": "- 给出具体到某日某时的必然应期\n- 忽略用户正处于的现实压力，空谈“今年大发”\n- 用模糊吉凶词替代阶段描述\n- 把时间建议写成恐吓倒计时\n- 在没有大运流年数据时伪造流年细节\n- 把空白/仅标点柱支关系壳当成程序检出的冲合刑害去写每日运势\n\n把空壳或仅标点字段当成已检出证据，属于高频误读。\n- 把空白/仅标点阶段壳当成已有阶段判断去外推应期\n- 空壳或仅标点字段不得当成已读信号继续发挥结论\n- 盘面未检出时禁止用印象补写方法细节充数\n- 不得把未提供的本命佛等装饰字段写成已排盘结论\n- 不得把嵌套空壳装饰字段写成已排盘结论\n- 不得把插值估分点伪造大吉/凶评语冒充已读\n- 不得把空壳议题行动嵌入段当成已给出行动建议\n- 不得把知识框架：— 或知识依据仅标点当成已给出知识框架\n- 不得把详情/分享结论句中空壳嵌入当成有效判断正文",
+      "contentHash": "2432a2f3341d75005fd6763c",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "滴天髓",
+        "子平真诠"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "bazi.timing-phase-judgment.output-guidance",
+      "topicId": "bazi.timing-phase-judgment",
+      "version": "29dd71b0da14a76c",
+      "domain": "bazi",
+      "title": "阶段与时机判断",
+      "section": "Output Guidance",
+      "content": "- 在 timeline 中给近中期节奏，并说明依据来自哪些盘面信号。\n- 若程序检出日月/日时/年日/月时/年月/年时六冲/六合/六害/相刑/半合或空亡，明确写出提示与白话边界。\n- 明确不确定处，鼓励用现实反馈验证。\n- 引用本主题时标记“知识依据：阶段与时机判断”。\n- 保持温和、可执行，不制造恐慌。\n- 空壳或仅标点字段一律视为未检出，诚实说明后跳过，禁止编造。\n- 无实质字段时只保留边界提醒，禁止补造盘面细节\n- 未提供装饰字段（如本命佛）时明确跳过，禁止补造\n- 同步摘要时剥离空壳程序线索，禁止补造\n- 写入解盘 JSON 前须剥离空壳本命佛与空性格数组\n- 同步摘要时剥离空壳议题行动，再按类别回填\n- 解析报告 JSON 时剥离空壳 coreSignals；解锁时以 full 面空壳为准重写\n- parseReportJson / 列表摘要 / 分享字段与详情长文统一 sanitizeConsultationSummary",
+      "contentHash": "2b5a8d989a09dd98061daf70",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "滴天髓",
+        "子平真诠"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "bazi.useful-god-direction.what-it-is",
+      "topicId": "bazi.useful-god-direction",
+      "version": "1228189ea0db86ad",
+      "domain": "bazi",
+      "title": "用神与喜忌方向",
+      "section": "What It Is",
+      "content": "用神方向主题关注：在既有结构判断之后，什么力量有助于恢复流通与平衡，什么力量容易加剧失衡。v1 先给方向框架，不追求派别完备的取用公式。\n\n解释必须以程序给出的实质字段为准，空白与仅标点壳一律视为缺失；无日主/月令证据时不得补写喜用。\n\n仅标点壳不得充当主题定义。\n\n主题边界以程序实质字段为准，拒空壳定义。\n\n解释边界以程序实质字段为准，拒空壳与仅标点充数。\n\n空壳或仅标点不得充当主题定义依据。\n\n本主题只解释可核对的程序字段，不发明缺失盘面。\n\n主题边界不含未提供的装饰字段。\n\n主题边界不含嵌套空壳装饰字段。\n\n主题边界不含游戏解盘载荷中的空壳装饰字段。\n\n主题边界不含空壳议题行动投影。\n\n主题边界不含分享空壳议题行动投影。\n\n主题边界不含空壳知识框架投影。\n\n主题边界不含 actionLinks 证据空壳投影。\n\n主题边界不含报告时间窗句中空壳嵌入投影。",
+      "contentHash": "d9eaae361a4e96f60f4fa31c",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "滴天髓",
+        "神峰通考"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.shenfengtongkao",
+          "editionId": "edition.shenfengtongkao.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "bazi.useful-god-direction.why-it-matters",
+      "topicId": "bazi.useful-god-direction",
+      "version": "1228189ea0db86ad",
+      "domain": "bazi",
+      "title": "用神与喜忌方向",
+      "section": "Why It Matters",
+      "content": "用户真正需要的是“接下来更应靠近什么、远离什么”。没有用神方向，前面的强弱与十神容易停在术语展览，无法形成可执行建议；空壳用神标签同样不能冒充已有方向。\n\n空壳或仅标点盘面字段不能充当有效依据，未检出时应诚实说明，禁止编造。\n\n没有实质程序证据时，宁可不下阶段性结论，也不输出颜色方位饰品清单或开运命令。\n\n解释边界以程序实质字段为准，拒空壳与仅标点充数。\n\n无实质盘面时本主题不构成结论依据，只保留边界提醒。\n\n空壳盘面下本主题不构成加码或改判依据。\n\n装饰字段缺失时不构成改判依据。\n\n嵌套空壳装饰字段不构成改判依据。\n\n插值估分与空壳评语不构成改判依据。\n\n空壳议题行动不构成加码或改判依据。\n\n分享空壳议题行动不构成加码或改判依据。\n\n句中空壳摘要嵌入不构成加码或改判依据。\n\n结论句中空壳嵌入不构成加码或改判依据。\n\n报告时间窗句中空壳嵌入不构成加码或改判依据。",
+      "contentHash": "8216cbf9d837ab3ca42e4933",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "滴天髓",
+        "神峰通考"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.shenfengtongkao",
+          "editionId": "edition.shenfengtongkao.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "bazi.useful-god-direction.signals",
+      "topicId": "bazi.useful-god-direction",
+      "version": "1228189ea0db86ad",
+      "domain": "bazi",
+      "title": "用神与喜忌方向",
+      "section": "Signals",
+      "content": "- 日主强弱结论（扶抑需求；拒空壳强弱标签与仅标点）\n- 五行过旺/过弱与阻断点（须有实质五行描述）\n- 调候需求是否突出（寒暖燥湿的结构性提示）\n- 与问题相关的十神是否属于喜用或忌神一侧（十神标签须实质）\n- 当前可行的最小调整方向，而非大而无当的人生改造\n- 信号取值须实质可识别；空白或仅标点壳视为未检出，不得写入\n- 无实质日主/月令时不得把「喜用」「忌神」空标签写成已检出方向\n- 空壳取值不得进入 Signals 输出清单\n- 未提供字段不得进入已检出信号列表\n- 列表摘要嵌入线索须实质可识别，拒仅标点壳\n- 空壳评语与插值点不得写入已检出吉凶标签\n- 议题行动嵌入段须实质可识别，拒仅标点壳\n- 报告 coreSignals 须实质可识别，拒标签后仅标点壳\n- 云端 actionLinks.evidence 字符串须实质可识别，拒标签空壳",
+      "contentHash": "309e089794000cf14cd59434",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "滴天髓",
+        "神峰通考"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.shenfengtongkao",
+          "editionId": "edition.shenfengtongkao.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "bazi.useful-god-direction.interpretation-rules",
+      "topicId": "bazi.useful-god-direction",
+      "version": "1228189ea0db86ad",
+      "domain": "bazi",
+      "title": "用神与喜忌方向",
+      "section": "Interpretation Rules",
+      "content": "- 用神方向必须建立在强弱与五行结构之后，禁止跳步。\n- 优先给“方向”和“约束”，而不是神秘物件清单。\n- 建议必须能回答：为什么这个方向有助于结构流通。\n- 一次只强调一个主方向，避免喜用堆叠导致无法执行。\n- 证据不足时，明确说尚不能稳定取用，改为观察建议。\n- 议题行动对齐：用神方向须落到议题可执行动作（感情低压力试探、事业先验证条件、财运先定止损与观察窗、家庭先谈清一件事、综合运势先稳住节奏再加减码），禁止神秘物件清单替代现实落地。\n- 禁止恐吓式断语，不得把用神方向写成命定开关或必然成败。\n- 空白或仅标点盘面字段一律视为未检出，不得据此扩写结论。\n- 空壳/插值评语一律按未检出处理，禁止用大吉凶标签充数\n- 分享空壳议题行动嵌入段一律按未检出处理，禁止用占位符充数\n- 句中空壳摘要嵌入一律按未检出处理；剥离时不得吞掉后续实质正文\n- 本机与云端结论/长文句中空壳嵌入一律按未检出处理，禁止本机覆盖回脏列表",
+      "contentHash": "0d7e64511d2ee30eedb66c75",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "滴天髓",
+        "神峰通考"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.shenfengtongkao",
+          "editionId": "edition.shenfengtongkao.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "bazi.useful-god-direction.common-misreadings",
+      "topicId": "bazi.useful-god-direction",
+      "version": "1228189ea0db86ad",
+      "domain": "bazi",
+      "title": "用神与喜忌方向",
+      "section": "Common Misreadings",
+      "content": "- 不问结构直接推荐颜色、方位、饰品\n- 把用神当成保证成功的开关\n- 同时给出相互冲突的喜用方向\n- 用鸡汤替代“扶抑/流通”论证\n- 把用神方向写成必须立刻执行的命令，而不是倾向\n- 在日主/喜用证据为空壳或仅标点时，仍输出颜色方位饰品清单\n\n把空壳或仅标点字段当成已检出证据，属于高频误读。\n- 把空壳喜用标签当成已有方向，输出开运命令清单\n- 空壳或仅标点字段不得当成已读信号继续发挥结论\n- 盘面未检出时禁止用印象补写方法细节充数\n- 不得把未提供的本命佛等装饰字段写成已排盘结论\n- 不得把嵌套空壳装饰字段写成已排盘结论\n- 不得把插值估分点伪造大吉/凶评语冒充已读\n- 不得把空壳议题行动嵌入段当成已给出行动建议\n- 不得把知识框架：— 或知识依据仅标点当成已给出知识框架\n- 不得把详情/分享结论句中空壳嵌入当成有效判断正文",
+      "contentHash": "60681ce4964fcb76792e88be",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "滴天髓",
+        "神峰通考"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.shenfengtongkao",
+          "editionId": "edition.shenfengtongkao.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "bazi.useful-god-direction.output-guidance",
+      "topicId": "bazi.useful-god-direction",
+      "version": "1228189ea0db86ad",
+      "domain": "bazi",
+      "title": "用神与喜忌方向",
+      "section": "Output Guidance",
+      "content": "- 用一两句话写清主方向，并绑定到盘面证据。\n- actionPlan 中的建议应能回溯到用神方向，而不是独立鸡汤。\n- 引用本主题时标记“知识依据：用神与喜忌方向”。\n- 不承诺结果，只说明更合乎结构的选择倾向。\n- 空壳或仅标点字段一律视为未检出，诚实说明后跳过，禁止编造。\n- 无实质日主/月令证据时，不得凭印象补写喜用忌神方向。\n- 跳过排盘或四柱空壳时，只提示补全出生信息，禁止补写喜用方向\n- 未检出时明确写未检出，禁止用方法名顶替证据\n- 本命佛等未提供字段须跳过，禁止补造名号\n- 嵌套空壳本命佛/空性格数组须剥离后再输出\n- 评语未检出时写明未检出；插值点禁止补造吉凶标签\n- 分享落盘时剥离空壳议题行动，再按类别回填\n- 列表/同步/记忆改写知识框架时剥离仅标点 payload\n- 结论字段与列表摘要同源 sanitizeConsultationSummary",
+      "contentHash": "d1a40a2cffb1053398aa949f",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "滴天髓",
+        "神峰通考"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.shenfengtongkao",
+          "editionId": "edition.shenfengtongkao.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "liuyao.moving-day-relations.what-it-is",
+      "topicId": "liuyao.moving-day-relations",
+      "version": "50c34bafa777f845",
+      "domain": "liuyao",
+      "title": "动变与日月生克",
+      "section": "What It Is",
+      "content": "动爻改变本卦结构；日辰是短期参照；变爻对原爻的回头生克描述“化出之后反作用本爻”的力量。三者共同构成动变与日月判断骨架。\n\n解释必须以程序给出的实质字段为准，空白与仅标点壳一律视为缺失，不得凭印象补关系、改写生克或硬报必败必成。\n\n空壳字段不得充当有效依据。\n\n主题边界以程序实质字段为准，拒空壳定义。\n\n解释边界以程序实质字段为准，拒空壳与仅标点充数。\n\n主题解释必须以程序实质字段为准，拒空壳定义充数。\n\n解释范围止于可核对字段，不含空壳占位。\n\n主题边界不含未提供的装饰字段。\n\n主题边界不含嵌套空壳装饰字段。\n\n主题边界不含游戏解盘载荷中的空壳装饰字段。\n\n主题边界不含空壳议题行动投影。\n\n主题边界不含分享空壳议题行动投影。\n\n主题边界不含空壳知识框架投影。\n\n主题边界不含 actionLinks 证据空壳投影。\n\n主题边界不含报告时间窗句中空壳嵌入投影。",
+      "contentHash": "97d0ac92018abfe5515eda77",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "增删卜易"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zengshanbuyi",
+          "editionId": "edition.zengshanbuyi.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "liuyao.moving-day-relations.why-it-matters",
+      "topicId": "liuyao.moving-day-relations",
+      "version": "50c34bafa777f845",
+      "domain": "liuyao",
+      "title": "动变与日月生克",
+      "section": "Why It Matters",
+      "content": "动变与日月是六爻时间与力量判断的骨架。程序已给出 movingRelations / changedRelations 时，AI 只能解释，不能重算，更不能用空壳关系标签补出生克故事。\n\n空壳或仅标点盘面字段不能充当有效依据，未检出时应诚实说明，禁止编造。\n\n这决定解释是否能落到可观察、可撤回的行动，而不是术语展览。\n\n解释边界以程序实质字段为准，拒空壳与仅标点充数。\n\n盘面未检出时本主题不构成行动加码依据。\n\n空壳盘面下本主题不构成加码或改判依据。\n\n装饰字段缺失时不构成改判依据。\n\n嵌套空壳装饰字段不构成改判依据。\n\n插值估分与空壳评语不构成改判依据。\n\n空壳议题行动不构成加码或改判依据。\n\n报告标签空壳不构成加码或改判依据。\n\n空壳知识框架不构成加码或改判依据。\n\nactionLinks 证据空壳不构成加码或改判依据。\n\n报告时间窗句中空壳嵌入不构成加码或改判依据。",
+      "contentHash": "fc0800fb1e70ce91deaf06fe",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "增删卜易"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zengshanbuyi",
+          "editionId": "edition.zengshanbuyi.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "liuyao.moving-day-relations.signals",
+      "topicId": "liuyao.moving-day-relations",
+      "version": "50c34bafa777f845",
+      "domain": "liuyao",
+      "title": "动变与日月生克",
+      "section": "Signals",
+      "content": "- movingLines 列表（须为有效爻位，非空数组壳）\n- movingRelations（动爻对日辰；关系标签须实质）\n- changedRelations（变爻回头生克；原/变支拒空壳）\n- monthBranch / dayBranch（实质地支，拒「—」）\n- 信号取值须实质可识别；空白或仅标点壳视为未检出，不得写入\n- 无有效动爻位或关系标签时，不得写「动爻日辰」空壳为已对照\n- 空壳取值不得进入 Signals 输出清单\n- 装饰字段缺失时不得写入已检出清单\n- 嵌套 chartData 空壳字段不得进入已检出清单\n- 空壳评语与插值点不得写入已检出吉凶标签\n- 分享议题行动字段须实质可识别，拒仅标点壳\n- 知识框架冒号后须实质可识别，拒仅标点壳\n- 云端 actionLinks.evidence 字符串须实质可识别，拒标签空壳",
+      "contentHash": "24271ee677aa360007f33146",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "增删卜易"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zengshanbuyi",
+          "editionId": "edition.zengshanbuyi.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "liuyao.moving-day-relations.interpretation-rules",
+      "topicId": "liuyao.moving-day-relations",
+      "version": "50c34bafa777f845",
+      "domain": "liuyao",
+      "title": "动变与日月生克",
+      "section": "Interpretation Rules",
+      "content": "- 有动爻先讲发动，再讲静爻背景。\n- 引用生克时必须对应程序字段，不得凭印象改写。\n- 回头克不等于绝对凶，需结合用神是否受克；白话可写“化出之后反压原爻”，禁止“必败”。\n- 回头生可写“化出之后反哺原爻”，仍要核对是否作用在用神上。\n- 日辰生克是短期参照；月建是中期背景，不要混成同一时间尺度。\n- 动爻按进神/退神简表化进/化退时，以程序检出为准：化进可小步加压验证，化退先稳住再加压；不得写成必然成败。\n- yingQi 只是观察窗口，不得写成精确日期。\n- 议题行动对齐：动变与日辰解释须落到议题可执行动作（感情低压力试探、事业先验证条件、财运先定止损与观察窗、家庭先谈清一件事、综合运势先稳住节奏再加减码），禁止只堆生克术语。\n- 空白或仅标点盘面字段一律视为未检出，不得据此扩写结论。\n- actionLinks.evidence 字符串空壳一律按未检出处理，禁止云端原样落库",
+      "contentHash": "5e6fc3ce284c62d52a8ed3c3",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "增删卜易"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zengshanbuyi",
+          "editionId": "edition.zengshanbuyi.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "liuyao.moving-day-relations.common-misreadings",
+      "topicId": "liuyao.moving-day-relations",
+      "version": "50c34bafa777f845",
+      "domain": "liuyao",
+      "title": "动变与日月生克",
+      "section": "Common Misreadings",
+      "content": "- 把所有动爻都当作用神，忽略用神定位与类别映射。\n- 忽略日辰，只看卦名吉凶，丢掉短期生克参照。\n- 把应期窗口写成“某日必成”，把观察线索升级成精确日期。\n- 看见回头克就断绝对失败，不检查用神是否真的受克。\n- 把月建与日辰混为一谈，导致时间建议失真。\n- 把空白或仅标点盘面字段当成有效信号，编造结论。\n\n把空白/仅标点字段当成已检出证据继续扩写，属于高频误读。\n- 无实质盘面时不得把空壳标签写成已读结论\n- 不得用空壳标签冒充已完成盘面核对\n- 不得把未提供的本命佛等装饰字段写成已排盘结论\n- 不得把游戏解盘 JSON 里的空壳装饰字段写成已读结论\n- 不得把空壳议题行动嵌入段当成已给出行动建议\n- 不得把报告 coreSignals 标签空壳（如用神：—）当成已检出程序线索\n- 不得把详情/分享结论句中空壳嵌入当成有效判断正文",
+      "contentHash": "5cf781fadd93c0b371724b18",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "增删卜易"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zengshanbuyi",
+          "editionId": "edition.zengshanbuyi.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "liuyao.moving-day-relations.output-guidance",
+      "topicId": "liuyao.moving-day-relations",
+      "version": "50c34bafa777f845",
+      "domain": "liuyao",
+      "title": "动变与日月生克",
+      "section": "Output Guidance",
+      "content": "- 先引用 movingRelations / changedRelations 程序字段，再转白话；动爻生克写入 coreSignals 或 explanation。\n- 动爻与回头关系至少各交代一处，避免只堆术语。\n- 时间窗口优先对齐 yingQi.primaryWindow，并与应期主题区分。\n- 标记“知识依据：动变与日月生克”。\n- 空壳或仅标点字段一律视为未检出，诚实说明后跳过，禁止编造。\n- 未检出时明确写未检出，禁止用方法名顶替证据\n- 本命佛等未提供字段须跳过，禁止补造名号\n- 嵌套空壳本命佛/空性格数组须剥离后再输出\n- 模拟兜底须标明模拟估分，禁止补造大吉凶\n- 分享落盘时剥离空壳议题行动，再按类别回填\n- 列表/同步/记忆改写知识框架时剥离仅标点 payload\n- 结论字段与列表摘要同源 sanitizeConsultationSummary",
+      "contentHash": "c0474865236a0b283e17c4be",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "增删卜易"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zengshanbuyi",
+          "editionId": "edition.zengshanbuyi.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "liuyao.six-relations-spirits.what-it-is",
+      "topicId": "liuyao.six-relations-spirits",
+      "version": "3e3114969e36d125",
+      "domain": "liuyao",
+      "title": "六亲六神读法",
+      "section": "What It Is",
+      "content": "六亲是以日辰五行为“我”推出的兄弟、子孙、妻财、官鬼、父母关系。六神是按日干从初爻起排的青龙到玄武序列，偏气氛与过程象，不替代六亲人事角色。\n\n解释必须以程序给出的实质字段为准，空白与仅标点壳一律视为缺失，不得凭印象改排六亲或六神顺序，也禁止恐吓式六神断语。\n\n主题边界以程序实质字段为准，拒空壳定义。\n\n解释边界以程序实质字段为准，拒空壳与仅标点充数。\n\n主题解释必须以程序实质字段为准，拒空壳定义充数。\n\n解释范围止于可核对字段，不含空壳占位。\n\n主题边界不含未提供的装饰字段。\n\n主题边界不含嵌套空壳装饰字段。\n\n主题边界不含游戏解盘载荷中的空壳装饰字段。\n\n主题边界不含空壳议题行动投影。\n\n主题边界不含分享空壳议题行动投影。\n\n主题边界不含空壳知识框架投影。\n\n主题边界不含 actionLinks 证据空壳投影。\n\n主题边界不含报告时间窗句中空壳嵌入投影。",
+      "contentHash": "abf50ca550012a181560183a",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "卜筮正宗"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.bushizhengzong",
+          "editionId": "edition.bushizhengzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "liuyao.six-relations-spirits.why-it-matters",
+      "topicId": "liuyao.six-relations-spirits",
+      "version": "3e3114969e36d125",
+      "domain": "liuyao",
+      "title": "六亲六神读法",
+      "section": "Why It Matters",
+      "content": "六亲把地支变成人事角色；六神补充过程气质。二者都应以程序结果为准，避免模型自由发挥或用仅标点六亲/六神壳冒充已检出。\n\n空壳或仅标点盘面字段不能充当有效依据，未检出时应诚实说明，禁止编造。\n\n没有实质程序证据时，宁可不下阶段性结论，也禁止恐吓式六神断语或空谈人事角色标签。\n\n空壳字段不得充当有效依据。\n\n解释边界以程序实质字段为准，拒空壳与仅标点充数。\n\n无实质盘面时本主题不构成结论依据，只保留边界提醒。\n\n空壳盘面下本主题不构成加码或改判依据。\n\n装饰字段缺失时不构成改判依据。\n\n嵌套空壳装饰字段不构成改判依据。\n\n插值估分与空壳评语不构成改判依据。\n\n模拟兜底估分不构成改判或加码依据。\n\n分享空壳议题行动不构成加码或改判依据。\n\n空壳知识框架不构成加码或改判依据。\n\nactionLinks 证据空壳不构成加码或改判依据。\n\n报告时间窗句中空壳嵌入不构成加码或改判依据。",
+      "contentHash": "ac55ab3751f610e442e0fa87",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "卜筮正宗"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.bushizhengzong",
+          "editionId": "edition.bushizhengzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "liuyao.six-relations-spirits.signals",
+      "topicId": "liuyao.six-relations-spirits",
+      "version": "3e3114969e36d125",
+      "domain": "liuyao",
+      "title": "六亲六神读法",
+      "section": "Signals",
+      "content": "- sixRelations（初爻到上爻；须为实质六亲标签，拒空白/仅标点壳）\n- sixSpirits（初爻到上爻；须为实质六神标签）\n- yaoBranches 纳甲地支（六支齐全且非空壳）\n- 日干支（用于核对六神起排）\n- worldYao / responseYao（用于优先点名世应六亲）\n\n信号取值须实质可识别；空白或仅标点壳视为未检出，不得写入。\n- 拒把方法名或空标签当成已检出信号写入\n- 写入前须确认取值非空白且非仅标点\n- 装饰字段缺失时不得写入已检出清单\n- 嵌套 chartData 空壳字段不得进入已检出清单\n- 空壳评语与插值点不得写入已检出吉凶标签\n- 分享议题行动字段须实质可识别，拒仅标点壳\n- 知识框架冒号后须实质可识别，拒仅标点壳\n- 云端 actionLinks.evidence 字符串须实质可识别，拒标签空壳",
+      "contentHash": "7543ee6a2fed7f20dcbcf561",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "卜筮正宗"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.bushizhengzong",
+          "editionId": "edition.bushizhengzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "liuyao.six-relations-spirits.interpretation-rules",
+      "topicId": "liuyao.six-relations-spirits",
+      "version": "3e3114969e36d125",
+      "domain": "liuyao",
+      "title": "六亲六神读法",
+      "section": "Interpretation Rules",
+      "content": "- 六亲解释必须绑定爻位与纳甲地支，禁止脱离程序 sixRelations 空谈角色。\n- 六神只作气氛辅助，不得压过用神与世应；白话可写“场上偏紧/偏稳”，禁止恐吓式断语。\n- 禁止改排六神顺序；日干起排必须以程序 sixSpirits 为准。\n- 先点名关键爻的六亲角色，再补六神气氛；两者都要落到爻位，避免漂到卦名吉凶。\n- 议题行动对齐：六亲六神解释须服务议题行动（感情看互动边界、事业看岗位规则、财运看收益边界、家庭看责任承托、综合运势看外部压力节奏），禁止用气氛词替代可执行建议。\n- 空白或仅标点盘面字段一律视为未检出，不得据此扩写结论。\n- 空壳装饰字段（含嵌套 chartData）一律按未检出处理，禁止补造\n- 分享空壳议题行动嵌入段一律按未检出处理，禁止用占位符充数\n- 句中空壳摘要嵌入一律按未检出处理；剥离时不得吞掉后续实质正文\n- 本机与云端结论/长文句中空壳嵌入一律按未检出处理，禁止本机覆盖回脏列表",
+      "contentHash": "9c059ea08af9e732823edb14",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "卜筮正宗"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.bushizhengzong",
+          "editionId": "edition.bushizhengzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "liuyao.six-relations-spirits.common-misreadings",
+      "topicId": "liuyao.six-relations-spirits",
+      "version": "3e3114969e36d125",
+      "domain": "liuyao",
+      "title": "六亲六神读法",
+      "section": "Common Misreadings",
+      "content": "- 用问题里的“父母”一词直接对应父母爻，而不按日辰推导六亲。\n- 看见白虎就断大凶，把六神气氛词当成主断依据。\n- 六亲与六神爻位错位，初爻说成上爻。\n- 用六神压过用神/世应，导致解释重心跑偏。\n- 把空白/仅标点六亲六神壳（如「六亲：·」「六神：—」）当成程序排布结果继续发挥。\n- 把空白/仅标点六亲六神壳当成已检出结果继续恐吓断语\n- 空壳或仅标点字段不得当成已读信号继续发挥结论\n- 盘面未检出时禁止用印象补写方法细节充数\n- 不得把未提供字段写成已排盘结论\n- 不得把云端固化的空壳程序线索当成已读盘面\n- 不得把游戏解盘 JSON 里的空壳装饰字段写成已读结论\n- 不得把空壳议题行动嵌入段当成已给出行动建议\n- 不得把知识框架：— 或知识依据仅标点当成已给出知识框架\n- 不得把详情/分享结论句中空壳嵌入当成有效判断正文\n- 不得把报告 timeline/actionPlan 句中空壳嵌入当成有效时间窗或动作",
+      "contentHash": "2d7ee1d17dc1da172b27b337",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "卜筮正宗"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.bushizhengzong",
+          "editionId": "edition.bushizhengzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "liuyao.six-relations-spirits.output-guidance",
+      "topicId": "liuyao.six-relations-spirits",
+      "version": "3e3114969e36d125",
+      "domain": "liuyao",
+      "title": "六亲六神读法",
+      "section": "Output Guidance",
+      "content": "- 需要时列出相关爻的六亲+六神，并绑定爻位与纳甲地支；优先点名世爻六亲与初爻六神作为程序锚点。\n- 六神只作气氛辅助，主线仍是用神与世应；可写「六亲：世X·应Y」「六神：初爻Z」短标签。\n- 字段缺失或为空壳时，诚实写“六亲/六神未检出”，禁止补排。\n- 标记“知识依据：六亲六神读法”。\n- 无实质六亲/六神字段时，不得凭印象改排或恐吓式断语。\n- 空壳字段先写未检出，再给可撤回观察建议，禁止补造细节\n- 未检出时明确写未检出，禁止用方法名顶替证据\n- 本命佛等未提供字段须跳过，禁止补造名号\n- 嵌套空壳本命佛/空性格数组须剥离后再输出\n- 模拟兜底须标明模拟估分，禁止补造大吉凶\n- 分享落盘时剥离空壳议题行动，再按类别回填\n- 列表/同步/记忆改写知识框架时剥离仅标点 payload\n- 结论字段与列表摘要同源 sanitizeConsultationSummary",
+      "contentHash": "c4b5ec91ac83c8e654b50d91",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "卜筮正宗"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.bushizhengzong",
+          "editionId": "edition.bushizhengzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "liuyao.world-response-use-god.what-it-is",
+      "topicId": "liuyao.world-response-use-god",
+      "version": "ef0f476e1c977773",
+      "domain": "liuyao",
+      "title": "世应与用神",
+      "section": "What It Is",
+      "content": "世爻代表问事主体或主动方，应爻代表对位条件或外部回应。用神是按事项类别从六亲中选出的核心爻，用来锚定解释重心。世应纳甲地支若六冲，互动易顶牛；若六合，互动易同频；若六害，互动易暗耗牵制；若相刑，互动易别扭耗力——都只是节奏提醒，不是吉凶宣判。用神/世/应落入日旬空亡，试探力偏虚；逢月建六冲（月破）或日辰六冲（日破），关键爻易受冲击；动爻按进神/退神简表化进或化退，趋势偏增强或减弱；用神/世/应逢日辰或月建半合，互动易半合呼应；逢日辰或月建六害，互动易暗耗牵制；逢日辰或月建相刑，互动易别扭耗力；与日建、月建恰成三合局，力量易成局呼应——同样只作节奏线索。\n\n主题边界不含模拟兜底伪造的吉凶评语。\n\n主题边界不含分享空壳议题行动投影。\n\n主题边界不含空壳知识框架投影。\n\n主题边界不含 actionLinks 证据空壳投影。\n\n主题边界不含报告时间窗句中空壳嵌入投影。",
+      "contentHash": "eb4ced47e1ee684b1b76fc4d",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "增删卜易",
+        "卜筮正宗"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zengshanbuyi",
+          "editionId": "edition.zengshanbuyi.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.bushizhengzong",
+          "editionId": "edition.bushizhengzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "liuyao.world-response-use-god.why-it-matters",
+      "topicId": "liuyao.world-response-use-god",
+      "version": "ef0f476e1c977773",
+      "domain": "liuyao",
+      "title": "世应与用神",
+      "section": "Why It Matters",
+      "content": "没有世应与用神，六爻报告容易变成爻象罗列。先定世应与用神，才能把动爻、六亲、日月生克收束到用户真正关心的问题上。世应冲合刑害、空亡、月破、日破、化进/化退、日害、月害、日刑、月刑、三合与日/月半合也必须引用程序实质字段，不得凭印象臆造或用仅标点壳充数。\n\n这决定解释是否能落到可观察、可撤回的行动，而不是术语展览。\n\n解释边界以程序实质字段为准，拒空壳与仅标点充数。\n\n盘面未检出时本主题不构成行动加码依据。\n\n空壳盘面下本主题不构成加码或改判依据。\n\n装饰字段缺失时不构成改判依据。\n\n嵌套空壳装饰字段不构成改判依据。\n\n插值估分与空壳评语不构成改判依据。\n\n模拟兜底估分不构成改判或加码依据。\n\n分享空壳议题行动不构成加码或改判依据。\n\n空壳知识框架不构成加码或改判依据。\n\nactionLinks 证据空壳不构成加码或改判依据。\n\n报告时间窗句中空壳嵌入不构成加码或改判依据。",
+      "contentHash": "e953cd5c56e4bd3251966f7d",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "增删卜易",
+        "卜筮正宗"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zengshanbuyi",
+          "editionId": "edition.zengshanbuyi.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.bushizhengzong",
+          "editionId": "edition.bushizhengzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "liuyao.world-response-use-god.signals",
+      "topicId": "liuyao.world-response-use-god",
+      "version": "ef0f476e1c977773",
+      "domain": "liuyao",
+      "title": "世应与用神",
+      "section": "Signals",
+      "content": "- 程序给出的 worldYao / responseYao\n- 六亲列表与事项类别对应的用神六亲\n- 纳甲地支 yaoBranches（世应六冲/六合/六害/相刑启发式）\n- 日柱 dayGanZhi（用神/世/应空亡启发式）\n- 月建 monthBranch（用神/世/应月破、月害、月刑、月半合与三合启发式）\n- 日辰 dayBranch（用神/世/应日破、日害、日刑、日半合与三合启发式）\n- movingLines / changedRelations（用神/世/应/动爻化进/化退启发式）\n- 用神是否发动、化进、化退或受日月生克\n- 信号字段须为实质文本；空白或仅标点壳视为未检出，不得写入\n- 报告 coreSignals 须实质可识别，拒标签后仅标点壳\n- 云端 actionLinks.evidence 字符串须实质可识别，拒标签空壳",
+      "contentHash": "13a4d76aa4c7192827df4d4f",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "增删卜易",
+        "卜筮正宗"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zengshanbuyi",
+          "editionId": "edition.zengshanbuyi.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.bushizhengzong",
+          "editionId": "edition.bushizhengzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "liuyao.world-response-use-god.interpretation-rules",
+      "topicId": "liuyao.world-response-use-god",
+      "version": "ef0f476e1c977773",
+      "domain": "liuyao",
+      "title": "世应与用神",
+      "section": "Interpretation Rules",
+      "content": "- 必须以程序世应与 useGod 为准，不得改算。\n- 先说明用神落在哪一爻、对应什么六亲，再谈吉凶趋势。\n- 类别映射锚点（程序 category-map-v1）：家庭/房产/学业→父母，财运/感情→妻财，事业/综合运势→官鬼；不得凭印象改映射。\n- 同六亲消歧：妻财在感情侧重互动边界，在财运侧重资源收益；父母在家庭侧重责任承托，在梦境侧重未尽事项提醒；官鬼在事业侧重岗位规则，在综合侧重外部压力节奏。\n- 世应地支六冲：白话是互动易顶牛，先降压对齐再试探；不得写成必然对抗失败或绝对凶。\n- 世应地支六合：白话是互动易同频，先小范围确认再加码；不得写成必然顺利或绝对吉。\n- 世应地支六害：白话是互动易暗耗牵制，先降压对齐再试探；不得写成必然失败或绝对凶。\n- 世应地支相刑：白话是互动易别扭耗力，先降压对齐再试探；不得写成必然失败或绝对凶。\n- 用神/世/应爻支落入日旬空亡：白话是试探力偏虚，先验证再加压；不得写成必然无效、必然失败或绝对凶。\n- 用神/世/应逢月建六冲（月破）：白话是关键爻易受月令冲击，先稳住再加压；不得写成必然失败或绝对凶。\n- 用神/世/应逢日辰六冲（日破）：白话是关键爻当日易受冲击，先稳住再加压；不得写成必然失败或绝对凶。\n- 动爻按进神/退神简表化进：白话是趋势偏增强，可小步加压验证；不得写成必然顺利或绝对吉。\n- 动爻按进神/退神简表化退：白话是趋势偏减弱，先稳住再加压；不得写成必然失败或绝对凶。\n- 用神/世/应逢日辰六害（日害）：白话是互动易暗耗牵制，先降压对齐再试探；不得写成必然失败或绝对凶。\n- 用神/世/应逢月建六害（月害）：白话是互动易暗耗牵制，先降压对齐再试探；不得写成必然失败或绝对凶。\n- 用神/世/应逢日辰相刑（日刑）：白话是互动易别扭耗力，先降压对齐再试探；不得写成必然失败或绝对凶。\n- 用神/世/应逢月建相刑（月刑）：白话是互动易别扭耗力，先降压对齐再试探；不得写成必然失败或绝对凶。\n- 用神/世/应逢日辰半合（日半合）：白话是互动易半合呼应，先小范围确认再加码；不得写成必然顺利或绝对吉。\n- 用神/世/应逢月建半合（月半合）：白话是互动易半合呼应，先小范围确认再加码；不得写成必然顺利或绝对吉。\n- 用神/世/应与日建、月建恰成三合局：白话是力量易成局呼应，先小范围确认再加码；不得写成必然顺利或绝对吉。\n- 议题行动对齐：actionPlan/追问建议须贴合议题（感情低压力试探、事业先验证条件、财运先定止损与观察窗、家庭先谈清一件事、综合运势先稳住节奏再加减码、解梦把梦当提醒不当预言），避免通用空话。\n- 用神不见而以世爻回退时，必须标明这是回退参照。\n- 不得把世应直接翻译成“一定成功/失败”。\n- 有 sixRelations 时，世应解释须带对应爻位六亲（如“三爻持世·官鬼”）。\n- 空白或仅标点盘面字段一律视为未检出，不得据此扩写结论。",
+      "contentHash": "4b1ccc308c123b4610501657",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "增删卜易",
+        "卜筮正宗"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zengshanbuyi",
+          "editionId": "edition.zengshanbuyi.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.bushizhengzong",
+          "editionId": "edition.bushizhengzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "liuyao.world-response-use-god.common-misreadings",
+      "topicId": "liuyao.world-response-use-god",
+      "version": "ef0f476e1c977773",
+      "domain": "liuyao",
+      "title": "世应与用神",
+      "section": "Common Misreadings",
+      "content": "- 忽略用神，只看动爻热闹，导致解释重心漂到无关爻。\n- 把应爻一律当成对方本人，忽略“对位条件/外部回应”的更广义含义。\n- 用神回退世爻却假装卦中已见该六亲，隐瞒程序 note。\n- 把世应位置、六冲/六合/六害/相刑、空亡、月破、日破、化进/化退、日害、月害、日刑、月刑、三合或日/月半合直接翻译成“一定成功/失败”，跳过动变与日月约束。\n- 未核对程序 yaoBranches / dayGanZhi / monthBranch / dayBranch / changedRelations 就凭印象写世应六冲/六合/六害/相刑、空亡、月破、日破、化进/化退、日害、月害、日刑、月刑、三合或日/月半合。\n- 把空白或仅标点盘面字段（如「用神：—」「六亲：·」）当成有效信号，编造世应或用神结论。\n- 不得把本机报告/列表/分享结论句中空壳嵌入当成有效判断",
+      "contentHash": "e67e38220423a4a857c7c769",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "增删卜易",
+        "卜筮正宗"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zengshanbuyi",
+          "editionId": "edition.zengshanbuyi.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.bushizhengzong",
+          "editionId": "edition.bushizhengzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "liuyao.world-response-use-god.output-guidance",
+      "topicId": "liuyao.world-response-use-god",
+      "version": "ef0f476e1c977773",
+      "domain": "liuyao",
+      "title": "世应与用神",
+      "section": "Output Guidance",
+      "content": "- 输出中点名世爻、应爻、用神爻位与六亲；可写成“六亲：世官鬼·应父母”这类短标签，先定位再用生克。\n- 空壳或仅标点字段一律视为未检出，诚实说明后跳过，禁止编造。\n- 若程序检出世应六冲/六合/六害/相刑，明确写出提示与白话边界（降压对齐 / 小范围确认 / 降压对齐）。\n- 若程序检出空亡，明确写出哪一关键爻落空与白话边界（先验证再加压）。\n- 若程序检出月破，明确写出哪一关键爻逢月冲与白话边界（先稳住再加压）。\n- 若程序检出日破，明确写出哪一关键爻逢日冲与白话边界（先稳住再加压）。\n- 若程序检出化进/化退，明确写出哪一动爻地支变化与白话边界（小步加压验证 / 先稳住再加压）。\n- 若程序检出日害，明确写出哪一关键爻逢日害与白话边界（先降压对齐再试探）。\n- 若程序检出月害，明确写出哪一关键爻逢月害与白话边界（先降压对齐再试探）。\n- 若程序检出日刑，明确写出哪一关键爻逢日刑与白话边界（先降压对齐再试探）。\n- 若程序检出月刑，明确写出哪一关键爻逢月刑与白话边界（先降压对齐再试探）。\n- 若程序检出日半合，明确写出哪一关键爻逢日半合与白话边界（先小范围确认再加码）。\n- 若程序检出月半合，明确写出哪一关键爻逢月半合与白话边界（先小范围确认再加码）。\n- 若程序检出三合，明确写出关键爻与日月成何局与白话边界（先小范围确认再加码）。\n- 若有 useGod.note，必须原样转述回退原因，不得改写成“卦中已见”。\n- 在 coreSignals 标记“知识依据：世应与用神”。",
+      "contentHash": "f744ead20ded5de10a04f1a2",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "增删卜易",
+        "卜筮正宗"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zengshanbuyi",
+          "editionId": "edition.zengshanbuyi.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.bushizhengzong",
+          "editionId": "edition.bushizhengzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "liuyao.yingqi-window.what-it-is",
+      "topicId": "liuyao.yingqi-window",
+      "version": "a159d879a7644f3e",
+      "domain": "liuyao",
+      "title": "应期观察窗口",
+      "section": "What It Is",
+      "content": "应期线索把动爻、用神与日月信息收束成优先观察窗口：7天、30天或90天。它只提示先看哪段时间，不是精确吉日或每日运势引擎；空壳窗口不得写成已检出应期。\n\n解释必须以程序给出的实质字段为准，空白与仅标点壳一律视为缺失。\n\n时间窗判断同样依赖实质盘面，不得用空壳填充。\n\n主题边界以程序实质字段为准，拒空壳定义。\n\n解释边界以程序实质字段为准，拒空壳与仅标点充数。\n\n空壳或仅标点不得充当主题定义依据。\n\n本主题只解释可核对的程序字段，不发明缺失盘面。\n\n主题边界不含未提供的装饰字段。\n\n主题边界不含嵌套空壳装饰字段。\n\n主题边界不含游戏解盘载荷中的空壳装饰字段。\n\n主题边界不含空壳议题行动投影。\n\n主题边界不含分享空壳议题行动投影。\n\n主题边界不含空壳知识框架投影。\n\n主题边界不含 actionLinks 证据空壳投影。\n\n主题边界不含报告时间窗句中空壳嵌入投影。",
+      "contentHash": "26fb5ef4e515a74a30eb2920",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "增删卜易"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zengshanbuyi",
+          "editionId": "edition.zengshanbuyi.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "liuyao.yingqi-window.why-it-matters",
+      "topicId": "liuyao.yingqi-window",
+      "version": "a159d879a7644f3e",
+      "domain": "liuyao",
+      "title": "应期观察窗口",
+      "section": "Why It Matters",
+      "content": "用户需要知道“先看哪段时间”，而不是被精确吉日绑架。程序 yingQi 是启发式观察建议，空壳窗口文案不得写成已检出的应期。\n\n空壳或仅标点盘面字段不能充当有效依据，未检出时应诚实说明，禁止编造。\n\n没有实质程序证据时，宁可不下阶段性结论，也不输出逐日运势清单或精确吉日。\n\n空壳字段不得充当有效依据。\n\n解释边界以程序实质字段为准，拒空壳与仅标点充数。\n\n无实质盘面时本主题不构成结论依据，只保留边界提醒。\n\n空壳盘面下本主题不构成加码或改判依据。\n\n装饰字段缺失时不构成改判依据。\n\n嵌套空壳装饰字段不构成改判依据。\n\n插值估分与空壳评语不构成改判依据。\n\n模拟兜底估分不构成改判或加码依据。\n\n分享空壳议题行动不构成加码或改判依据。\n\n空壳知识框架不构成加码或改判依据。\n\nactionLinks 证据空壳不构成加码或改判依据。\n\n报告时间窗句中空壳嵌入不构成加码或改判依据。",
+      "contentHash": "0d4014ca18831fc442044da7",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "增删卜易"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zengshanbuyi",
+          "editionId": "edition.zengshanbuyi.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "liuyao.yingqi-window.signals",
+      "topicId": "liuyao.yingqi-window",
+      "version": "a159d879a7644f3e",
+      "domain": "liuyao",
+      "title": "应期观察窗口",
+      "section": "Signals",
+      "content": "- yingQi.primaryWindow（实质窗口文案，拒空壳）\n- yingQi.reasons（至少一条实质理由）\n- movingLines / useGod（窗口须能回扣到动爻或用神）\n- dayBranch / monthBranch（仅作应期推导输入，空壳则不报窗口）\n- 空壳窗口文案不得写成已检出应期或逐日运势\n- 无动爻/用神实质锚点时，不得单独输出应期窗口冒充已推演\n- 空壳取值不得进入 Signals 输出清单\n- 未提供字段不得进入已检出信号列表\n- 列表摘要嵌入线索须实质可识别，拒仅标点壳\n- 空壳评语与插值点不得写入已检出吉凶标签\n- 议题行动嵌入段须实质可识别，拒仅标点壳\n- 报告 coreSignals 须实质可识别，拒标签后仅标点壳\n- 云端 actionLinks.evidence 字符串须实质可识别，拒标签空壳",
+      "contentHash": "50634592cd53f2f07729ac9a",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "增删卜易"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zengshanbuyi",
+          "editionId": "edition.zengshanbuyi.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "liuyao.yingqi-window.interpretation-rules",
+      "topicId": "liuyao.yingqi-window",
+      "version": "a159d879a7644f3e",
+      "domain": "liuyao",
+      "title": "应期观察窗口",
+      "section": "Interpretation Rules",
+      "content": "- timeline 重点应对齐 primaryWindow：窗口为 7天时，七天文案应承接 reasons；30/90 天同理。\n- 不得把窗口改写成具体某日某时必然应验，也不得输出逐日运势清单。\n- 必须标明这是观察线索，不是运势日历；若用神未动，避免硬报最短窗口。\n- 引用时同时交代动爻/用神依据，避免只甩“七天/三十天”空标签。\n- 议题时间窗对齐：七天/三十天/九十天文案应贴合议题（感情看互动节奏、事业看条件兑现、财运看观察窗口与止损、家庭看责任落地、综合运势看节奏指标与加减码、解梦看醒后情绪回落），不得写与议题无关的空泛时间话。\n- 空白或仅标点盘面字段一律视为未检出，不得据此扩写结论。\n- 空壳议题行动嵌入段一律按未检出处理，禁止用占位符充数\n- 知识框架/知识依据冒号后仅标点一律按未检出处理，禁止改写成假框架\n- 详情/分享结论句中空壳嵌入一律按未检出处理，与列表摘要同源",
+      "contentHash": "ffdeee05a5f6fa5d034b7eb8",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "增删卜易"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zengshanbuyi",
+          "editionId": "edition.zengshanbuyi.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "liuyao.yingqi-window.common-misreadings",
+      "topicId": "liuyao.yingqi-window",
+      "version": "a159d879a7644f3e",
+      "domain": "liuyao",
+      "title": "应期观察窗口",
+      "section": "Common Misreadings",
+      "content": "- 把 7天写成“七日内必成”，把观察窗口偷换成必然应验日期。\n- 忽略动爻与用神位置，只按固定月令报一个笼统时间。\n- 把 yingQi 当成每日运势产品，逐日断吉凶。\n- 程序窗口与报告 timeline 脱节，前头说看 7 天，后头只写九十天空话。\n- 把空白或仅标点盘面字段当成有效信号，编造结论。\n\n把空白/仅标点字段当成已检出证据继续扩写，属于高频误读。\n- 无实质盘面时不得把空壳标签写成已读结论\n- 不得用空壳标签冒充已完成盘面核对\n- 不得把未提供的本命佛等装饰字段写成已排盘结论\n- 不得把嵌套空壳装饰字段写成已排盘结论\n- 不得把模拟兜底估分写成已排盘吉凶定论\n- 不得把分享快照空壳议题行动当成已给出行动建议\n- 不得把知识框架：— 或知识依据仅标点当成已给出知识框架\n- 不得把详情/分享结论句中空壳嵌入当成有效判断正文",
+      "contentHash": "11857ec8fa43add4f9834269",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "增删卜易"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zengshanbuyi",
+          "editionId": "edition.zengshanbuyi.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "liuyao.yingqi-window.output-guidance",
+      "topicId": "liuyao.yingqi-window",
+      "version": "a159d879a7644f3e",
+      "domain": "liuyao",
+      "title": "应期观察窗口",
+      "section": "Output Guidance",
+      "content": "- 在 timeline 与 explanation 引用 yingQi.primaryWindow，并说明为何先看该窗口。\n- 明确写出这是观察线索，不是精确应期日期。\n- 标记“知识依据：应期观察窗口”，避免把启发式窗口写成命定日历。\n- 空壳或仅标点字段一律视为未检出，诚实说明后跳过，禁止编造。\n- 空壳窗口不得写成已检出应期，也不得输出逐日运势清单。\n- 无实质字段时只保留边界提醒，禁止补造盘面细节\n- 未检出时明确写未检出，禁止用方法名顶替证据\n- 本命佛等未提供字段须跳过，禁止补造名号\n- 写入解盘 JSON 前须剥离空壳本命佛与空性格数组\n- 模拟兜底须标明模拟估分，禁止补造大吉凶\n- 解析报告 JSON 时剥离空壳 coreSignals；解锁时以 full 面空壳为准重写\n- 结论字段与列表摘要同源 sanitizeConsultationSummary",
+      "contentHash": "072e6ea1371ddde895e0ee69",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "增删卜易"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zengshanbuyi",
+          "editionId": "edition.zengshanbuyi.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "qimen.action-window.what-it-is",
+      "topicId": "qimen.action-window",
+      "version": "1d11986310ae053b",
+      "domain": "qimen",
+      "title": "奇门行动窗口",
+      "section": "What It Is",
+      "content": "奇门时间感来自局势入口是否打开，而不是日历运势条。吉门开并不等于立刻重仓行动；它只说明“可以试探的入口出现了”。入口字段空壳时不得编造行动窗口。\n\n解释必须以程序给出的实质字段为准，空白与仅标点壳一律视为缺失。\n\n空壳字段不得充当有效依据。\n\n仅标点壳不得充当主题定义。\n\n主题边界以程序实质字段为准，拒空壳定义。\n\n解释边界以程序实质字段为准，拒空壳与仅标点充数。\n\n空壳或仅标点不得充当主题定义依据。\n\n解释范围止于可核对字段，不含空壳占位。\n\n主题边界不含未提供的装饰字段。\n\n主题边界不含嵌套空壳装饰字段。\n\n主题边界不含游戏解盘载荷中的空壳装饰字段。\n\n主题边界不含空壳议题行动投影。\n\n主题边界不含分享空壳议题行动投影。\n\n主题边界不含空壳知识框架投影。\n\n主题边界不含 actionLinks 证据空壳投影。\n\n主题边界不含报告时间窗句中空壳嵌入投影。",
+      "contentHash": "0d73e3963121713b944ef2f4",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "奇门遁甲统宗"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-tongzong",
+          "editionId": "edition.qimendunjia-tongzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "qimen.action-window.why-it-matters",
+      "topicId": "qimen.action-window",
+      "version": "1d11986310ae053b",
+      "domain": "qimen",
+      "title": "奇门行动窗口",
+      "section": "Why It Matters",
+      "content": "用户需要的是先试探还是先守，而不是“今日吉凶分数”。把门象落宫翻译成行动顺序，才对得起咨询价值。\n\n空壳或仅标点盘面字段不能充当有效依据，未检出时应诚实说明，禁止编造。\n\n没有实质程序证据时，宁可不下阶段性结论。\n\n空壳字段不得充当有效依据。\n\n这决定解释是否能落到可观察、可撤回的行动，而不是术语展览。\n\n解释边界以程序实质字段为准，拒空壳与仅标点充数。\n\n无实质盘面时本主题不构成结论依据，只保留边界提醒。\n\n空壳盘面下本主题不构成加码或改判依据。\n\n装饰字段缺失时不构成改判依据。\n\n嵌套空壳装饰字段不构成改判依据。\n\n插值估分与空壳评语不构成改判依据。\n\n空壳议题行动不构成加码或改判依据。\n\n分享空壳议题行动不构成加码或改判依据。\n\n句中空壳摘要嵌入不构成加码或改判依据。\n\n结论句中空壳嵌入不构成加码或改判依据。\n\n报告时间窗句中空壳嵌入不构成加码或改判依据。",
+      "contentHash": "7ac5c86cefa0d9616a3c6629",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "奇门遁甲统宗"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-tongzong",
+          "editionId": "edition.qimendunjia-tongzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "qimen.action-window.signals",
+      "topicId": "qimen.action-window",
+      "version": "1d11986310ae053b",
+      "domain": "qimen",
+      "title": "奇门行动窗口",
+      "section": "Signals",
+      "content": "- 用神宫门象是否为开/休/生（须有实质门名）\n- keyPoints 中的吉门方位\n- 问题类别（事业/关系/财）\n- dutyDoor / usefulGod.direction（拒空壳值使/用神宫）\n- 伏吟/反吟/门迫等阻力信号是否程序检出\n\n信号取值须实质可识别，拒仅标点空壳充数。\n- 无实质入口信号时不得编造行动窗口与方位建议\n- 取值须实质可识别；空白与仅标点一律视为未检出\n- 空壳取值不得进入 Signals 输出清单\n- 未提供字段不得进入已检出信号列表\n- 列表摘要嵌入线索须实质可识别，拒仅标点壳\n- 空壳评语与插值点不得写入已检出吉凶标签\n- 议题行动嵌入段须实质可识别，拒仅标点壳\n- 报告 coreSignals 须实质可识别，拒标签后仅标点壳\n- 云端 actionLinks.evidence 字符串须实质可识别，拒标签空壳",
+      "contentHash": "1b81bc580f1f955ee8337a3e",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "奇门遁甲统宗"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-tongzong",
+          "editionId": "edition.qimendunjia-tongzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "qimen.action-window.interpretation-rules",
+      "topicId": "qimen.action-window",
+      "version": "1d11986310ae053b",
+      "domain": "qimen",
+      "title": "奇门行动窗口",
+      "section": "Interpretation Rules",
+      "content": "- 先小范围验证，再扩大动作；开/生门优先“一次低风险试探”，不是签约级承诺。\n- 时间窗口用 7/30/90 天观察节点，禁止编造具体吉日时辰（当前阶段不做真太阳时与每日引擎）。\n- 风险提醒必须保留现实边界：成本、对方反馈、可撤回性。\n- 若同时出现伏吟或强阻力信号，行动窗口应降级为“换入口观察”，而不是硬冲。\n- 议题行动对齐：7/30/90 天观察节点须贴合议题（感情看互动节奏、事业看条件兑现、财运看止损与观察窗、家庭看责任落地、综合运势看节奏指标与加减码），禁止与议题无关的空泛时间话。\n- 禁止恐吓式断语，不得把行动窗口写成必然吉凶或命定成败。\n- 空白或仅标点盘面字段一律视为未检出，不得据此扩写结论。\n- 分享空壳议题行动嵌入段一律按未检出处理，禁止用占位符充数\n- 句中空壳摘要嵌入一律按未检出处理；剥离时不得吞掉后续实质正文\n- 本机与云端结论/长文句中空壳嵌入一律按未检出处理，禁止本机覆盖回脏列表",
+      "contentHash": "1234392e2fae1d3f9e934f4b",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "奇门遁甲统宗"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-tongzong",
+          "editionId": "edition.qimendunjia-tongzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "qimen.action-window.common-misreadings",
+      "topicId": "qimen.action-window",
+      "version": "1d11986310ae053b",
+      "domain": "qimen",
+      "title": "奇门行动窗口",
+      "section": "Common Misreadings",
+      "content": "- 看见生门就建议立刻签约或重仓投入\n- 把奇门写成每日运势或逐时吉凶表\n- 只喊“现在可以动”，不说明动多大、怎么验证\n- 忽略用神宫方位，给不出可执行的方向感\n- 在局数/用神宫缺失或仅为标点壳时，仍编造行动窗口与方位建议\n- 把值使门/值符星空壳标签（「值使门：—」）写成可执行入口\n- 入口字段空壳时仍编造行动窗口、方位建议或成功率\n- 空壳或仅标点字段不得当成已读信号继续发挥结论\n- 盘面未检出时禁止用印象补写方法细节充数\n- 不得把未提供字段写成已排盘结论\n- 不得把云端固化的空壳程序线索当成已读盘面\n- 不得把游戏解盘 JSON 里的空壳装饰字段写成已读结论\n- 不得把空壳议题行动嵌入段当成已给出行动建议\n- 不得把知识框架：— 或知识依据仅标点当成已给出知识框架\n- 不得把详情/分享结论句中空壳嵌入当成有效判断正文\n- 不得把报告 timeline/actionPlan 句中空壳嵌入当成有效时间窗或动作",
+      "contentHash": "c01175d830a1cbd69e4f74b0",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "奇门遁甲统宗"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-tongzong",
+          "editionId": "edition.qimendunjia-tongzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "qimen.action-window.output-guidance",
+      "topicId": "qimen.action-window",
+      "version": "1d11986310ae053b",
+      "domain": "qimen",
+      "title": "奇门行动窗口",
+      "section": "Output Guidance",
+      "content": "- 行动建议对应门象与落宫，并写明验证标准（例如：发出一次试探消息后观察 48 小时反馈）\n- 标记“知识依据：奇门行动窗口”\n- 明确这不是每日运势产品；入口字段为空壳或仅标点时，先写“入口未检出”，再给降压观察建议，禁止补造门象、方位建议或吉凶分数/成功率\n- 有实质入口信号时，仍须保留可撤回性与成本边界，不得把试探写成不可逆承诺\n- 无实质门象/落宫时只给观察边界，不得补方位吉凶或行动窗口百分比\n- 未检出时明确写未检出，禁止用方法名顶替证据\n- 本命佛等未提供字段须跳过，禁止补造名号\n- 嵌套空壳本命佛/空性格数组须剥离后再输出\n- 模拟兜底须标明模拟估分，禁止补造大吉凶\n- 分享落盘时剥离空壳议题行动，再按类别回填\n- 列表/同步/记忆改写知识框架时剥离仅标点 payload\n- 结论字段与列表摘要同源 sanitizeConsultationSummary",
+      "contentHash": "5fcf6587b52b70f1a4e08ce4",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "奇门遁甲统宗"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-tongzong",
+          "editionId": "edition.qimendunjia-tongzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "qimen.duty-and-useful-palace.what-it-is",
+      "topicId": "qimen.duty-and-useful-palace",
+      "version": "0c807d200a3c3c50",
+      "domain": "qimen",
+      "title": "值符值使与用神宫",
+      "section": "What It Is",
+      "content": "值符是当前局的主导星象锚点，值使是门象锚点。用神宫启发式按事项类别选择优先观察的门象宫位，用来收束九宫解释重心，而不是另起一套局数。\n\n解释必须以程序给出的实质字段为准，空白与仅标点壳一律视为缺失；值使/值符未检出时不得补写落宫。\n\n空壳字段不得充当有效依据。\n\n主题边界以程序实质字段为准，拒空壳定义。\n\n解释边界以程序实质字段为准，拒空壳与仅标点充数。\n\n主题解释必须以程序实质字段为准，拒空壳定义充数。\n\n解释范围止于可核对字段，不含空壳占位。\n\n主题边界不含未提供的装饰字段。\n\n主题边界不含嵌套空壳装饰字段。\n\n主题边界不含游戏解盘载荷中的空壳装饰字段。\n\n主题边界不含空壳议题行动投影。\n\n主题边界不含分享空壳议题行动投影。\n\n主题边界不含空壳知识框架投影。\n\n主题边界不含 actionLinks 证据空壳投影。\n\n主题边界不含报告时间窗句中空壳嵌入投影。",
+      "contentHash": "1bf8e63c3ba67823f162bfe7",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "奇门遁甲统宗"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-tongzong",
+          "editionId": "edition.qimendunjia-tongzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "qimen.duty-and-useful-palace.why-it-matters",
+      "topicId": "qimen.duty-and-useful-palace",
+      "version": "0c807d200a3c3c50",
+      "domain": "qimen",
+      "title": "值符值使与用神宫",
+      "section": "Why It Matters",
+      "content": "奇门九宫信息密度高，没有值符值使与用神宫，解释会散。程序给出 zhiFuPalace / zhiShiPalace / usefulGod 后，报告必须围绕这些落点展开。\n\n空壳或仅标点盘面字段不能充当有效依据，未检出时应诚实说明，禁止编造。\n\n这决定解释是否能落到可观察、可撤回的行动，而不是术语展览。\n\n解释边界以程序实质字段为准，拒空壳与仅标点充数。\n\n无实质盘面时本主题不构成结论依据，只保留边界提醒。\n\n空壳盘面下本主题不构成加码或改判依据。\n\n装饰字段缺失时不构成改判依据。\n\n嵌套空壳装饰字段不构成改判依据。\n\n插值估分与空壳评语不构成改判依据。\n\n空壳议题行动不构成加码或改判依据。\n\n分享空壳议题行动不构成加码或改判依据。\n\n句中空壳摘要嵌入不构成加码或改判依据。\n\n结论句中空壳嵌入不构成加码或改判依据。\n\n报告时间窗句中空壳嵌入不构成加码或改判依据。",
+      "contentHash": "0e2453e43a555c333f96825a",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "奇门遁甲统宗"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-tongzong",
+          "editionId": "edition.qimendunjia-tongzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "qimen.duty-and-useful-palace.signals",
+      "topicId": "qimen.duty-and-useful-palace",
+      "version": "0c807d200a3c3c50",
+      "domain": "qimen",
+      "title": "值符值使与用神宫",
+      "section": "Signals",
+      "content": "- dutyChief / dutyDoor\n- zhiFuPalace / zhiShiPalace\n- usefulGod（门象、宫位、方位）\n- escapeType / bureauNumber\n- 信号字段须为实质文本；空白或仅标点壳视为未检出，不得写入\n- 值使/值符/用神宫缺失时不得用印象补写落宫与门象\n\n信号取值须实质可识别；空白或仅标点壳视为未检出，不得写入。\n- 空壳取值不得进入 Signals 输出清单\n- 未提供字段不得进入已检出信号列表\n- 列表摘要嵌入线索须实质可识别，拒仅标点壳\n- 游戏解盘载荷中的空壳字段不得视为已检出\n- 模拟估分点不得写入已检出吉凶标签\n- 分享议题行动字段须实质可识别，拒仅标点壳\n- 摘要嵌入段首 token 须实质可识别，拒句中仅标点壳\n- 本机结论与云端详情长文须同源剥离句中空壳嵌入",
+      "contentHash": "b68df36ceee40295afee2dd2",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "奇门遁甲统宗"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-tongzong",
+          "editionId": "edition.qimendunjia-tongzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "qimen.duty-and-useful-palace.interpretation-rules",
+      "topicId": "qimen.duty-and-useful-palace",
+      "version": "0c807d200a3c3c50",
+      "domain": "qimen",
+      "title": "值符值使与用神宫",
+      "section": "Interpretation Rules",
+      "content": "- 不得改排值符值使落宫。\n- 先点名用神宫，再谈其他吉门吉星。\n- usefulGod 为启发式，需标明方法名，不得说成绝对定局。\n- 类别门象锚点（程序 qimen-useful-god-v1）：事业/综合→开门，财运→生门，家庭/感情→休门；未见对应门象才回退值使门。\n- 同门象消歧：休门在家庭侧重沟通缓和，在感情侧重相处节奏；开门在事业侧重推进入口，在综合侧重开局入口。\n- 议题行动对齐：actionPlan 须贴合议题（感情低压力试探、事业先验证条件、财运先定止损与观察窗、家庭先谈清一件事、综合运势先稳住节奏再加减码），门象只服务试探入口，不得写成万能吉凶。\n- 禁止恐吓式断语，不得把门象写成必然成败或命定宣判。\n- 用神宫白话：先沿该宫门象做小范围试探，再决定是否加码；禁止写成“唯一正确入口”。\n- 值符偏策略锚点，值使偏行动门象；两者都要落到宫位坐标，不能只甩星门名称。\n- 空白或仅标点盘面字段一律视为未检出，不得据此扩写结论。",
+      "contentHash": "60aa8b4c21378fe05d563752",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "奇门遁甲统宗"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-tongzong",
+          "editionId": "edition.qimendunjia-tongzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "qimen.duty-and-useful-palace.common-misreadings",
+      "topicId": "qimen.duty-and-useful-palace",
+      "version": "0c807d200a3c3c50",
+      "domain": "qimen",
+      "title": "值符值使与用神宫",
+      "section": "Common Misreadings",
+      "content": "- 只报开门生门名称，不说落宫，读者无法落到盘面坐标。\n- 把中宫内容当成主事唯一依据，忽略值符值使与用神宫锚点。\n- 把 usefulGod 启发式写成“此局已定死”，抹掉方法边界。\n- 值符值使落宫与程序字段不一致时仍强行自编宫位。\n- 忽略用神宫，九宫平均用力导致行动建议散。\n- 把空白或仅标点盘面字段当成有效信号，编造结论。\n- 无实质落宫时仍写「值符/值使已锚定」，把方法名或空标签当成宫位证据\n- 不得用空壳标签冒充已完成盘面核对\n- 不得把未提供的本命佛等装饰字段写成已排盘结论\n- 不得把嵌套空壳装饰字段写成已排盘结论\n- 不得把插值估分点伪造大吉/凶评语冒充已读\n- 不得把分享快照空壳议题行动当成已给出行动建议\n- 不得把知识框架：— 或知识依据仅标点当成已给出知识框架\n- 不得把详情/分享结论句中空壳嵌入当成有效判断正文",
+      "contentHash": "17350a7bac1f127f35b4fc7f",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "奇门遁甲统宗"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-tongzong",
+          "editionId": "edition.qimendunjia-tongzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "qimen.duty-and-useful-palace.output-guidance",
+      "topicId": "qimen.duty-and-useful-palace",
+      "version": "0c807d200a3c3c50",
+      "domain": "qimen",
+      "title": "值符值使与用神宫",
+      "section": "Output Guidance",
+      "content": "- 明确写出值符落X宫、值使落Y宫、用神宫Z（含门象与方位）；可写成“值使门：开门（1宫）”“值符星：天辅（6宫）”这类带宫位的短标签。\n- 先点名用神宫，再展开其他吉门吉星，避免九宫平均用力。\n- 标记“知识依据：值符值使与用神宫”，并注明 usefulGod 为启发式。\n- 空壳或仅标点字段一律视为未检出，诚实说明后跳过，禁止编造。\n- 落宫/用神宫未检出时不得补写宫位坐标，只说明盘面不足再给降压观察\n- 未检出时明确写未检出，禁止用方法名顶替证据\n- 本命佛等未提供字段须跳过，禁止补造名号\n- 写入解盘 JSON 前须剥离空壳本命佛与空性格数组\n- 模拟兜底须标明模拟估分，禁止补造大吉凶\n- 解析报告 JSON 时剥离空壳 coreSignals；解锁时以 full 面空壳为准重写\n- 结论字段与列表摘要同源 sanitizeConsultationSummary",
+      "contentHash": "8352a30a73097e83a908c5cc",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "奇门遁甲统宗"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-tongzong",
+          "editionId": "edition.qimendunjia-tongzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "qimen.escape-bureau.what-it-is",
+      "topicId": "qimen.escape-bureau",
+      "version": "2da2068ace4dfb6c",
+      "domain": "qimen",
+      "title": "阴阳遁与局数",
+      "section": "What It Is",
+      "content": "冬至后阳遁、夏至后阴遁；局数由节令与上中下元决定，是飞宫的起点。局数写错，后面的地盘天盘、值符值使都会跟着偏；局数空壳时只能写未检出。\n\n解释必须以程序给出的实质字段为准，空白与仅标点壳一律视为缺失。\n\n空壳字段不得充当有效依据。\n\n仅标点壳不得充当主题定义。\n\n主题边界以程序实质字段为准，拒空壳定义。\n\n解释边界以程序实质字段为准，拒空壳与仅标点充数。\n\n主题解释必须以程序实质字段为准，拒空壳定义充数。\n\n解释范围止于可核对字段，不含空壳占位。\n\n主题边界不含未提供的装饰字段。\n\n主题边界不含嵌套空壳装饰字段。\n\n主题边界不含游戏解盘载荷中的空壳装饰字段。\n\n主题边界不含空壳议题行动投影。\n\n主题边界不含分享空壳议题行动投影。\n\n主题边界不含空壳知识框架投影。\n\n主题边界不含 actionLinks 证据空壳投影。\n\n主题边界不含报告时间窗句中空壳嵌入投影。",
+      "contentHash": "8f511eb25c7fdc33d9fd2356",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "奇门遁甲统宗"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-tongzong",
+          "editionId": "edition.qimendunjia-tongzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "qimen.escape-bureau.why-it-matters",
+      "topicId": "qimen.escape-bureau",
+      "version": "2da2068ace4dfb6c",
+      "domain": "qimen",
+      "title": "阴阳遁与局数",
+      "section": "Why It Matters",
+      "content": "局数错了，地盘天盘都会偏。解释必须先承认程序给出的 escapeType 与 bureauNumber，再谈门星神；局数空壳时只能写“未检出”，禁止补推阴阳遁。\n\n空壳或仅标点盘面字段不能充当有效依据，未检出时应诚实说明，禁止编造。\n\n没有实质程序证据时，宁可不下阶段性结论，也不把局数写成成功率或每日运势。\n\n解释边界以程序实质字段为准，拒空壳与仅标点充数。\n\n盘面未检出时本主题不构成行动加码依据。\n\n空壳盘面下本主题不构成加码或改判依据。\n\n装饰字段缺失时不构成改判依据。\n\n空壳摘要线索不构成加码或改判依据。\n\n游戏解盘空壳装饰字段不构成加码依据。\n\n模拟兜底估分不构成改判或加码依据。\n\n分享空壳议题行动不构成加码或改判依据。\n\n空壳知识框架不构成加码或改判依据。\n\nactionLinks 证据空壳不构成加码或改判依据。\n\n报告时间窗句中空壳嵌入不构成加码或改判依据。",
+      "contentHash": "c09a2e540fc5a3a1ec17c1ef",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "奇门遁甲统宗"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-tongzong",
+          "editionId": "edition.qimendunjia-tongzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "qimen.escape-bureau.signals",
+      "topicId": "qimen.escape-bureau",
+      "version": "2da2068ace4dfb6c",
+      "domain": "qimen",
+      "title": "阴阳遁与局数",
+      "section": "Signals",
+      "content": "- escapeType（yang / yin；须与程序一致）\n- bureauNumber（1-9；拒空壳/仅标点「局数：—」）\n- meta.escapeRule\n- 节令边界（冬至/夏至）\n- 与后续飞宫相关的 xunShou / dutyChief 是否齐全\n- 信号取值须实质可识别；空白或仅标点壳视为未检出，不得写入\n- 局数/阴阳遁取值须与程序一致；缺失或仅标点一律视为未检出，不得补写\n- 写入前须确认取值非空白且非仅标点\n- 未提供字段不得进入已检出信号列表\n- 列表摘要嵌入线索须实质可识别，拒仅标点壳\n- 空壳评语与插值点不得写入已检出吉凶标签\n- 议题行动嵌入段须实质可识别，拒仅标点壳\n- 报告 coreSignals 须实质可识别，拒标签后仅标点壳\n- 云端 actionLinks.evidence 字符串须实质可识别，拒标签空壳",
+      "contentHash": "d2e5a36f6ce6e5d604020da2",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "奇门遁甲统宗"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-tongzong",
+          "editionId": "edition.qimendunjia-tongzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "qimen.escape-bureau.interpretation-rules",
+      "topicId": "qimen.escape-bureau",
+      "version": "2da2068ace4dfb6c",
+      "domain": "qimen",
+      "title": "阴阳遁与局数",
+      "section": "Interpretation Rules",
+      "content": "- 先报阴阳遁与几局，再读宫；格式可写「阳遁三局 / 阴遁七局」。\n- 不得改算局数，也不得用 LLM “重推”节令元局。\n- 局数只是结构起点，不能单独当吉凶结论；吉门吉星仍要落到具体宫位。\n- 若报告引用局数，必须与程序字段一致；不一致时以程序为准并纠正表述。\n- 议题行动对齐：局数只定结构起点；行动建议须贴合议题（感情低压力试探、事业先验证条件、财运先定止损与观察窗、家庭先谈清一件事、综合运势先稳住节奏再加减码），不得用局数单独定吉凶。\n- 禁止恐吓式断语，不得把局数写成必然吉凶或命定成败。\n- 空白或仅标点盘面字段一律视为未检出，不得据此扩写结论。\n- 空壳/插值评语一律按未检出处理，禁止用大吉凶标签充数\n- 分享空壳议题行动嵌入段一律按未检出处理，禁止用占位符充数\n- 句中空壳摘要嵌入一律按未检出处理；剥离时不得吞掉后续实质正文\n- 本机与云端结论/长文句中空壳嵌入一律按未检出处理，禁止本机覆盖回脏列表",
+      "contentHash": "39d26885c354ef9151b572ef",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "奇门遁甲统宗"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-tongzong",
+          "editionId": "edition.qimendunjia-tongzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "qimen.escape-bureau.common-misreadings",
+      "topicId": "qimen.escape-bureau",
+      "version": "2da2068ace4dfb6c",
+      "domain": "qimen",
+      "title": "阴阳遁与局数",
+      "section": "Common Misreadings",
+      "content": "- 只报吉门，不报局数，读者无法核对盘面起点\n- 把阴阳遁说成性格标签（“阳遁人开朗”之类）\n- 用公历月份硬套局数，跳过节令与上中下元\n- 把局数当成结果好坏的主结论\n- 把空白或仅标点局数字段（如「局数：—」）当成有效结构起点继续飞宫\n- 局数字段缺失时仍用印象补阴阳遁与几局\n- 把局数单独写成成功率百分比或每日运势结论\n- 节令边界未确认时仍拼出阴阳遁+局数，并把空壳局数写成已排盘起点\n- 盘面未检出时禁止用印象补写方法细节充数\n- 不得把未提供字段写成已排盘结论\n- 不得把云端固化的空壳程序线索当成已读盘面\n- 不得把插值估分点伪造大吉/凶评语冒充已读\n- 不得把空壳议题行动嵌入段当成已给出行动建议\n- 不得把报告 coreSignals 标签空壳（如用神：—）当成已检出程序线索\n- 不得把详情/分享结论句中空壳嵌入当成有效判断正文",
+      "contentHash": "a829733eab72243c4a14c400",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "奇门遁甲统宗"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-tongzong",
+          "editionId": "edition.qimendunjia-tongzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "qimen.escape-bureau.output-guidance",
+      "topicId": "qimen.escape-bureau",
+      "version": "2da2068ace4dfb6c",
+      "domain": "qimen",
+      "title": "阴阳遁与局数",
+      "section": "Output Guidance",
+      "content": "- coreSignals 写入阴阳遁与局数（与程序字段一致）；缺失或仅标点壳时写“局数未检出”，禁止补推。\n- 标记“知识依据：阴阳遁与局数”\n- 白话可写：先确认这盘从哪一局起飞，再谈往哪走；局数只定结构，不定吉凶，也不等于每日运势或成功率百分比；空壳局数不得冒充已排定。\n- 局数未检出时，后续飞宫与门星解读一并降级，不得用印象补局。\n- 空壳字段先写未检出，再给可撤回观察建议，禁止补造细节\n- 输出前再次核对字段是否实质可识别\n- 未提供装饰字段（如本命佛）时明确跳过，禁止补造\n- 嵌套空壳本命佛/空性格数组须剥离后再输出\n- 评语未检出时写明未检出；插值点禁止补造吉凶标签\n- 分享落盘时剥离空壳议题行动，再按类别回填\n- 列表/同步/记忆改写知识框架时剥离仅标点 payload\n- 结论字段与列表摘要同源 sanitizeConsultationSummary",
+      "contentHash": "333640ed81587509db233997",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "奇门遁甲统宗"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-tongzong",
+          "editionId": "edition.qimendunjia-tongzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "qimen.palace-fly-reading.what-it-is",
+      "topicId": "qimen.palace-fly-reading",
+      "version": "187c782547e9af12",
+      "domain": "qimen",
+      "title": "飞宫盘面读法",
+      "section": "What It Is",
+      "content": "转盘飞宫先定地盘奇仪，再转天盘，并使星门神随时干与值使落宫。盘面是结构化事实层，不是装饰。当天盘干与地盘干同宫时，传统称伏吟象：局势容易原地打转，优先换入口而不是加压。地盘干飞到对冲宫天盘时称反吟象：节奏易对冲拉扯。门克宫称门迫，星克宫称星迫：分别提示行动入口或策略锚点受阻。时支落入日旬空亡时，提示试探力偏虚。天盘干临击刑宫时，提示节奏易卡顿受制。天盘干临入墓宫时，提示力量易被收束。\n\n本主题只解释可核对的程序字段，不发明缺失盘面。\n\n主题定义不含未提供的装饰字段。\n\n主题解释不含云端空壳线索投影。\n\n主题边界不含游戏解盘载荷中的空壳装饰字段。\n\n主题边界不含模拟兜底伪造的吉凶评语。\n\n主题边界不含分享空壳议题行动投影。\n\n主题边界不含空壳知识框架投影。\n\n主题边界不含 actionLinks 证据空壳投影。\n\n主题边界不含本机结论句中空壳嵌入投影。",
+      "contentHash": "01a34d1e78f7cc4624a18221",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "奇门遁甲秘籍大全"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-miji",
+          "editionId": "edition.qimendunjia-miji.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "qimen.palace-fly-reading.why-it-matters",
+      "topicId": "qimen.palace-fly-reading",
+      "version": "187c782547e9af12",
+      "domain": "qimen",
+      "title": "飞宫盘面读法",
+      "section": "Why It Matters",
+      "content": "用户要的是“盘要对”。解释必须引用程序 palaces / xunShou / hour 字段，而不是凭记忆重排。伏吟/反吟/门迫/星迫/空亡、击刑与入墓也不能被神秘化成“绝对不吉”，它们只是节奏提醒。\n\n没有实质程序证据时，宁可不下阶段性结论。\n\n这决定解释是否能落到可观察、可撤回的行动，而不是术语展览。\n\n解释边界以程序实质字段为准，拒空壳与仅标点充数。\n\n盘面未检出时本主题不构成行动加码依据。\n\n空壳盘面下本主题不构成加码或改判依据。\n\n装饰字段缺失时不构成改判依据。\n\n空壳摘要线索不构成加码或改判依据。\n\n游戏解盘空壳装饰字段不构成加码依据。\n\n模拟兜底估分不构成改判或加码依据。\n\n分享空壳议题行动不构成加码或改判依据。\n\n空壳知识框架不构成加码或改判依据。\n\nactionLinks 证据空壳不构成加码或改判依据。\n\n报告时间窗句中空壳嵌入不构成加码或改判依据。",
+      "contentHash": "b85c07c8c6c225fd324a67f3",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "奇门遁甲秘籍大全"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-miji",
+          "editionId": "edition.qimendunjia-miji.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "qimen.palace-fly-reading.signals",
+      "topicId": "qimen.palace-fly-reading",
+      "version": "187c782547e9af12",
+      "domain": "qimen",
+      "title": "飞宫盘面读法",
+      "section": "Signals",
+      "content": "- palaces[].earthStem / heavenStem / star / door / deity\n- meta.palaceEngine = zhuanpan-fly-v1\n- 旬首 xunShou\n- 时柱 hour\n- 同宫天地盘干（伏吟启发式）\n- 地盘干飞对冲宫天盘（反吟启发式）\n- 门克宫（门迫启发式）\n- 星克宫（星迫启发式）\n- 时支落日旬空（空亡启发式）\n- 天盘干临击刑宫（击刑启发式）\n- 天盘干临入墓宫（入墓启发式）\n- 信号字段须为实质文本；空白或仅标点壳视为未检出，不得写入\n- 游戏解盘载荷中的空壳字段不得视为已检出\n- 议题行动嵌入段须实质可识别，拒仅标点壳\n- 报告 coreSignals 须实质可识别，拒标签后仅标点壳\n- 云端 actionLinks.evidence 字符串须实质可识别，拒标签空壳",
+      "contentHash": "b43b062644267aa68910f298",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "奇门遁甲秘籍大全"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-miji",
+          "editionId": "edition.qimendunjia-miji.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "qimen.palace-fly-reading.interpretation-rules",
+      "topicId": "qimen.palace-fly-reading",
+      "version": "187c782547e9af12",
+      "domain": "qimen",
+      "title": "飞宫盘面读法",
+      "section": "Interpretation Rules",
+      "content": "- 先确认局数与阴阳遁，再读宫。\n- 天盘干与地盘干同宫时说明“伏吟”感：白话是节奏容易原地打转，先换入口再加压；不得写成必然失败或绝对凶。\n- 地盘干飞到对冲宫天盘时说明“反吟”感：白话是节奏易对冲拉扯，先降压换入口再试探；不得写成必然失败或绝对凶。\n- 门克宫时说明“门迫”感：白话是入口受阻感偏强，先放缓加压、换更顺试探口；不得写成必然失败或绝对凶。\n- 星克宫时说明“星迫”感：白话是策略锚点受阻感偏强，先降压换策略口再小范围试探；不得写成必然失败或绝对凶。\n- 时支落入日旬空亡时说明“空亡”感：白话是试探力偏虚，先验证再加压；不得写成必然无效、必然失败或绝对凶。\n- 天盘干临击刑宫时说明“击刑”感：白话是节奏易卡顿受制，先降压换入口再小范围试探；不得写成必然失败或绝对凶。\n- 天盘干临入墓宫时说明“入墓”感：白话是力量易被收束，先稳住再小范围试探；不得写成必然困死或绝对凶。\n- 中宫八神可为空，不得强行补神。\n- 读宫顺序：局数 → 值符值使 → 用神宫/关键宫 → 门星神干组合；不要跳过地盘只看天盘。\n- 洛书宫位显示顺序不等于飞宫路径，不得把 UI 排列当成排盘过程。\n- 议题行动对齐：伏吟/反吟/门迫/星迫/空亡/击刑/入墓与飞宫信号须服务议题入口选择（感情看相处节奏、事业看推进入口、财运看资源入口、家庭看沟通入口、综合运势先换入口再加减码），禁止写成绝对凶或停一切行动。\n- 空白或仅标点盘面字段一律视为未检出，不得据此扩写结论。",
+      "contentHash": "8b193c424f8e56a1ccf44ab5",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "奇门遁甲秘籍大全"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-miji",
+          "editionId": "edition.qimendunjia-miji.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "qimen.palace-fly-reading.common-misreadings",
+      "topicId": "qimen.palace-fly-reading",
+      "version": "187c782547e9af12",
+      "domain": "qimen",
+      "title": "飞宫盘面读法",
+      "section": "Common Misreadings",
+      "content": "- 忽略地盘，只看天盘\n- 把显示顺序（洛书宫位排列）当成飞宫路径\n- 把伏吟/反吟/门迫/星迫/空亡、击刑或入墓写成“必败 / 大凶 / 必须停一切行动”\n- 未核对程序 palaces / xunShou / hour 就凭印象重排星门神或臆造伏吟/反吟/门迫/星迫/空亡、击刑或入墓\n- 把空白或仅标点宫位字段（如「值使门：—」「伏吟：」）当成有效信号，编造飞宫结论\n- 无实质盘面时不得把空壳标签写成已读结论\n- 不得用空壳标签冒充已完成盘面核对\n- 不得把未提供的本命佛等装饰字段写成已排盘结论\n- 不得把游戏解盘 JSON 里的空壳装饰字段写成已读结论\n- 不得把空壳议题行动嵌入段当成已给出行动建议\n- 不得把报告 coreSignals 标签空壳（如用神：—）当成已检出程序线索\n- 不得把详情/分享结论句中空壳嵌入当成有效判断正文",
+      "contentHash": "b9afdc73eac195449b13c730",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "奇门遁甲秘籍大全"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-miji",
+          "editionId": "edition.qimendunjia-miji.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "qimen.palace-fly-reading.output-guidance",
+      "topicId": "qimen.palace-fly-reading",
+      "version": "187c782547e9af12",
+      "domain": "qimen",
+      "title": "飞宫盘面读法",
+      "section": "Output Guidance",
+      "content": "- 引用具体宫位的门星神干；若出现天地盘同干，明确写出伏吟提示与白话边界；若出现对冲宫反吟，明确写出反吟提示与白话边界；若出现门克宫，明确写出门迫提示与白话边界；若出现星克宫，明确写出星迫提示与白话边界；若时支落空，明确写出空亡提示与白话边界；若天盘干临击刑宫，明确写出击刑提示与白话边界；若天盘干临入墓宫，明确写出入墓提示与白话边界。\n- 空壳或仅标点字段一律视为未检出，诚实说明后跳过，禁止编造。\n- 标记“知识依据：飞宫盘面读法”\n- 行动建议优先“换入口 / 小试探”，避免在伏吟/反吟/门迫/星迫/空亡/击刑/入墓象下鼓励重仓硬冲。\n- 模拟兜底须标明模拟估分，禁止补造大吉凶\n- 分享落盘时剥离空壳议题行动，再按类别回填\n- 列表/同步/记忆改写知识框架时剥离仅标点 payload\n- 结论字段与列表摘要同源 sanitizeConsultationSummary",
+      "contentHash": "9023ee483dee96ae35441395",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "奇门遁甲秘籍大全"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-miji",
+          "editionId": "edition.qimendunjia-miji.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "zhougong.dream-core-signals.what-it-is",
+      "topicId": "zhougong.dream-core-signals",
+      "version": "270a88e7fc59a4d5",
+      "domain": "zhougong",
+      "title": "梦象核心读法",
+      "section": "What It Is",
+      "content": "解梦的核心是抓住梦中反复出现的意象、人物关系与情绪强度，把它们读成对现实议题的象征映射。传统象意只是词典起点，落地必须回到用户当前问题。\n\n解释必须以程序给出的实质字段为准，空白与仅标点壳一律视为缺失；仅有情绪底色不算有效梦象。\n\n仅标点壳不得充当主题定义。\n\n主题边界以程序实质字段为准，拒空壳定义。\n\n解释边界以程序实质字段为准，拒空壳与仅标点充数。\n\n主题解释必须以程序实质字段为准，拒空壳定义充数。\n\n解释范围止于可核对字段，不含空壳占位。\n\n主题边界不含未提供的装饰字段。\n\n主题边界不含嵌套空壳装饰字段。\n\n主题边界不含游戏解盘载荷中的空壳装饰字段。\n\n主题边界不含空壳议题行动投影。\n\n主题边界不含分享空壳议题行动投影。\n\n主题边界不含空壳知识框架投影。\n\n主题边界不含 actionLinks 证据空壳投影。\n\n主题边界不含报告时间窗句中空壳嵌入投影。",
+      "contentHash": "5f270958eb5f066c6123f170",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "周公解梦"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zhougongjiemeng",
+          "editionId": "edition.zhougongjiemeng.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "zhougong.dream-core-signals.why-it-matters",
+      "topicId": "zhougong.dream-core-signals",
+      "version": "270a88e7fc59a4d5",
+      "domain": "zhougong",
+      "title": "梦象核心读法",
+      "section": "Why It Matters",
+      "content": "没有核心意象，解梦会变成词典检索。先定主意象，才能给出可执行的现实提醒。用户要的是“这梦在提醒我什么压力/愿望”，不是“吉凶字典”。\n\n空壳或仅标点盘面字段不能充当有效依据，未检出时应诚实说明，禁止编造。\n\n没有实质程序证据时，宁可不下阶段性结论。\n\n这决定解释是否能落到可观察、可撤回的行动，而不是术语展览。\n\n解释边界以程序实质字段为准，拒空壳与仅标点充数。\n\n盘面未检出时本主题不构成行动加码依据。\n\n空壳盘面下本主题不构成加码或改判依据。\n\n装饰字段缺失时不构成改判依据。\n\n嵌套空壳装饰字段不构成改判依据。\n\n游戏解盘空壳装饰字段不构成加码依据。\n\n模拟兜底估分不构成改判或加码依据。\n\n分享空壳议题行动不构成加码或改判依据。\n\n空壳知识框架不构成加码或改判依据。\n\nactionLinks 证据空壳不构成加码或改判依据。\n\n报告时间窗句中空壳嵌入不构成加码或改判依据。",
+      "contentHash": "ff886768c7a46fb4a7304b20",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "周公解梦"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zhougongjiemeng",
+          "editionId": "edition.zhougongjiemeng.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "zhougong.dream-core-signals.signals",
+      "topicId": "zhougong.dream-core-signals",
+      "version": "270a88e7fc59a4d5",
+      "domain": "zhougong",
+      "title": "梦象核心读法",
+      "section": "Signals",
+      "content": "- 用户描述中的高频名词与动作（实质意象，拒空标签与仅标点）\n- 情绪强度（焦虑、愤怒、平静、喜悦；须有实质情绪词）\n- 与咨询类别相关的现实压力点\n- 梦中重复出现的场景、人物角色与结局感\n- fortune 字段仅作醒后情绪底色（有实质取值时才写入，拒「—」壳）\n- 仅有 fortune、无实质关键词/主题时，视为未形成有效梦象信号，不得注入知识选题\n- 取值须实质可识别；空白与仅标点一律视为未检出\n- 写入前须确认取值非空白且非仅标点\n- 装饰字段缺失时不得写入已检出清单\n- 嵌套 chartData 空壳字段不得进入已检出清单\n- 模拟估分点不得写入已检出吉凶标签\n- 议题行动嵌入段须实质可识别，拒仅标点壳\n- 知识框架冒号后须实质可识别，拒仅标点壳\n- 云端 actionLinks.evidence 字符串须实质可识别，拒标签空壳",
+      "contentHash": "25ca34e0cfac9bdbac15687c",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "周公解梦"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zhougongjiemeng",
+          "editionId": "edition.zhougongjiemeng.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "zhougong.dream-core-signals.interpretation-rules",
+      "topicId": "zhougong.dream-core-signals",
+      "version": "270a88e7fc59a4d5",
+      "domain": "zhougong",
+      "title": "梦象核心读法",
+      "section": "Interpretation Rules",
+      "content": "- 先列 1-3 个核心意象，再解释；细节只在支撑主线时展开。\n- 传统象意必须翻译成白话现实含义（例如“水”→情绪/流动压力，而不是只写“主财”）。\n- 不得把梦直接说成预言必然发生；用“提醒/映射/可观察线索”措辞。\n- 若有 fortune，只解释为醒后情绪底色（积极/平稳/中性/紧绷/压力偏高），不得写成必然吉凶。\n- 必须回扣用户问题类别：感情→关系边界/互动试探，事业→节奏与投入，家庭→沟通与责任分工，综合→醒后状态管理；避免脱题百科。\n- 同议题消歧：感情侧重互动边界，事业侧重投入节奏，家庭侧重责任分工，梦境/综合侧重醒后可执行动作；不得把同一意象写成万能吉凶。\n- 议题行动对齐：行动建议优先写醒后可执行的小动作与边界（把梦当提醒、不当预言；综合运势侧重醒后节奏指标与是否加减码），避免恐吓式吉凶替代现实落地。\n- 行动建议要可执行：睡前复盘、白天边界、沟通一句试探等，禁止空洞“顺其自然”；禁止恐吓式文案。\n- 空白或仅标点盘面字段一律视为未检出，不得据此扩写结论。",
+      "contentHash": "125cc207eac1a8ce77086608",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "周公解梦"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zhougongjiemeng",
+          "editionId": "edition.zhougongjiemeng.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "zhougong.dream-core-signals.common-misreadings",
+      "topicId": "zhougong.dream-core-signals",
+      "version": "270a88e7fc59a4d5",
+      "domain": "zhougong",
+      "title": "梦象核心读法",
+      "section": "Common Misreadings",
+      "content": "- 每个细节都给吉凶，导致主线被淹没\n- 忽略用户当前现实背景，只套传统条目\n- 把梦写成必然应验的预言或日期断言\n- 用恐吓式文案（大凶、血光）替代边界提醒\n- 把空壳意象标签（如「核心意象：」「情绪底色：—」）当成真实梦象去扩写\n- 把醒后情绪底色写成必然吉凶，或用词典条目覆盖用户自述主线\n- 仅有 fortune、无实质关键词/主题时仍编造核心意象\n- 空壳或仅标点字段不得当成已读信号继续发挥结论\n- 不得用空壳标签冒充已完成盘面核对\n- 不得把未提供的本命佛等装饰字段写成已排盘结论\n- 不得把嵌套空壳装饰字段写成已排盘结论\n- 不得把插值估分点伪造大吉/凶评语冒充已读\n- 不得把分享快照空壳议题行动当成已给出行动建议\n- 不得把知识框架：— 或知识依据仅标点当成已给出知识框架\n- 不得把详情/分享结论句中空壳嵌入当成有效判断正文",
+      "contentHash": "e931df3acaa3ab7a337130a2",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "周公解梦"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zhougongjiemeng",
+          "editionId": "edition.zhougongjiemeng.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "zhougong.dream-core-signals.output-guidance",
+      "topicId": "zhougong.dream-core-signals",
+      "version": "270a88e7fc59a4d5",
+      "domain": "zhougong",
+      "title": "梦象核心读法",
+      "section": "Output Guidance",
+      "content": "- coreSignals 写入核心意象（最多三条），并在 explanation 给白话映射；若有 fortune，写成“情绪底色：…”而不是吉凶标签。\n- 标记“知识依据：梦象核心读法”\n- 结尾给 1-2 条可执行现实动作，明确这是象征提醒而非预言；禁止恐吓式文案。\n- 空壳或仅标点字段一律视为未检出，诚实说明后跳过，禁止编造。\n- 仅有 fortune 或空壳意象时，不得写成已读核心梦象；先说明未检出再给现实动作\n- 未提供装饰字段（如本命佛）时明确跳过，禁止补造\n- 同步摘要时剥离空壳程序线索，禁止补造\n- 写入解盘 JSON 前须剥离空壳本命佛与空性格数组\n- 同步摘要时剥离空壳议题行动，再按类别回填\n- 列表/同步/记忆改写知识框架时剥离仅标点 payload\n- 结论字段与列表摘要同源 sanitizeConsultationSummary",
+      "contentHash": "a2b3709135f4293a1d7296a3",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "周公解梦"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zhougongjiemeng",
+          "editionId": "edition.zhougongjiemeng.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "palmistry.main-lines-pressure.what-it-is",
+      "topicId": "palmistry.main-lines-pressure",
+      "version": "a2fa6a51c41f9f15",
+      "domain": "palmistry",
+      "title": "主线与压力纹",
+      "section": "What It Is",
+      "content": "手相读法以生命线、智慧线、感情线等主线为骨架，再看岛纹、杂纹、断裂等压力信号。它服务的是当下节奏与投入边界，不是疾病诊断或命运宣判，也禁止用空壳掌纹标签充数。\n\n解释必须以程序给出的实质字段为准，空白与仅标点壳一律视为缺失；无上传掌图时不得伪造主线，也不得用 notes 冒充图像识别。\n\n主题边界以程序实质字段为准，拒空壳定义。\n\n主线字段缺失时只保留边界提醒，不得用方法名或空标签冒充已读掌。\n\n本主题只解释可核对的程序字段，不发明缺失盘面。\n\n主题边界不含未提供的装饰字段。\n\n主题边界不含嵌套空壳装饰字段。\n\n主题边界不含游戏解盘载荷中的空壳装饰字段。\n\n主题边界不含空壳议题行动投影。\n\n主题边界不含分享空壳议题行动投影。\n\n主题边界不含空壳知识框架投影。\n\n主题边界不含 actionLinks 证据空壳投影。\n\n主题边界不含报告时间窗句中空壳嵌入投影。",
+      "contentHash": "d07983ec9d109094ab2c72d3",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "麻衣神相"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.mayishenxiang",
+          "editionId": "edition.mayishenxiang.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "palmistry.main-lines-pressure.why-it-matters",
+      "topicId": "palmistry.main-lines-pressure",
+      "version": "a2fa6a51c41f9f15",
+      "domain": "palmistry",
+      "title": "主线与压力纹",
+      "section": "Why It Matters",
+      "content": "用户需要的是当下节奏与边界提醒，不是命定标签。主线稳定说明可承受的投入结构；杂纹聚集说明局部压力需要减压，而不是“人生完了”。\n\n空壳或仅标点盘面字段不能充当有效依据，未检出时应诚实说明，禁止编造。\n\n没有实质程序证据时，宁可不下阶段性结论。\n\n这决定解释是否能落到可观察、可撤回的行动，而不是术语展览。\n\n解释边界以程序实质字段为准，拒空壳与仅标点充数。\n\n无实质盘面时本主题不构成结论依据，只保留边界提醒。\n\n空壳盘面下本主题不构成加码或改判依据。\n\n装饰字段缺失时不构成改判依据。\n\n嵌套空壳装饰字段不构成改判依据。\n\n插值估分与空壳评语不构成改判依据。\n\n空壳议题行动不构成加码或改判依据。\n\n分享空壳议题行动不构成加码或改判依据。\n\n句中空壳摘要嵌入不构成加码或改判依据。\n\n结论句中空壳嵌入不构成加码或改判依据。\n\n报告时间窗句中空壳嵌入不构成加码或改判依据。",
+      "contentHash": "aab289b06b50862825230e0e",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "麻衣神相"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.mayishenxiang",
+          "editionId": "edition.mayishenxiang.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "palmistry.main-lines-pressure.signals",
+      "topicId": "palmistry.main-lines-pressure",
+      "version": "a2fa6a51c41f9f15",
+      "domain": "palmistry",
+      "title": "主线与压力纹",
+      "section": "Signals",
+      "content": "- 主线深浅、长短、断裂与分叉（须为实质描述，拒「生命线：—」壳）\n- 杂纹聚集区域（仅在有实质观察时写入）\n- 与问题相关的情绪/工作压力语境\n- 用户自述的近期负荷（加班、关系冲突、睡眠）\n- lineSummary / lifeLine / headLine / heartLine 程序字段是否齐全\n\n信号取值须实质可识别；空白或仅标点壳视为未检出，不得写入。\n- 拒把方法名或空标签当成已检出信号写入\n- 写入前须确认取值非空白且非仅标点\n- 装饰字段缺失时不得写入已检出清单\n- 嵌套 chartData 空壳字段不得进入已检出清单\n- 模拟估分点不得写入已检出吉凶标签\n- 分享议题行动字段须实质可识别，拒仅标点壳\n- 知识框架冒号后须实质可识别，拒仅标点壳\n- 云端 actionLinks.evidence 字符串须实质可识别，拒标签空壳",
+      "contentHash": "2e4437721811b9554d93ecdd",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "麻衣神相"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.mayishenxiang",
+          "editionId": "edition.mayishenxiang.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "palmistry.main-lines-pressure.interpretation-rules",
+      "topicId": "palmistry.main-lines-pressure",
+      "version": "a2fa6a51c41f9f15",
+      "domain": "palmistry",
+      "title": "主线与压力纹",
+      "section": "Interpretation Rules",
+      "content": "- 先报主线，再报杂纹；杂纹只解释为压力/分心/过度消耗线索。\n- 术语必须翻译成现实节奏语言（例如“岛纹”→阶段性卡住，需要拆任务）。\n- 不得做医疗诊断，不得暗示寿命、疾病必然发生。\n- 必须结合用户问题：事业→智慧线与分心项，感情→感情线与情绪边界，家庭→承压与责任节奏，综合→生命线恢复力。\n- 同议题消歧：事业优先看判断是否被打断，感情优先看情绪是否越界，家庭优先看承压是否被责任拖垮，财运/综合先看恢复力再谈加压。\n- 议题行动对齐：行动建议须贴合议题节奏边界（先看承压与恢复，再决定是否加压；综合运势先稳住节奏再谈加减码），禁止写成医疗诊断或命定宣判。\n- 行动建议优先“减负荷、设边界、小步验证”，禁止恐吓式断语。\n- 空白或仅标点盘面字段一律视为未检出，不得据此扩写结论。\n- 句中空壳摘要嵌入一律按未检出处理；剥离时不得吞掉后续实质正文\n- 本机与云端结论/长文句中空壳嵌入一律按未检出处理，禁止本机覆盖回脏列表",
+      "contentHash": "ffad9cc19945577af2e42e05",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "麻衣神相"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.mayishenxiang",
+          "editionId": "edition.mayishenxiang.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "palmistry.main-lines-pressure.common-misreadings",
+      "topicId": "palmistry.main-lines-pressure",
+      "version": "a2fa6a51c41f9f15",
+      "domain": "palmistry",
+      "title": "主线与压力纹",
+      "section": "Common Misreadings",
+      "content": "- 看见断裂就断大凶或寿命问题\n- 忽略用户当前职业与关系背景\n- 用医学口吻伪装成相术（心脏病、癌症等）\n- 只堆术语不给可执行边界\n- 把空白壳或仅标点字段（如「生命线：—」「掌纹整体：·」）当成有效主线信号去发挥\n- 在图像未识别、仅启发式摘要时，假装看见了具体岛纹/断裂细节\n- 无上传掌图或主线空壳时仍编造掌纹识别结果\n- 把 notes 边界提醒当成已识别主线，继续写断裂/岛纹细节\n- 盘面未检出时禁止用印象补写方法细节充数\n- 不得把未提供字段写成已排盘结论\n- 不得把云端固化的空壳程序线索当成已读盘面\n- 不得把插值估分点伪造大吉/凶评语冒充已读\n- 不得把空壳议题行动嵌入段当成已给出行动建议\n- 不得把报告 coreSignals 标签空壳（如用神：—）当成已检出程序线索\n- 不得把详情/分享结论句中空壳嵌入当成有效判断正文",
+      "contentHash": "2ddb053ac198de0c43fe782d",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "麻衣神相"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.mayishenxiang",
+          "editionId": "edition.mayishenxiang.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "palmistry.main-lines-pressure.output-guidance",
+      "topicId": "palmistry.main-lines-pressure",
+      "version": "a2fa6a51c41f9f15",
+      "domain": "palmistry",
+      "title": "主线与压力纹",
+      "section": "Output Guidance",
+      "content": "- 明确主线信号与可执行边界（睡眠、沟通、工作切块）；可写“掌纹整体 / 生命线 / 智慧线 / 感情线”短标签。\n- 标记“知识依据：主线与压力纹”\n- 若信号不足，诚实说明观察限制，不要编造手纹细节；始终标明非医疗诊断。\n- 空壳或仅标点字段一律视为未检出，诚实说明后跳过，禁止编造。\n- 无实质主线字段时，不得伪造掌纹识别结果或医疗诊断。\n- 空壳字段先写未检出，再给可撤回观察建议，禁止补造细节\n- 未检出时明确写未检出，禁止用方法名顶替证据\n- 本命佛等未提供字段须跳过，禁止补造名号\n- 嵌套空壳本命佛/空性格数组须剥离后再输出\n- 模拟兜底须标明模拟估分，禁止补造大吉凶\n- 分享落盘时剥离空壳议题行动，再按类别回填\n- 列表/同步/记忆改写知识框架时剥离仅标点 payload\n- 结论字段与列表摘要同源 sanitizeConsultationSummary",
+      "contentHash": "cae885e8aa627e24db7570cd",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "麻衣神相"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.mayishenxiang",
+          "editionId": "edition.mayishenxiang.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "ziwei.time-school-policy.what-it-is",
+      "topicId": "ziwei.time-school-policy",
+      "version": "a236cfaef1d1865f",
+      "domain": "ziwei",
+      "title": "紫微时间与流派政策",
+      "section": "What It Is",
+      "content": "紫微排盘必须保存出生地民用时间、IANA 时区和换算后的 UTC。闰月按本月或按下月、午夜或子初换日属于流派政策，系统不得静默选择。",
+      "contentHash": "ac5c00ca906f7d38cf16578b",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "易命方法质量手册"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.yiming-method-quality-handbook",
+          "editionId": "edition.yiming-method-quality-handbook.2026-08",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "ziwei.time-school-policy.usage-boundary",
+      "topicId": "ziwei.time-school-policy",
+      "version": "a236cfaef1d1865f",
+      "domain": "ziwei",
+      "title": "紫微时间与流派政策",
+      "section": "Usage Boundary",
+      "content": "只有程序输出的政策版本、排盘月、命身宫、五行局和星曜候选可以进入证据层。未经黄金盘核验的候选不能进入 AI 报告或形成确定结论。",
+      "contentHash": "aa3f1c9b40240f835eef026b",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "易命方法质量手册"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.yiming-method-quality-handbook",
+          "editionId": "edition.yiming-method-quality-handbook.2026-08",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "astrology.ephemeris-boundary.what-it-is",
+      "topicId": "astrology.ephemeris-boundary",
+      "version": "5ac794e6d1b230bc",
+      "domain": "astrology",
+      "title": "占星历书与边界政策",
+      "section": "What It Is",
+      "content": "占星基础矩阵由版本化本地天文历书计算日月行星黄经、速度、逆行、相位、恒星时与宫位。出生民用时间先经 IANA 时区解析为 UTC，经纬度只参与明确需要地点的角度计算。",
+      "contentHash": "f2e8a49ed45e5743eec327f6",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "易命方法质量手册"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.yiming-method-quality-handbook",
+          "editionId": "edition.yiming-method-quality-handbook.2026-08",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "astrology.ephemeris-boundary.usage-boundary",
+      "topicId": "astrology.ephemeris-boundary",
+      "version": "5ac794e6d1b230bc",
+      "domain": "astrology",
+      "title": "占星历书与边界政策",
+      "section": "Usage Boundary",
+      "content": "星座、宫位和相位边界附近必须保留数值和误差，不把候选包装成唯一事实。AI 只能解释程序给出的矩阵，不参与补算行星或宫位。",
+      "contentHash": "6ff32bfe05e1b980a605f20a",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "易命方法质量手册"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.yiming-method-quality-handbook",
+          "editionId": "edition.yiming-method-quality-handbook.2026-08",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "human-design.bodygraph-boundary.what-it-is",
+      "topicId": "human-design.bodygraph-boundary",
+      "version": "5178cb20c8a93dbf",
+      "domain": "human-design",
+      "title": "人类图结构候选边界",
+      "section": "What It Is",
+      "content": "人类图基础层先由 UTC 与天文历书计算出生和设计时刻的行星、地球及月交点激活，再以固定闸门序列和结构规则推导完整通道、定义中心、类型、策略、权威和定义。",
+      "contentHash": "00fc6e6888e8bc30bad036a5",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "易命方法质量手册"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.yiming-method-quality-handbook",
+          "editionId": "edition.yiming-method-quality-handbook.2026-08",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "human-design.bodygraph-boundary.usage-boundary",
+      "topicId": "human-design.bodygraph-boundary",
+      "version": "5178cb20c8a93dbf",
+      "domain": "human-design",
+      "title": "人类图结构候选边界",
+      "section": "Usage Boundary",
+      "content": "未经双来源黄金用例和版权评审时，BodyGraph 字段保持候选关闭。系统不得复刻未经授权的图形或教材原文，AI 也不得依据零散闸门编造人格结论。",
+      "contentHash": "830c768907b34dd06dfd8cbb",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "sourceRefs": [
+        "易命方法质量手册"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.yiming-method-quality-handbook",
+          "editionId": "edition.yiming-method-quality-handbook.2026-08",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "book.yiming-method-quality-handbook.2026-08.time-policy.001.original",
+      "passageId": "yiming-method-quality-handbook.2026-08.time-policy.001",
+      "topicId": "book-passage.yiming-method-quality-handbook.2026-08.time-policy.001",
+      "version": "bd3d1fe743f01ffc",
+      "domain": "bazi",
+      "title": "易命方法质量手册",
+      "section": "Original",
+      "content": "系统必须保留用户填写的出生地民用时间，并记录时区换算后的 UTC。真太阳时属于可比较的方法政策，不得静默覆盖民用时间。",
+      "contentHash": "f9fbc16451bfcc9aab6a4d7f",
+      "contentLayer": "original",
+      "licenseStatus": "proprietary-project",
+      "reviewStatus": "reviewed",
+      "applicability": "reviewed-source-passage",
+      "sourceRefs": [
+        "易命方法质量手册"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.yiming-method-quality-handbook",
+          "editionId": "edition.yiming-method-quality-handbook.2026-08",
+          "relation": "quotation",
+          "locatorStatus": "verified",
+          "locator": {
+            "chapter": "时间政策",
+            "section": "民用时间与太阳时",
+            "paragraph": "1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "book.yiming-method-quality-handbook.2026-08.time-policy.001.modern-explanation",
+      "passageId": "yiming-method-quality-handbook.2026-08.time-policy.001",
+      "topicId": "book-passage.yiming-method-quality-handbook.2026-08.time-policy.001",
+      "version": "bd3d1fe743f01ffc",
+      "domain": "bazi",
+      "title": "易命方法质量手册",
+      "section": "Modern Explanation",
+      "content": "当不同流派采用不同时间政策时，应并列展示计算差异和边界影响，而不是把某一种政策包装成唯一事实。",
+      "contentHash": "537828ea1948e107eb2b5f36",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project",
+      "reviewStatus": "reviewed",
+      "applicability": "reviewed-source-passage",
+      "sourceRefs": [
+        "易命方法质量手册"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.yiming-method-quality-handbook",
+          "editionId": "edition.yiming-method-quality-handbook.2026-08",
+          "relation": "quotation",
+          "locatorStatus": "verified",
+          "locator": {
+            "chapter": "时间政策",
+            "section": "民用时间与太阳时",
+            "paragraph": "1"
+          }
+        }
+      ]
+    }
+  ]
+}

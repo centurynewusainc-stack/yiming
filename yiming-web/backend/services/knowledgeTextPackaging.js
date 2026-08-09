@@ -1,0 +1,24 @@
+const crypto = require('crypto');
+const hash = (value) => crypto.createHash('sha256').update(String(value)).digest('hex');
+const normalizeForDuplicate = (value) => String(value || '').normalize('NFKC').replace(/\s+/g, '').replace(/[，。！？；：、“”‘’（）《》〈〉【】]/g, '');
+const slug = (value) => String(value || '').toLowerCase().replace(/^book\./, '').replace(/[^a-z0-9._-]+/g, '-').replace(/^-|-$/g, '') || 'text';
+const headingOf = (text) => {
+  const value = String(text || '').trim(); const markdown = value.match(/^#{1,6}\s+(.{1,120})$/); if (markdown) return markdown[1].trim();
+  if (value.length <= 80 && /^(?:卷[一二三四五六七八九十百千万零〇0-9]+|第[一二三四五六七八九十百千万零〇0-9]+[章节篇卷部]|序|前言|目录|附录)/u.test(value)) return value;
+  return null;
+};
+const correctedSegments = (item) => (item.segments || []).map((segment) => ({ ...segment, normalizedText: item.appliedCorrections?.[segment.id] || segment.originalText }));
+const buildChapters = (item) => {
+  const chapters = []; let current = { id: 'chapter_1', title: '正文', order: 1, paragraphs: [] };
+  for (const segment of correctedSegments(item)) { const heading = headingOf(segment.normalizedText); if (heading) { if (current.paragraphs.length) chapters.push(current); current = { id: `chapter_${chapters.length + 1}`, title: heading, order: chapters.length + 1, paragraphs: [] }; continue; } current.paragraphs.push({ segmentId: segment.id, originalText: segment.originalText, normalizedText: segment.normalizedText }); }
+  if (current.paragraphs.length || !chapters.length) chapters.push(current); return chapters;
+};
+const buildTextImportPackage = ({ item, catalog, existingPassages = [] }) => {
+  const book = catalog.books.find((entry) => entry.id === item.bookId); const editions = catalog.editions.filter((entry) => entry.bookId === item.bookId && entry.label === item.editionLabel); const edition = editions.length === 1 ? editions[0] : null;
+  const blockers = [...(!book ? ['book-not-in-catalog'] : []), ...(editions.length !== 1 ? ['edition-not-uniquely-resolved'] : []), ...(edition && !edition.ingestAllowed ? ['edition-ingest-not-allowed'] : []), ...(edition && edition.reviewStatus !== 'reviewed' ? ['edition-not-reviewed'] : []), ...(item.status !== 'reviewed' ? ['human-review-not-complete'] : []), ...((item.processedSegmentIds || []).length !== (item.segments || []).length ? ['ai-batches-not-complete'] : [])];
+  const chapters = buildChapters(item); const existingHashes = new Map(existingPassages.map((entry) => [hash(normalizeForDuplicate(entry.normalizedText || entry.originalText)), entry.passageId])); const seen = new Map(); const duplicates = [];
+  const passages = chapters.flatMap((chapter) => chapter.paragraphs.map((paragraph, index) => { const normalizedHash = hash(normalizeForDuplicate(paragraph.normalizedText)); const passageId = `passage.${slug(item.bookId)}.${hash(`${item.id}:${paragraph.segmentId}:${paragraph.normalizedText}`).slice(0, 20)}`; const duplicateOf = existingHashes.get(normalizedHash) || seen.get(normalizedHash); if (duplicateOf) duplicates.push({ passageId, duplicateOf, segmentId: paragraph.segmentId }); else seen.set(normalizedHash, passageId); return { passageId, bookId: item.bookId, editionId: edition?.id || 'edition.unresolved', domain: item.domain, locator: { chapter: chapter.title, chapterOrder: String(chapter.order), paragraph: String(index + 1), sourceSegment: paragraph.segmentId }, originalText: paragraph.originalText, normalizedText: paragraph.normalizedText, translation: null, modernExplanation: null, topics: [], licenseStatus: edition?.licenseStatus || item.rightsBasis, reviewStatus: 'reviewed', ...(paragraph.originalText !== paragraph.normalizedText ? { correctionProvenance: 'ai-suggested-human-approved' } : {}), contentHash: hash(JSON.stringify({ originalText: paragraph.originalText, normalizedText: paragraph.normalizedText })).slice(0, 24) }; }));
+  if (duplicates.length) blockers.push('duplicate-passages-detected');
+  return { schemaVersion: 2, importId: item.id, title: item.title, bookId: item.bookId, editionId: edition?.id || null, editionLabel: item.editionLabel, domain: item.domain, source: { url: item.sourceUrl, label: item.sourceLabel, rightsBasis: item.rightsBasis, accessedAt: new Date(item.createdAt).toISOString() }, chapters: chapters.map((chapter) => ({ id: chapter.id, title: chapter.title, order: chapter.order, paragraphCount: chapter.paragraphs.length })), passages, duplicates, gate: { publishAllowed: blockers.length === 0, blockers, requiredCommands: ['npm run knowledge:import-passages -- --input <package.json> --output knowledge/books/content/<book>.jsonl --write', 'npm run knowledge:build', 'npm run knowledge:build-graph', 'npm run knowledge:evaluate-retrieval'] } };
+};
+module.exports = { buildChapters, buildTextImportPackage, headingOf, normalizeForDuplicate };

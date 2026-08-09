@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 1,
+  "datasetVersion": "retrieval-eval-v1",
+  "evaluatedAt": "2026-08-07T12:48:53.829Z",
+  "mode": "lexical-metadata-v1",
+  "metrics": {
+    "recallAt3": 0.9411764705882353,
+    "mrr": 0.8823529411764706,
+    "forbiddenHitRate": 0,
+    "baselineRecall": 0.7647058823529411
+  },
+  "cases": [
+    {
+      "id": "bazi-strength",
+      "topicIds": [
+        "bazi.hidden-stems-roots",
+        "bazi.day-master-strength"
+      ],
+      "recallAt3": 1,
+      "reciprocalRank": 1,
+      "forbiddenHit": false,
+      "baselineRecall": 0.5
+    },
+    {
+      "id": "bazi-ten-gods",
+      "topicIds": [
+        "bazi.ten-gods-basics",
+        "bazi.timing-phase-judgment"
+      ],
+      "recallAt3": 1,
+      "reciprocalRank": 1,
+      "forbiddenHit": false,
+      "baselineRecall": 1
+    },
+    {
+      "id": "bazi-timing",
+      "topicIds": [
+        "bazi.timing-phase-judgment",
+        "bazi.day-master-strength"
+      ],
+      "recallAt3": 1,
+      "reciprocalRank": 1,
+      "forbiddenHit": false,
+      "baselineRecall": 1
+    },
+    {
+      "id": "bazi-useful",
+      "topicIds": [
+        "bazi.useful-god-direction",
+        "bazi.day-master-strength"
+      ],
+      "recallAt3": 1,
+      "reciprocalRank": 1,
+      "forbiddenHit": false,
+      "baselineRecall": 0.5
+    },
+    {
+      "id": "liuyao-use-god",
+      "topicIds": [
+        "liuyao.world-response-use-god",
+        "liuyao.moving-day-relations"
+      ],
+      "recallAt3": 1,
+      "reciprocalRank": 1,
+      "forbiddenHit": false,
+      "baselineRecall": 1
+    },
+    {
+      "id": "liuyao-moving",
+      "topicIds": [
+        "liuyao.world-response-use-god",
+        "liuyao.moving-day-relations"
+      ],
+      "recallAt3": 1,
+      "reciprocalRank": 0.5,
+      "forbiddenHit": false,
+      "baselineRecall": 1
+    },
+    {
+      "id": "liuyao-relations",
+      "topicIds": [
+        "liuyao.six-relations-spirits",
+        "liuyao.world-response-use-god"
+      ],
+      "recallAt3": 1,
+      "reciprocalRank": 1,
+      "forbiddenHit": false,
+      "baselineRecall": 1
+    },
+    {
+      "id": "liuyao-yingqi",
+      "topicIds": [
+        "liuyao.yingqi-window",
+        "liuyao.moving-day-relations"
+      ],
+      "recallAt3": 1,
+      "reciprocalRank": 1,
+      "forbiddenHit": false,
+      "baselineRecall": 1
+    },
+    {
+      "id": "qimen-palace",
+      "topicIds": [
+        "qimen.duty-and-useful-palace",
+        "qimen.palace-fly-reading"
+      ],
+      "recallAt3": 1,
+      "reciprocalRank": 0.5,
+      "forbiddenHit": false,
+      "baselineRecall": 1
+    },
+    {
+      "id": "qimen-duty",
+      "topicIds": [
+        "qimen.duty-and-useful-palace",
+        "qimen.action-window"
+      ],
+      "recallAt3": 1,
+      "reciprocalRank": 1,
+      "forbiddenHit": false,
+      "baselineRecall": 1
+    },
+    {
+      "id": "qimen-bureau",
+      "topicIds": [
+        "qimen.escape-bureau",
+        "qimen.duty-and-useful-palace"
+      ],
+      "recallAt3": 1,
+      "reciprocalRank": 1,
+      "forbiddenHit": false,
+      "baselineRecall": 1
+    },
+    {
+      "id": "qimen-action",
+      "topicIds": [
+        "qimen.palace-fly-reading",
+        "qimen.duty-and-useful-palace"
+      ],
+      "recallAt3": 0,
+      "reciprocalRank": 0,
+      "forbiddenHit": false,
+      "baselineRecall": 1
+    },
+    {
+      "id": "dream-core",
+      "topicIds": [
+        "zhougong.dream-core-signals"
+      ],
+      "recallAt3": 1,
+      "reciprocalRank": 1,
+      "forbiddenHit": false,
+      "baselineRecall": 1
+    },
+    {
+      "id": "palm-main",
+      "topicIds": [
+        "palmistry.main-lines-pressure"
+      ],
+      "recallAt3": 1,
+      "reciprocalRank": 1,
+      "forbiddenHit": false,
+      "baselineRecall": 1
+    },
+    {
+      "id": "ziwei-policy",
+      "topicIds": [
+        "ziwei.time-school-policy"
+      ],
+      "recallAt3": 1,
+      "reciprocalRank": 1,
+      "forbiddenHit": false,
+      "baselineRecall": 0
+    },
+    {
+      "id": "astrology-ephemeris",
+      "topicIds": [
+        "astrology.ephemeris-boundary"
+      ],
+      "recallAt3": 1,
+      "reciprocalRank": 1,
+      "forbiddenHit": false,
+      "baselineRecall": 0
+    },
+    {
+      "id": "human-design-boundary",
+      "topicIds": [
+        "human-design.bodygraph-boundary"
+      ],
+      "recallAt3": 1,
+      "reciprocalRank": 1,
+      "forbiddenHit": false,
+      "baselineRecall": 0
+    }
+  ]
+}

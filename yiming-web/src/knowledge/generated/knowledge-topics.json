@@ -1,0 +1,513 @@
+{
+  "schemaVersion": 2,
+  "policyVersion": "destiny-knowledge-v2",
+  "buildId": "knowledge_0d2dbbcb6d85226044de",
+  "generatedAt": "deterministic",
+  "topics": [
+    {
+      "topicId": "bazi.day-master-strength",
+      "version": "7202294f08eff65a",
+      "domain": "bazi",
+      "title": "日主强弱判断",
+      "summary": "说明如何在完整命盘结构中判断日主偏强、偏弱或趋于平衡，以及该判断如何约束后续解释。",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "status": "active",
+      "sourcePath": "knowledge/bazi/themes/day-master-strength.md",
+      "sourceRefs": [
+        "滴天髓",
+        "子平真诠"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "topicId": "bazi.five-elements-balance",
+      "version": "439aee89637b08ec",
+      "domain": "bazi",
+      "title": "五行旺衰与平衡",
+      "summary": "说明如何从四柱干支观察五行分布、偏旺偏弱与流转关系，并约束空泛的“缺啥补啥”说法。",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "status": "active",
+      "sourcePath": "knowledge/bazi/themes/five-elements-balance.md",
+      "sourceRefs": [
+        "滴天髓",
+        "穷通宝典"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.qiongtongbaojian",
+          "editionId": "edition.qiongtongbaojian.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "topicId": "bazi.hidden-stems-roots",
+      "version": "9f403683611fe343",
+      "domain": "bazi",
+      "title": "藏干与通根",
+      "summary": "说明地支藏干与日主通根如何作为程序事实进入解释，避免只看天干虚浮。",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "status": "active",
+      "sourcePath": "knowledge/bazi/themes/hidden-stems-roots.md",
+      "sourceRefs": [
+        "滴天髓",
+        "子平真诠"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "topicId": "bazi.ten-gods-basics",
+      "version": "c67f4af1bacbb4e0",
+      "domain": "bazi",
+      "title": "十神基础角色",
+      "summary": "说明十神如何由日主与其他干支关系派生，以及如何把十神读成功能角色而非命运标签。",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "status": "active",
+      "sourcePath": "knowledge/bazi/themes/ten-gods-basics.md",
+      "sourceRefs": [
+        "子平真诠",
+        "滴天髓"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "topicId": "bazi.timing-phase-judgment",
+      "version": "29dd71b0da14a76c",
+      "domain": "bazi",
+      "title": "阶段与时机判断",
+      "summary": "说明如何在命盘结构基础上讨论当下阶段与近中期节奏，避免无依据的应期断言。",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "status": "active",
+      "sourcePath": "knowledge/bazi/themes/timing-phase-judgment.md",
+      "sourceRefs": [
+        "滴天髓",
+        "子平真诠"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.zipingzhenquan",
+          "editionId": "edition.zipingzhenquan.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "topicId": "bazi.useful-god-direction",
+      "version": "1228189ea0db86ad",
+      "domain": "bazi",
+      "title": "用神与喜忌方向",
+      "summary": "说明在日主强弱与五行结构之后，如何收敛到可执行的喜用方向，并防止空泛开运建议。",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "status": "active",
+      "sourcePath": "knowledge/bazi/themes/useful-god-direction.md",
+      "sourceRefs": [
+        "滴天髓",
+        "神峰通考"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.ditiansui",
+          "editionId": "edition.ditiansui.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.shenfengtongkao",
+          "editionId": "edition.shenfengtongkao.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "topicId": "liuyao.moving-day-relations",
+      "version": "50c34bafa777f845",
+      "domain": "liuyao",
+      "title": "动变与日月生克",
+      "summary": "说明动爻与日辰、变爻回头生克如何作为确定性事实进入解释。",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "status": "active",
+      "sourcePath": "knowledge/liuyao/themes/moving-day-relations.md",
+      "sourceRefs": [
+        "增删卜易"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zengshanbuyi",
+          "editionId": "edition.zengshanbuyi.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "topicId": "liuyao.six-relations-spirits",
+      "version": "3e3114969e36d125",
+      "domain": "liuyao",
+      "title": "六亲六神读法",
+      "summary": "说明六亲如何由日辰地支推导，以及六神如何按日干排布并辅助情绪/气氛解释。",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "status": "active",
+      "sourcePath": "knowledge/liuyao/themes/six-relations-spirits.md",
+      "sourceRefs": [
+        "卜筮正宗"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.bushizhengzong",
+          "editionId": "edition.bushizhengzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "topicId": "liuyao.world-response-use-god",
+      "version": "ef0f476e1c977773",
+      "domain": "liuyao",
+      "title": "世应与用神",
+      "summary": "说明世应如何定位主动/对位力量、用神如何按事项类别选取，以及世应六冲/六合/六害/相刑、空亡、月破、日破、化进/化退、日害、月害、日刑、月刑、三合与日/月半合的白话边界。",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "status": "active",
+      "sourcePath": "knowledge/liuyao/themes/world-response-use-god.md",
+      "sourceRefs": [
+        "增删卜易",
+        "卜筮正宗"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zengshanbuyi",
+          "editionId": "edition.zengshanbuyi.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        },
+        {
+          "bookId": "book.bushizhengzong",
+          "editionId": "edition.bushizhengzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "topicId": "liuyao.yingqi-window",
+      "version": "a159d879a7644f3e",
+      "domain": "liuyao",
+      "title": "应期观察窗口",
+      "summary": "说明 yingQi 只提供 7/30/90 天观察窗口，不是精确日期引擎或每日运势。",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "status": "active",
+      "sourcePath": "knowledge/liuyao/themes/yingqi-window.md",
+      "sourceRefs": [
+        "增删卜易"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zengshanbuyi",
+          "editionId": "edition.zengshanbuyi.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "topicId": "qimen.action-window",
+      "version": "1d11986310ae053b",
+      "domain": "qimen",
+      "title": "奇门行动窗口",
+      "summary": "说明如何把门象与落宫转成可执行的行动顺序与观察窗口，而非每日运势。",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "status": "active",
+      "sourcePath": "knowledge/qimen/themes/action-window.md",
+      "sourceRefs": [
+        "奇门遁甲统宗"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-tongzong",
+          "editionId": "edition.qimendunjia-tongzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "topicId": "qimen.duty-and-useful-palace",
+      "version": "0c807d200a3c3c50",
+      "domain": "qimen",
+      "title": "值符值使与用神宫",
+      "summary": "说明值符、值使落宫与用神宫启发式如何约束奇门解释重心。",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "status": "active",
+      "sourcePath": "knowledge/qimen/themes/duty-and-useful-palace.md",
+      "sourceRefs": [
+        "奇门遁甲统宗"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-tongzong",
+          "editionId": "edition.qimendunjia-tongzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "topicId": "qimen.escape-bureau",
+      "version": "2da2068ace4dfb6c",
+      "domain": "qimen",
+      "title": "阴阳遁与局数",
+      "summary": "说明阴阳遁判定与局数如何约束盘面解释，避免脱离程序局数空谈吉凶。",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "status": "active",
+      "sourcePath": "knowledge/qimen/themes/escape-bureau.md",
+      "sourceRefs": [
+        "奇门遁甲统宗"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-tongzong",
+          "editionId": "edition.qimendunjia-tongzong.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "topicId": "qimen.palace-fly-reading",
+      "version": "187c782547e9af12",
+      "domain": "qimen",
+      "title": "飞宫盘面读法",
+      "summary": "说明转盘飞宫后地盘、天盘、九星、八门、八神的读取顺序，以及伏吟/反吟/门迫/星迫/空亡、击刑与入墓的白话边界。",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "status": "active",
+      "sourcePath": "knowledge/qimen/themes/palace-fly-reading.md",
+      "sourceRefs": [
+        "奇门遁甲秘籍大全"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.qimendunjia-miji",
+          "editionId": "edition.qimendunjia-miji.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "topicId": "zhougong.dream-core-signals",
+      "version": "270a88e7fc59a4d5",
+      "domain": "zhougong",
+      "title": "梦象核心读法",
+      "summary": "说明解梦应先抓核心意象与情绪主线，再映射现实压力，而不是堆砌吉凶标签或预言式断言。",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "status": "active",
+      "sourcePath": "knowledge/zhougong/themes/dream-core-signals.md",
+      "sourceRefs": [
+        "周公解梦"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.zhougongjiemeng",
+          "editionId": "edition.zhougongjiemeng.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "topicId": "palmistry.main-lines-pressure",
+      "version": "a2fa6a51c41f9f15",
+      "domain": "palmistry",
+      "title": "主线与压力纹",
+      "summary": "说明手相解释应围绕主线变化与压力杂纹，转化为节奏与边界建议，禁止医疗诊断与命定恐吓。",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "status": "active",
+      "sourcePath": "knowledge/palmistry/themes/main-lines-pressure.md",
+      "sourceRefs": [
+        "麻衣神相"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.mayishenxiang",
+          "editionId": "edition.mayishenxiang.unverified",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "topicId": "ziwei.time-school-policy",
+      "version": "a236cfaef1d1865f",
+      "domain": "ziwei",
+      "title": "紫微时间与流派政策",
+      "summary": "约束紫微排盘中的民用时间、太阳时、闰月和子初换日选择，要求每项政策显式可追溯。",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "status": "active",
+      "sourcePath": "knowledge/ziwei/themes/time-school-policy.md",
+      "sourceRefs": [
+        "易命方法质量手册"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.yiming-method-quality-handbook",
+          "editionId": "edition.yiming-method-quality-handbook.2026-08",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "topicId": "astrology.ephemeris-boundary",
+      "version": "5ac794e6d1b230bc",
+      "domain": "astrology",
+      "title": "占星历书与边界政策",
+      "summary": "约束占星矩阵必须使用版本化天文历书、明确坐标系与时区，并在边界附近表达不确定性。",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "status": "active",
+      "sourcePath": "knowledge/astrology/themes/ephemeris-boundary.md",
+      "sourceRefs": [
+        "易命方法质量手册"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.yiming-method-quality-handbook",
+          "editionId": "edition.yiming-method-quality-handbook.2026-08",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "topicId": "human-design.bodygraph-boundary",
+      "version": "5178cb20c8a93dbf",
+      "domain": "human-design",
+      "title": "人类图结构候选边界",
+      "summary": "约束出生与设计激活、通道、中心、类型和权威必须由版本化规则确定性推导，并受版权与验证门控制。",
+      "contentLayer": "modern-explanation",
+      "licenseStatus": "proprietary-project-synthesis",
+      "reviewStatus": "reviewed",
+      "applicability": "program-facts-only",
+      "status": "active",
+      "sourcePath": "knowledge/human-design/themes/bodygraph-boundary.md",
+      "sourceRefs": [
+        "易命方法质量手册"
+      ],
+      "sourceCatalogRefs": [
+        {
+          "bookId": "book.yiming-method-quality-handbook",
+          "editionId": "edition.yiming-method-quality-handbook.2026-08",
+          "relation": "reference",
+          "locatorStatus": "unverified"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "policyVersion": "human-design-core-v1",
+  "verificationStatus": "pending-z1-bodygraph-cross-check",
+  "cases": [
+    { "id": "j2000-personality", "input": { "birthDate": "2000-01-01", "birthTime": "20:00", "timezone": "Asia/Shanghai" }, "expected": { "personalityJulianDayUtc": 2451545.0, "designArcDegrees": 88, "candidateCount": 4 } },
+    { "id": "gate-boundary-audit", "input": { "birthDate": "1990-06-21", "birthTime": "12:00", "timezone": "Asia/Shanghai" }, "expected": { "manualBodygraphRequired": true } }
+  ]
+}

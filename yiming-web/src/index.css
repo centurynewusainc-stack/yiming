@@ -1,0 +1,624 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 「长河 · 拾级」设计 tokens：与 src/styles/designTokens.ts 同源（designTokens.test.ts 断言） */
+:root {
+  /* 玄基：页面/卡片基底 */
+  --void-950: #050507;
+  --void-900: #0A0A0E;
+  --void-850: #101018;
+  --void-800: #16161F;
+  --void-750: #1E1E2A;
+  /* 夜澜：命与依据 */
+  --lan-900: #141B33;
+  --lan-700: #22305C;
+  --lan-500: #3D55A0;
+  --lan-300: #7C8FD4;
+  --lan-100: #C7D0F2;
+  /* 曦金：行动 */
+  --xi-700: #B36A00;
+  --xi-600: #FF7A00;
+  --xi-500: #FF9900;
+  --xi-400: #FFAD33;
+  --xi-100: #FFE9C7;
+  /* 庄重标题字族 */
+  --font-serif: "Noto Serif SC", "Songti SC", "STSong", serif;
+  /* 签名渐变：夜航（页面大背景）/ 破晓（主 CTA） */
+  --gradient-night-voyage: radial-gradient(1200px 600px at 70% -10%, #141B33 0%, #050507 60%);
+  --gradient-dawn: linear-gradient(135deg, #FF9900, #FF7A00);
+}
+
+.bagua-wheel {
+  position: relative;
+  width: min(100%, 32rem);
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border: 1px solid rgba(207, 182, 109, 0.16);
+  background: #090d19;
+  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.28);
+}
+
+.bagua-wheel__art {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.bagua-wheel__art-vignette {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  box-shadow: inset 0 0 70px rgba(3, 7, 15, 0.42);
+}
+
+/* 类目页各自保留不同的象意：盘面结构统一，情绪和强调色不再千篇一律。 */
+.divination-page {
+  --page-accent: #c55220;
+  --page-deep: #eee9de;
+  --page-ink: #17171b;
+}
+
+.theme-liuyao { --page-accent: #b56b31; --page-deep: #eee1d0; }
+.theme-qimen { --page-accent: #3f6f78; --page-deep: #dce9e7; }
+.theme-bazi { --page-accent: #a64c35; --page-deep: #ead9d0; }
+.theme-palmistry { --page-accent: #8c5d68; --page-deep: #eadfe2; }
+.theme-zhougong { --page-accent: #647653; --page-deep: #e4e8db; }
+.theme-lifekline { --page-accent: #356f70; --page-deep: #dce9e5; }
+.theme-qinshi { --page-accent: #86533d; --page-deep: #eee0d5; }
+
+.divination-page [class*="text-xi-"],
+.divination-page [class*="text-[#FF9900]"],
+.divination-page [class*="border-xi-"],
+.divination-page [class*="border-[#FF9900]"] {
+  color: var(--page-accent) !important;
+  border-color: color-mix(in srgb, var(--page-accent) 55%, transparent) !important;
+}
+
+.divination-page [class*="bg-xi-500"],
+.divination-page [class*="bg-[#FF9900]"] {
+  background: var(--page-accent) !important;
+}
+
+.divination-page [class*="bg-[#0B0B0B]"],
+.divination-page [class*="bg-[#111111]"],
+.divination-page [class*="bg-[#151515]"] {
+  background: color-mix(in srgb, var(--page-deep) 70%, white) !important;
+}
+
+.divination-page h1,
+.divination-page h2,
+.divination-page h3 {
+  font-family: var(--font-serif);
+}
+
+@keyframes bagua-spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes bagua-star-pulse {
+  0%, 100% { opacity: 0.3; transform: scale(0.9); }
+  50% { opacity: 0.9; transform: scale(1.2); }
+}
+
+@keyframes bagua-spin-reverse {
+  to { transform: rotate(-360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bagua-wheel__orbit { animation: none; }
+}
+
+/* 补充基础样式重置，确保与之前的样式保持一致 */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+html, body {
+  height: 100%;
+  background-color: #F6F3EC !important;
+  color: #17171B !important;
+  color-scheme: light !important;
+}
+
+:root {
+  --paper: #F6F3EC;
+  --paper-deep: #E9E3D6;
+  --paper-light: #FFFDF8;
+  --ink: #17171B;
+  --ink-soft: #5B5960;
+  --vermilion: #A84B2A;
+  --jade: #387C6C;
+  --line: rgba(23, 23, 27, 0.14);
+  --font-display: "Noto Serif SC", "Songti SC", "STSong", serif;
+  --font-body: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-family: var(--font-body);
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+/* 手机端页面临行动作条：抬到底部 Tab 之上并悬浮圆角，避免被壳层导航遮挡（「长河 · 拾级」壳层集成） */
+@media (max-width: 767.98px) {
+  .page-action-bar-mobile {
+    bottom: calc(64px + env(safe-area-inset-bottom)) !important;
+    left: 12px;
+    right: 12px;
+    border: 1px solid var(--void-750);
+    border-radius: 20px;
+    overflow: hidden;
+  }
+}
+
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+  margin: 0;
+}
+
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+input, button, textarea, select {
+  font: inherit;
+}
+
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+}
+
+#root, #__next {
+  isolation: isolate;
+  background-color: #F6F3EC !important;
+  color: #17171B !important;
+}
+
+a {
+  font-weight: 500;
+  color: var(--vermilion);
+  text-decoration: inherit;
+}
+a:hover {
+  color: color-mix(in srgb, var(--vermilion) 86%, var(--ink));
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+/* 默认按钮样式 */
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+
+button:not([style*="background"]):not([class*="bg-"]) {
+  background-color: transparent;
+  color: inherit;
+  border-color: rgba(23, 23, 27, 0.14);
+}
+
+button:not([style*="background"]):not([class*="bg-"]):hover {
+  border-color: var(--vermilion);
+}
+
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+/* 图标旋转动画 - 当父元素group被hover时触发 */
+.group:hover .icon-rotate-on-hover {
+  transform: rotate(360deg);
+  transition: transform 0.6s ease-in-out;
+}
+
+.icon-rotate-on-hover {
+  transition: transform 0.6s ease-in-out;
+}
+
+/* 基础输入样式交给页面层 token 控制，不再全局强制黑灰黄。 */
+input, select, textarea {
+  background-color: var(--paper-light);
+  color: var(--ink);
+  border-color: rgba(23, 23, 27, 0.18);
+}
+
+/* datetime-local 控件样式优化 */
+input[type="datetime-local"] {
+  color-scheme: light;
+  color: var(--ink) !important;
+  -webkit-text-fill-color: var(--ink) !important;
+  background-color: var(--paper-light) !important;
+  border-color: rgba(23, 23, 27, 0.18) !important;
+  min-height: 36px;
+  height: 36px;
+  font-size: 16px;
+  line-height: 1.4;
+  vertical-align: middle;
+}
+
+input[type="datetime-local"]::-webkit-datetime-edit {
+  color: var(--ink) !important;
+  -webkit-text-fill-color: var(--ink) !important;
+}
+
+input[type="datetime-local"]::-webkit-datetime-edit-text {
+  color: var(--ink) !important;
+  -webkit-text-fill-color: var(--ink) !important;
+}
+
+input[type="datetime-local"]::-webkit-datetime-edit-month-field,
+input[type="datetime-local"]::-webkit-datetime-edit-day-field,
+input[type="datetime-local"]::-webkit-datetime-edit-year-field,
+input[type="datetime-local"]::-webkit-datetime-edit-hour-field,
+input[type="datetime-local"]::-webkit-datetime-edit-minute-field {
+  color: var(--ink) !important;
+  -webkit-text-fill-color: var(--ink) !important;
+}
+
+input[type="datetime-local"]::-webkit-calendar-picker-indicator {
+  filter: brightness(0) saturate(100%);
+  opacity: 1;
+  cursor: pointer;
+}
+
+input[type="datetime-local"]::-webkit-calendar-picker-indicator:hover {
+  opacity: 0.8;
+}
+
+/* 注释掉自动跟随系统主题的设置，强制使用暗色主题 */
+/*
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
+*/
+
+/* 只为根元素设置 color-scheme，避免过度覆盖 */
+html {
+  color-scheme: light !important;
+  overflow-x: clip;
+}
+
+body { overflow-x: clip; }
+
+/* 全局换肤：保留术数数据结构，统一为首页的宣纸、墨色、朱砂、青玉体系。 */
+/* 旧页面的卡片、表单与状态面板：纸面不是通用白卡，而是命理案头的层次。 */
+main[class*="min-h-screen"][class*="bg-black"],
+main[class*="min-h-screen"][class*="bg-void-950"] {
+  background: var(--paper) !important;
+  color: var(--ink) !important;
+}
+
+div[class*="bg-[#0B0B0B]"],
+div[class*="bg-[#111111]"],
+section[class*="bg-[#0B0B0B]"],
+section[class*="bg-[#111111]"],
+form[class*="bg-[#0B0B0B]"],
+article[class*="bg-void-900"],
+div[class*="bg-void-900"],
+div[class*="bg-void-850"] {
+  background: var(--paper-light) !important;
+  border-color: var(--line) !important;
+  color: var(--ink) !important;
+  box-shadow: 0 10px 24px rgba(74, 58, 38, 0.06) !important;
+}
+
+div[class*="bg-[#151515]"],
+div[class*="bg-black/40"],
+div[class*="bg-black/50"] {
+  background: var(--paper-deep) !important;
+  color: var(--ink) !important;
+}
+
+main[class*="bg-black"] input,
+main[class*="bg-black"] select,
+main[class*="bg-black"] textarea,
+main[class*="bg-void-950"] input,
+main[class*="bg-void-950"] select,
+main[class*="bg-void-950"] textarea {
+  background: var(--paper-light) !important;
+  border-color: rgba(23, 23, 27, 0.2) !important;
+  color: var(--ink) !important;
+  -webkit-text-fill-color: var(--ink) !important;
+}
+
+main[class*="bg-black"] input::placeholder,
+main[class*="bg-black"] textarea::placeholder {
+  color: #8A8580 !important;
+}
+
+main[class*="bg-black"] h1,
+main[class*="bg-black"] h2,
+main[class*="bg-black"] h3,
+main[class*="bg-black"] h4,
+main[class*="bg-void-950"] h1,
+main[class*="bg-void-950"] h2,
+main[class*="bg-void-950"] h3,
+main[class*="bg-void-950"] h4 {
+  color: var(--ink);
+}
+
+main[class*="bg-black"] [class*="text-white"],
+main[class*="bg-void-950"] [class*="text-white"] {
+  color: var(--ink) !important;
+}
+
+main[class*="bg-black"] [class*="text-[#CCCCCC]"],
+main[class*="bg-black"] [class*="text-[#AAAAAA]"],
+main[class*="bg-void-950"] [class*="text-[#CCCCCC]"],
+main[class*="bg-void-950"] [class*="text-[#AAAAAA]"] {
+  color: var(--ink-soft) !important;
+}
+
+main[class*="bg-black"] [class*="border-[#333333]"],
+main[class*="bg-void-950"] [class*="border-void-750"],
+main[class*="bg-void-950"] [class*="border-lan-700"] {
+  border-color: var(--line) !important;
+}
+
+main[class*="bg-black"] [class*="border-[#FF9900]"],
+main[class*="bg-void-950"] [class*="border-xi-500"] {
+  border-color: var(--vermilion) !important;
+}
+
+main[class*="bg-black"] [class*="bg-[#FF9900]"],
+main[class*="bg-void-950"] [class*="bg-xi-500"] {
+  background: var(--vermilion) !important;
+  color: #FFFDF8 !important;
+}
+
+/* Hallmark：标题用字、线、朱砂标记表达，不使用渐变文字。 */
+main h1, main h2, main h3, main h4 {
+  font-family: var(--font-display);
+  font-style: normal;
+  overflow-wrap: anywhere;
+}
+
+main h1[class*="bg-gradient-to-r"],
+main h2[class*="bg-gradient-to-r"],
+main h3[class*="bg-gradient-to-r"] {
+  background: none !important;
+  color: var(--ink) !important;
+  -webkit-text-fill-color: currentColor !important;
+}
+
+main button[class*="bg-gradient-to-r"],
+main a[class*="bg-gradient-to-r"] {
+  background: var(--vermilion) !important;
+  color: var(--paper-light) !important;
+  -webkit-text-fill-color: currentColor !important;
+}
+
+main button[class*="bg-gradient-to-r"]:hover,
+main a[class*="bg-gradient-to-r"]:hover {
+  background: color-mix(in srgb, var(--vermilion) 86%, var(--ink)) !important;
+}
+
+main [class*="shadow-2xl"], main [class*="shadow-xl"] {
+  box-shadow: 0 10px 24px rgba(74, 58, 38, 0.06) !important;
+}
+
+main input, main select, main textarea {
+  border-radius: 4px !important;
+  background: var(--paper-light) !important;
+  border-color: rgba(23, 23, 27, 0.24) !important;
+  color: var(--ink) !important;
+  -webkit-text-fill-color: var(--ink) !important;
+}
+
+main input:focus, main select:focus, main textarea:focus {
+  border-color: var(--vermilion) !important;
+  outline: 2px solid color-mix(in srgb, var(--vermilion) 22%, transparent) !important;
+  outline-offset: 2px;
+}
+
+main button:focus-visible, main a:focus-visible {
+  outline: 2px solid var(--vermilion) !important;
+  outline-offset: 3px;
+}
+
+main [class*="rounded-[2rem]"], main [class*="rounded-3xl"], main [class*="rounded-2xl"] {
+  border-radius: 10px !important;
+}
+
+/* 五行能量条闪光动画 */
+@keyframes shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+/* ======== 轻量级动画系统 ======== */
+
+/* 淡入动画 */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-out forwards;
+}
+
+/* 淡出动画 */
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+.animate-fade-out {
+  animation: fadeOut 0.3s ease-in forwards;
+}
+
+/* 从上滑入 */
+@keyframes slideInFromTop {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-slide-in-from-top {
+  animation: slideInFromTop 0.4s ease-out forwards;
+}
+
+/* 从下滑入 */
+@keyframes slideInFromBottom {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-slide-in-from-bottom {
+  animation: slideInFromBottom 0.4s ease-out forwards;
+}
+
+/* 从左滑入 */
+@keyframes slideInFromLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.animate-slide-in-from-left {
+  animation: slideInFromLeft 0.4s ease-out forwards;
+}
+
+/* 从右滑入 */
+@keyframes slideInFromRight {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.animate-slide-in-from-right {
+  animation: slideInFromRight 0.4s ease-out forwards;
+}
+
+/* 缩放动画 */
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-scale-in {
+  animation: scaleIn 0.3s ease-out forwards;
+}
+
+/* 弹跳动画 */
+@keyframes bounceIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+  70% {
+    transform: scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-bounce-in {
+  animation: bounceIn 0.6s ease-out forwards;
+}
+
+/* 慢速旋转 */
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spinSlow 2s linear infinite;
+}
+
+/* 动画延迟类 */
+.animation-delay-100 {
+  animation-delay: 0.1s;
+}
+
+.animation-delay-200 {
+  animation-delay: 0.2s;
+}
+
+.animation-delay-300 {
+  animation-delay: 0.3s;
+}
+
+.animation-delay-400 {
+  animation-delay: 0.4s;
+}
+
+.animation-delay-500 {
+  animation-delay: 0.5s;
+}

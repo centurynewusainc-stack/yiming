@@ -1,0 +1,9 @@
+{
+  "method": "astrology",
+  "contentPolicy": "reference-only-until-license-review",
+  "sources": [
+    { "id": "meeus-astronomical-algorithms", "title": "Astronomical Algorithms", "role": "calculation-reference", "editionVerified": false, "ingestAllowed": false },
+    { "id": "iau-sofa", "title": "IAU SOFA standards and conventions", "role": "future-high-precision-reference", "editionVerified": false, "ingestAllowed": false },
+    { "id": "astrology-policy-project", "title": "易明占星基础盘计算政策", "role": "project-policy", "editionVerified": true, "ingestAllowed": true }
+  ]
+}

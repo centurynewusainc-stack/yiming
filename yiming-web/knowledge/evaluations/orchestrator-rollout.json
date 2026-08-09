@@ -1,0 +1,6 @@
+{
+  "policyVersion": "destiny-orchestrator-v1",
+  "candidateEnabled": false,
+  "reason": "C4 研发完成前及 Z1 整体验证通过前保持关闭",
+  "rollback": "关闭 candidateEnabled 与 ORCHESTRATOR_CANDIDATE_ENABLED，咨询自动回到既有确定性兜底与生成链路"
+}

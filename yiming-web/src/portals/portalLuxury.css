@@ -1,0 +1,1380 @@
+@import '../../tokens.css';
+/* Hallmark · pre-emit critique: P5 H5 E4 S5 R4 V4 · genre: atmospheric luxury observatory · macrostructure: Chart Instrument + Six-Domain Reading Matrix · variation: live-SVG instrument enlarged, domain matrix chromatically keyed, report terminus ritualized · theme: studied-DNA (source: mingpan.png) · design-system: design.md · nav: shared product rail · footer: Ft5 · contrast: pass (40–41) · slop: pass (42–45) · honest/chrome/tokens/icons: pass (30, 46–48) · mobile: pass (34, 49–57) */
+
+html,
+body {
+  overflow-x: clip;
+}
+
+.portal-page {
+  isolation: isolate;
+  position: relative;
+  min-height: 100dvh;
+  overflow-x: clip;
+  color: var(--color-ink);
+  background-color: var(--color-paper);
+  background-image:
+    radial-gradient(circle at 16% 22%, var(--color-oracle-dust), transparent 26%),
+    radial-gradient(circle at 84% 12%, var(--color-star-dust), transparent 22%);
+  font-family: var(--font-body);
+  scrollbar-color: var(--color-gold-edge) var(--color-surface-inset);
+  scrollbar-width: thin;
+}
+
+.portal-page *::-webkit-scrollbar {
+  width: var(--space-2xs);
+  height: var(--space-2xs);
+}
+
+.portal-page *::-webkit-scrollbar-track {
+  background: var(--color-surface-inset);
+}
+
+.portal-page *::-webkit-scrollbar-thumb {
+  border: 2px solid var(--color-surface-inset);
+  border-radius: var(--radius-pill);
+  background: var(--color-gold-edge);
+}
+
+.portal-page::before {
+  position: fixed;
+  z-index: -1;
+  inset: var(--product-header-height) 0 0;
+  pointer-events: none;
+  content: '';
+  opacity: .48;
+  background-image:
+    radial-gradient(circle, var(--color-star-dust) var(--rule-thin), transparent var(--rule-thin)),
+    radial-gradient(circle, var(--color-oracle-dust) var(--rule-thin), transparent var(--rule-thin));
+  background-position: 0 0, var(--space-xl) var(--space-lg);
+  background-size: var(--space-3xl) var(--space-3xl), var(--space-2xl) var(--space-2xl);
+  mask-image: linear-gradient(to bottom, transparent, var(--color-paper) 18%, var(--color-paper) 82%, transparent);
+}
+
+.portal-page__inner {
+  width: min(100%, 120rem);
+  margin-inline: auto;
+  padding: var(--space-lg) clamp(var(--space-sm), 2.4vw, var(--space-xl)) var(--space-xl);
+}
+
+.portal-page h1,
+.portal-page h2,
+.portal-page h3,
+.portal-page h4,
+.celestial-gold-title {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  font-style: normal;
+}
+
+.portal-page h1 {
+  font-size: clamp(1.65rem, 2.3vw, 2.65rem) !important;
+  line-height: 1.16 !important;
+}
+
+.celestial-gold-title {
+  position: relative;
+  color: var(--color-accent) !important;
+  font-family: var(--font-display);
+  letter-spacing: .04em;
+}
+
+.celestial-gold-title::after {
+  position: absolute;
+  inset: auto 0 calc(var(--space-2xs) * -1);
+  width: min(100%, var(--space-3xl));
+  height: var(--rule-thin);
+  content: '';
+  opacity: .72;
+  background: var(--surface-gold-line);
+}
+
+.portal-page :is(button, a, input, select, summary):focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: var(--space-3xs);
+}
+
+.portal-page :is(button, a) {
+  min-width: 0;
+}
+
+.portal-page :is(input, select) {
+  min-height: 2.75rem;
+  border-width: var(--rule-thin);
+  outline: 2px solid transparent;
+  outline-offset: var(--space-3xs);
+}
+
+.portal-natal-page__chart,
+.portal-natal-page__reading,
+.portal-annual-page > *,
+.portal-love-page > section,
+.portal-career-page__top > section,
+.portal-career-page__path,
+.destiny-advisor-console > *,
+.destiny-records-ledger,
+.destiny-record-card,
+.destiny-history-demo {
+  border-color: var(--color-gold-edge) !important;
+  background: var(--surface-celestial) !important;
+  box-shadow: var(--shadow-panel);
+}
+
+.portal-natal-page__chart,
+.portal-natal-page__reading,
+.portal-annual-page > *,
+.portal-love-page > section,
+.portal-career-page__top > section,
+.portal-career-page__path,
+.destiny-advisor-console > * {
+  position: relative;
+}
+
+.portal-natal-page__chart::after,
+.portal-annual-page__curve::after,
+.portal-love-page__match::after,
+.portal-career-page__radar::after,
+.destiny-advisor-dialogue::after {
+  position: absolute;
+  inset: 0 var(--space-xl) auto;
+  height: var(--rule-thin);
+  content: '';
+  pointer-events: none;
+  background: var(--surface-gold-line);
+}
+
+.portal-natal-page__reading {
+  background: var(--surface-oracle) !important;
+}
+
+.portal-love-page > section {
+  background: var(--surface-relationship) !important;
+}
+
+.portal-career-page__top > section,
+.portal-career-page__path {
+  background: var(--surface-insight) !important;
+}
+
+.portal-page__oracle {
+  width: min(calc(100% - var(--space-lg)), 90rem);
+  margin-inline: auto;
+  padding: var(--space-md) 0 var(--space-xl);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-md);
+  border-top: var(--rule-thin) solid var(--color-rule-cool);
+  color: var(--color-ink-2);
+  font-family: var(--font-display);
+  font-size: var(--text-sm);
+  letter-spacing: .18em;
+}
+
+.portal-page__oracle strong {
+  color: var(--color-accent);
+  font-size: var(--text-lg);
+  font-weight: 700;
+}
+
+/* 本命盘：盘面是视觉主角，解读卡保持安静。 */
+.portal-natal-page {
+  gap: var(--space-sm);
+}
+
+.portal-natal-page__chart {
+  container-type: inline-size;
+  min-height: 48rem;
+}
+
+.portal-natal-page__title p,
+.portal-natal-page__wheel figcaption,
+.portal-natal-page__boundary {
+  color: var(--color-ink-2) !important;
+}
+
+.portal-natal-page__wheel figcaption {
+  padding: var(--space-2xs) var(--space-sm);
+  border: var(--rule-thin) solid var(--color-rule-cool);
+  border-radius: var(--radius-pill);
+  background: var(--color-surface-inset);
+}
+
+.portal-natal-page__birth,
+.portal-natal-page__domains > a {
+  border-color: var(--color-gold-edge) !important;
+  background: var(--color-surface-inset) !important;
+}
+
+.portal-natal-page__domains {
+  gap: var(--space-sm);
+}
+
+.portal-natal-page__domains > a {
+  min-height: 10rem;
+  transition: transform var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out);
+}
+
+.portal-natal-page__domains > a:hover,
+.portal-natal-page__domains > a:focus-visible {
+  border-color: var(--color-gold-edge-strong) !important;
+  transform: translateY(calc(var(--space-3xs) * -1));
+}
+
+.portal-natal-page__report,
+.portal-annual-page__action a {
+  color: var(--color-gold-flare) !important;
+  background: var(--color-accent) !important;
+  box-shadow: var(--shadow-gold-focus);
+}
+
+/* 流年：左侧选年，中间看势，右侧读年。 */
+.portal-annual-page {
+  gap: var(--space-sm);
+}
+
+.portal-annual-page__years button,
+.portal-annual-page__scores,
+.portal-annual-page__overall {
+  border-color: var(--color-rule-cool) !important;
+  background: var(--color-surface-inset) !important;
+}
+
+.portal-annual-page__years button.is-active {
+  border-color: var(--color-gold-edge-strong) !important;
+  background: var(--color-surface-gilded) !important;
+  box-shadow: var(--shadow-gold-focus);
+}
+
+.portal-annual-page__curve > p,
+.portal-annual-page__scores p,
+.portal-annual-page__report > p {
+  color: var(--color-ink-2) !important;
+  line-height: 1.7;
+}
+
+.portal-annual-page__report details {
+  padding: var(--space-sm);
+  border-top: var(--rule-thin) solid var(--color-rule-cool);
+}
+
+.portal-annual-page__evidence {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+  margin-top: .7rem;
+  padding: .7rem;
+  border: 1px solid rgba(177, 124, 236, .24);
+  border-radius: .65rem;
+  background: rgba(78, 48, 117, .12);
+}
+
+.portal-annual-page__evidence span {
+  width: 100%;
+  color: #c89afa;
+  font-size: .7rem;
+  letter-spacing: .12em;
+}
+
+.portal-annual-page__evidence b,
+.portal-career-page__ai-verdict footer b,
+.portal-love-page__profile-verdict footer b {
+  padding: .22rem .45rem;
+  border: 1px solid rgba(219, 185, 112, .24);
+  border-radius: 999px;
+  color: #d8c8ab;
+  background: rgba(224, 184, 102, .06);
+  font-size: .65rem;
+  font-weight: 500;
+}
+
+.portal-annual-page__scores progress {
+  overflow: hidden;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: var(--color-paper-3);
+}
+
+.portal-annual-page__scores progress::-webkit-progress-bar {
+  border-radius: var(--radius-pill);
+  background: var(--color-paper-3);
+}
+
+.portal-annual-page__scores article:nth-child(1) progress::-webkit-progress-value {
+  background: var(--color-oracle);
+}
+
+.portal-annual-page__scores article:nth-child(2) progress::-webkit-progress-value {
+  background: var(--color-accent);
+}
+
+.portal-annual-page__scores article:nth-child(3) progress::-webkit-progress-value {
+  background: var(--color-relationship);
+}
+
+.portal-annual-page__scores article:nth-child(4) progress::-webkit-progress-value {
+  background: var(--color-insight);
+}
+
+.portal-annual-page__scores progress::-moz-progress-bar {
+  background: var(--color-oracle);
+}
+
+/* 情感：玫瑰只服务关系信息，不扩散到全页。 */
+.portal-love-page {
+  gap: var(--space-sm);
+}
+
+.portal-love-page__fortune article,
+.portal-love-page__match-score,
+.portal-love-page__chat aside,
+.portal-love-page__bubble {
+  background: var(--color-surface-inset) !important;
+}
+
+.portal-love-page__fortune article {
+  min-height: 12rem;
+}
+
+.portal-love-page__fortune article strong,
+.portal-love-page__match-score strong {
+  text-shadow: none !important;
+}
+
+.portal-love-page__match-grid > label > div,
+.portal-love-page__chat input {
+  border-color: var(--color-relationship-edge) !important;
+  background: var(--color-surface-inset) !important;
+}
+
+.portal-love-page__chat button {
+  min-height: 2.75rem;
+  color: var(--color-accent-ink) !important;
+  background: var(--color-accent) !important;
+  border-color: var(--color-accent) !important;
+}
+
+.portal-love-page__match-advice small {
+  display: block;
+  color: var(--color-ink-2) !important;
+  line-height: 1.6;
+}
+
+.portal-love-page__fortune article.portal-love-page__profile-verdict {
+  display: grid;
+  min-height: 0;
+  grid-template-columns: minmax(11rem, .34fr) minmax(0, 1fr);
+  gap: .7rem 1.2rem;
+  margin-top: .9rem;
+  padding: .9rem 1rem;
+  border-color: rgba(255, 122, 177, .38) !important;
+  background:
+    radial-gradient(circle at 8% 50%, rgba(255, 107, 172, .18), transparent 28%),
+    linear-gradient(120deg, rgba(43, 18, 58, .72), rgba(12, 17, 48, .82)) !important;
+  box-shadow: inset 0 1px rgba(255, 226, 237, .08), 0 0 1.3rem rgba(217, 77, 151, .08);
+}
+
+.portal-love-page__profile-verdict > span {
+  align-self: center;
+  color: #ff91bf !important;
+  font-size: .74rem;
+  letter-spacing: .08em;
+}
+
+.portal-love-page__profile-verdict h2 {
+  margin: 0 0 .25rem;
+  color: #f5d7e5;
+  font-family: var(--font-display);
+  font-size: 1rem;
+}
+
+.portal-love-page__profile-verdict p {
+  margin: 0;
+  color: #c2b3c2;
+  font-size: .77rem;
+  line-height: 1.65;
+}
+
+.portal-love-page__profile-verdict footer {
+  position: static !important;
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem;
+  padding: .55rem 0 0 !important;
+}
+
+/* 职业：青色是证据线，金色是行动节点。 */
+.portal-career-page,
+.portal-career-page__top {
+  gap: var(--space-sm);
+}
+
+.portal-career-page__matches article,
+.portal-career-page__start,
+.portal-career-page__path li > div {
+  border-color: var(--color-insight-edge) !important;
+  background: var(--color-surface-inset) !important;
+}
+
+.portal-career-page__ring {
+  border-color: var(--color-accent) !important;
+  box-shadow: none !important;
+}
+
+.portal-career-page__node {
+  border-color: var(--color-gold-edge-strong) !important;
+  color: var(--color-accent) !important;
+  background: var(--color-paper-2) !important;
+  box-shadow: none !important;
+}
+
+.portal-career-page__matches article > a {
+  border-color: var(--color-gold-edge) !important;
+  color: var(--color-accent) !important;
+  background: var(--color-surface-gilded) !important;
+}
+
+.portal-career-page__maxim {
+  color: var(--color-accent) !important;
+  font-size: var(--text-lg);
+}
+
+.portal-career-page__matches article.portal-career-page__ai-verdict {
+  display: block;
+  min-height: 0;
+  margin-top: .85rem;
+  padding: .85rem 1rem;
+  border-color: rgba(95, 202, 227, .35) !important;
+  background:
+    radial-gradient(circle at 100% 0, rgba(77, 199, 226, .14), transparent 36%),
+    linear-gradient(120deg, rgba(11, 35, 60, .76), rgba(21, 22, 54, .84)) !important;
+  box-shadow: inset 0 1px rgba(223, 250, 255, .08), 0 0 1.25rem rgba(70, 184, 222, .07);
+}
+
+.portal-career-page__ai-verdict > span {
+  display: flex;
+  align-items: center;
+  gap: .4rem;
+  color: #85ddec !important;
+  font-size: .7rem;
+  letter-spacing: .1em;
+}
+
+.portal-career-page__ai-verdict > span svg { width: .9rem; }
+.portal-career-page__ai-verdict h3 { margin: .45rem 0 .3rem; font-size: .93rem !important; }
+.portal-career-page__ai-verdict p { margin: 0; color: #b8b3c2 !important; line-height: 1.65 !important; }
+.portal-career-page__ai-verdict footer { display: flex; flex-wrap: wrap; gap: .35rem; margin-top: .55rem; }
+
+/* 命运咨询：三栏来自参考图，内容层级比装饰优先。 */
+.destiny-advisor-console {
+  gap: var(--space-sm);
+}
+
+.destiny-advisor-history,
+.destiny-advisor-profile {
+  background: var(--surface-celestial) !important;
+}
+
+.destiny-advisor-dialogue {
+  background: var(--surface-oracle) !important;
+}
+
+.destiny-advisor-history__list > *,
+.destiny-advisor-opening > div,
+.destiny-advisor-reading article,
+.destiny-advisor-composer,
+.destiny-advisor-profile section {
+  border-color: var(--color-rule-cool) !important;
+  background: var(--color-surface-inset) !important;
+}
+
+.destiny-advisor-history__list > *.is-active {
+  border-color: var(--color-oracle-edge) !important;
+  background: var(--color-surface-oracle) !important;
+}
+
+.destiny-advisor-composer button,
+.destiny-advisor-new {
+  color: var(--color-accent-ink) !important;
+  background: var(--color-accent) !important;
+  border-color: var(--color-accent) !important;
+}
+
+/* 档案：让历史记录融入同一座星命工作台。 */
+.destiny-records-page {
+  color: var(--color-ink);
+}
+
+.destiny-records-intro,
+.destiny-history-demo > header {
+  border-color: var(--color-gold-edge) !important;
+}
+
+.destiny-records-primary,
+.destiny-records-empty > a {
+  color: var(--color-accent-ink) !important;
+  background: var(--color-accent) !important;
+}
+
+.destiny-record-card:hover,
+.destiny-record-card:focus-visible {
+  border-color: var(--color-gold-edge-strong) !important;
+  transform: translateY(calc(var(--space-3xs) * -1));
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .portal-page :is(a, button):active {
+    transform: translateY(var(--space-3xs));
+  }
+}
+
+@media (max-width: 64rem) {
+  .portal-page__inner {
+    padding-inline: var(--space-sm);
+  }
+
+  .portal-page__oracle {
+    flex-direction: column;
+    gap: var(--space-2xs);
+    text-align: center;
+  }
+}
+
+@media (max-width: 84rem) and (min-width: 48.01rem) {
+  .portal-annual-page {
+    grid-template-columns: minmax(12rem, .42fr) minmax(0, 1.58fr);
+  }
+
+  .portal-annual-page__report {
+    grid-column: 1 / -1;
+  }
+
+  .portal-love-page__match-grid {
+    grid-template-columns: minmax(0, 1fr) 5rem minmax(0, 1fr) minmax(11rem, .72fr);
+  }
+
+  .portal-love-page__match-advice {
+    grid-column: 1 / -1;
+    padding: var(--space-sm);
+    border-top: var(--rule-thin) solid var(--color-rule-cool);
+  }
+}
+
+@media (max-width: 48rem) {
+  .portal-page > .product-header { display: none; }
+  .portal-page__inner {
+    padding: var(--space-sm) var(--space-sm) calc(var(--shell-mobile-tabs) + var(--space-xl));
+  }
+
+  .portal-natal-page__chart {
+    min-height: 39rem;
+  }
+
+  .portal-love-page section > header,
+  .portal-career-page__radar header,
+  .portal-career-page__matches > header,
+  .portal-career-page__path > header {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .portal-page__oracle {
+    width: calc(100% - var(--space-lg));
+    padding-bottom: calc(var(--shell-mobile-tabs) + var(--space-md));
+  }
+}
+
+@media (max-width: 26rem) {
+  .portal-page__inner {
+    padding-inline: var(--space-xs);
+  }
+
+  .portal-natal-page__birth dl,
+  .portal-annual-page__years > div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .portal-career-page__matches article {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  .portal-career-page__matches article > a {
+    grid-column: 1 !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .portal-page *,
+  .portal-page *::before,
+  .portal-page *::after {
+    animation-duration: 150ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 150ms !important;
+  }
+}
+
+/* 2026-08-07 · reference fidelity pass: one-line oracle, chart observatory, career atlas and crafted selects. */
+.portal-page__oracle {
+  width: min(calc(100% - var(--space-lg)), 120rem);
+  display: block;
+  white-space: nowrap;
+}
+
+.portal-page__oracle p {
+  display: grid;
+  grid-template-columns: minmax(2rem, 1fr) max-content minmax(2rem, 1fr);
+  align-items: center;
+  gap: var(--space-md);
+  width: 100%;
+  margin: 0;
+  color: var(--color-accent);
+  text-align: center;
+}
+
+.portal-page__oracle p::before,
+.portal-page__oracle p::after {
+  height: var(--rule-thin);
+  content: '';
+  background: linear-gradient(90deg, transparent, var(--color-gold-edge-strong), transparent);
+  box-shadow: 0 0 .75rem color-mix(in oklch, var(--color-accent) 24%, transparent);
+}
+
+.portal-natal-page {
+  grid-template-columns: minmax(42rem, 1.06fr) minmax(40rem, .94fr);
+}
+
+.portal-natal-page__chart,
+.portal-natal-page__reading {
+  min-height: 54rem;
+}
+
+.portal-natal-page__title {
+  top: 1.4rem;
+}
+
+.portal-natal-page__systems {
+  position: absolute;
+  z-index: 5;
+  top: 6.5rem;
+  right: 1.25rem;
+  left: 1.25rem;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-2xs);
+}
+
+.portal-natal-page__systems a {
+  min-width: 0;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  column-gap: var(--space-2xs);
+  padding: .55rem .7rem;
+  border: var(--rule-thin) solid var(--color-rule-cool);
+  border-radius: var(--radius-input);
+  color: var(--color-ink-2);
+  background: color-mix(in oklch, var(--color-paper-3) 92%, transparent);
+}
+
+.portal-natal-page__systems a:hover,
+.portal-natal-page__systems a:focus-visible,
+.portal-natal-page__systems a.is-active {
+  border-color: var(--color-gold-edge-strong);
+  color: var(--color-ink);
+  background: var(--color-surface-gilded);
+}
+
+.portal-natal-page__systems span {
+  grid-row: 1 / 3;
+  align-self: center;
+  color: var(--color-accent);
+  font-size: var(--text-caption);
+  writing-mode: vertical-rl;
+}
+
+.portal-natal-page__systems strong,
+.portal-natal-page__systems small {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.portal-natal-page__systems strong { font-family: var(--font-display); font-size: var(--text-sm); }
+.portal-natal-page__systems small { margin-top: .12rem; color: var(--color-ink-2); font-size: .62rem; }
+.portal-natal-page__wheel { inset: 10rem -.75rem 5rem; }
+.portal-natal-wheel { width: min(100%, 49rem); }
+.portal-natal-page__birth { bottom: 5.75rem; }
+.portal-natal-page__domains > a { min-height: 11rem; }
+.portal-natal-page__report { width: min(92%, 48rem); min-height: 7rem; }
+.portal-natal-page__report small { color: color-mix(in oklch, var(--color-accent-ink) 76%, transparent) !important; }
+.portal-natal-page__domains p,
+.portal-career-page__matches article p,
+.portal-career-atlas header p { color: color-mix(in oklch, var(--color-ink) 68%, var(--color-ink-2)) !important; }
+
+.portal-zodiac-select {
+  position: relative;
+  min-width: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  border: var(--rule-thin) solid transparent;
+  border-radius: var(--radius-pill);
+  background: color-mix(in oklch, var(--color-relationship) 8%, transparent);
+}
+
+.portal-zodiac-select select {
+  width: 100%;
+  min-height: 2.55rem;
+  padding: 0 2.2rem 0 .8rem;
+  appearance: none;
+  cursor: pointer;
+}
+
+.portal-zodiac-select > svg {
+  position: absolute;
+  right: .7rem;
+  width: 1rem;
+  pointer-events: none;
+  color: var(--color-relationship);
+  transition: transform var(--dur-short) var(--ease-out);
+}
+
+.portal-zodiac-select:hover { border-color: var(--color-relationship-edge); }
+.portal-zodiac-select:focus-within { border-color: var(--color-focus); box-shadow: 0 0 0 3px color-mix(in oklch, var(--color-focus) 18%, transparent); }
+.portal-zodiac-select:focus-within > svg { transform: rotate(180deg); }
+.portal-zodiac-select select:disabled { cursor: not-allowed; opacity: .48; }
+.portal-zodiac-select option { color: var(--color-ink); background: var(--color-paper-2); }
+
+.portal-career-page__matches article.is-selected {
+  border-color: var(--color-gold-edge-strong) !important;
+  box-shadow: inset 0 0 2rem color-mix(in oklch, var(--color-accent) 8%, transparent);
+}
+
+.portal-career-page__matches article > button {
+  min-height: 2.75rem;
+  padding-inline: var(--space-sm);
+  border: var(--rule-thin) solid var(--color-gold-edge);
+  border-radius: var(--radius-pill);
+  color: var(--color-accent);
+  background: var(--color-surface-gilded);
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.portal-career-atlas {
+  padding: var(--space-md);
+  border: var(--rule-thin) solid var(--color-gold-edge);
+  border-radius: var(--radius-panel);
+  background: var(--surface-insight);
+  box-shadow: var(--shadow-panel);
+}
+
+.portal-career-atlas > header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-md);
+}
+
+.portal-career-atlas h2 { display: flex; align-items: center; gap: var(--space-2xs); margin: 0; }
+.portal-career-atlas header p { margin: var(--space-2xs) 0 0; color: var(--color-ink-2); }
+.portal-career-atlas > header label { width: min(26rem, 100%); display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: var(--space-2xs); padding-inline: var(--space-sm); border: var(--rule-thin) solid var(--color-rule-cool); border-radius: var(--radius-pill); color: var(--color-insight); background: var(--color-field); }
+.portal-career-atlas input { width: 100%; border: 0; color: var(--color-ink); background: transparent; }
+.portal-career-atlas__families { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--space-xs); margin-top: var(--space-md); }
+.portal-career-atlas__families button { min-width: 0; min-height: 7.5rem; display: grid; align-content: start; gap: var(--space-xs); padding: var(--space-sm); border: var(--rule-thin) solid var(--color-rule-cool); border-radius: var(--radius-card); color: var(--color-ink); text-align: left; background: var(--color-surface-inset); }
+.portal-career-atlas__families button:hover,
+.portal-career-atlas__families button:focus-visible,
+.portal-career-atlas__families button.is-selected { border-color: var(--color-gold-edge-strong); background: var(--color-surface-gilded); transform: translateY(-2px); }
+.portal-career-atlas__families button > span { display: flex; align-items: center; justify-content: space-between; gap: var(--space-2xs); }
+.portal-career-atlas__families strong { color: var(--color-accent); font-family: var(--font-display); }
+.portal-career-atlas__families em { color: var(--color-insight); font-size: var(--text-caption); font-style: normal; white-space: nowrap; }
+.portal-career-atlas__families small { display: -webkit-box; overflow: hidden; color: var(--color-ink-2); line-height: 1.65; -webkit-box-orient: vertical; -webkit-line-clamp: 3; }
+.portal-career-page__path > header > span { max-width: 42rem; text-align: right; }
+.portal-career-page__path > header > span strong { line-height: 1.55; }
+.portal-career-page__consult { width: fit-content; min-height: 3rem; display: flex; align-items: center; gap: var(--space-2xs); margin: var(--space-md) 0 0 auto; padding-inline: var(--space-md); border: var(--rule-thin) solid var(--color-gold-edge-strong); border-radius: var(--radius-pill); color: var(--color-accent-ink); background: var(--color-accent); font-weight: 800; }
+
+@media (max-width: 86rem) {
+  .portal-natal-page { grid-template-columns: minmax(0, 1fr); }
+  .portal-career-atlas__families { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (max-width: 64rem) {
+  .portal-page__oracle { font-size: clamp(.66rem, 1.75vw, var(--text-sm)); letter-spacing: .04em; }
+  .portal-page__oracle p { gap: var(--space-xs); }
+  .portal-career-atlas > header { align-items: stretch; flex-direction: column; }
+  .portal-career-atlas > header label { width: 100%; }
+}
+
+@media (max-width: 48rem) {
+  .portal-page__oracle { display: block; padding-inline: var(--space-2xs); font-size: clamp(.62rem, 2.65vw, .76rem); letter-spacing: 0; }
+  .portal-page__oracle p { grid-template-columns: minmax(.4rem, 1fr) max-content minmax(.4rem, 1fr); gap: var(--space-2xs); }
+  .portal-natal-page__systems { top: 5.8rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .portal-natal-page__wheel { inset: 12.5rem -4rem 8rem; }
+  .portal-natal-page__chart { min-height: 45rem; }
+  .portal-natal-page__birth { bottom: 4.3rem; }
+  .portal-career-atlas__families { grid-template-columns: minmax(0, 1fr); }
+  .portal-career-page__path > header > span { max-width: none; text-align: left; }
+  .portal-career-page__consult { width: 100%; justify-content: center; }
+  .portal-love-page__fortune article.portal-love-page__profile-verdict { grid-template-columns: minmax(0, 1fr); }
+  .portal-love-page__profile-verdict footer { grid-column: 1; }
+}
+
+@media (max-width: 26rem) {
+  .portal-page__oracle p { gap: 2px; }
+  .portal-career-atlas { padding: var(--space-sm); }
+}
+
+/* Hallmark · 2026-08-07 · mingpan.png fidelity v2
+   Chart Instrument + Six-Domain Reading Matrix · real SVG data, no raster chart substitution. */
+.portal-natal-page {
+  gap: clamp(var(--space-sm), 1.35vw, var(--space-lg));
+  align-items: stretch;
+}
+
+.portal-natal-page__chart {
+  min-height: 58rem;
+  overflow: hidden;
+  border-radius: calc(var(--radius-panel) + var(--space-3xs));
+  background:
+    radial-gradient(circle at 46% 48%, color-mix(in oklch, var(--color-oracle) 17%, transparent), transparent 38%),
+    linear-gradient(145deg, color-mix(in oklch, var(--color-paper-2) 96%, transparent), color-mix(in oklch, var(--color-oracle) 8%, var(--color-paper))) !important;
+  box-shadow:
+    inset 0 0 5rem color-mix(in oklch, var(--color-oracle) 9%, transparent),
+    var(--shadow-panel);
+}
+
+.portal-natal-page__chart::before {
+  position: absolute;
+  z-index: 0;
+  inset: 7rem -10rem -12rem 10%;
+  border: var(--rule-thin) solid color-mix(in oklch, var(--color-gold-edge) 44%, transparent);
+  border-radius: 50%;
+  content: '';
+  pointer-events: none;
+  opacity: .7;
+  transform: rotate(-10deg);
+  box-shadow:
+    0 0 2rem color-mix(in oklch, var(--color-oracle) 12%, transparent),
+    inset 0 0 3rem color-mix(in oklch, var(--color-accent) 6%, transparent);
+}
+
+.portal-natal-page__chart::after {
+  right: 8%;
+  left: 8%;
+  box-shadow: 0 0 var(--space-sm) color-mix(in oklch, var(--color-accent) 38%, transparent);
+}
+
+.portal-natal-page__title {
+  z-index: 8;
+  top: 1.7rem;
+  left: 2rem;
+  max-width: calc(100% - 4rem);
+}
+
+.portal-natal-page__title h1 {
+  width: fit-content;
+  color: var(--color-gold-flare) !important;
+  font-size: clamp(2.2rem, 3.1vw, 3.7rem) !important;
+  letter-spacing: .09em;
+  text-shadow: 0 0 1.4rem color-mix(in oklch, var(--color-oracle) 28%, transparent);
+}
+
+.portal-natal-page__title h1::after {
+  width: 116%;
+  opacity: .9;
+}
+
+.portal-natal-page__title p {
+  margin-top: .65rem;
+  color: color-mix(in oklch, var(--color-ink) 62%, var(--color-ink-2));
+  font-size: var(--text-xs);
+  letter-spacing: .22em;
+}
+
+.portal-natal-page__title-orbit {
+  position: absolute;
+  z-index: -1;
+  top: -.4rem;
+  left: -1rem;
+  width: 18rem;
+  height: 4.3rem;
+  border: var(--rule-thin) solid color-mix(in oklch, var(--color-oracle) 62%, transparent);
+  border-radius: 50%;
+  pointer-events: none;
+  opacity: .55;
+  transform: rotate(-8deg);
+}
+
+.portal-natal-page__title-orbit::after {
+  position: absolute;
+  top: 48%;
+  right: -.2rem;
+  width: .42rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  content: '';
+  background: var(--color-accent-ink);
+  box-shadow: 0 0 .9rem var(--color-accent);
+}
+
+.portal-natal-page__systems {
+  z-index: 9;
+  top: 7.8rem;
+  right: 1.4rem;
+  left: 1.4rem;
+  gap: var(--space-xs);
+}
+
+.portal-natal-page__systems a {
+  min-height: 3.55rem;
+  padding: .58rem .8rem;
+  border-color: color-mix(in oklch, var(--color-rule-cool) 78%, transparent);
+  background: color-mix(in oklch, var(--color-paper-3) 78%, transparent);
+  box-shadow: inset 0 0 1.2rem color-mix(in oklch, var(--color-oracle) 3%, transparent);
+  transition:
+    border-color var(--dur-short) var(--ease-out),
+    background-color var(--dur-short) var(--ease-out),
+    transform var(--dur-short) var(--ease-out);
+}
+
+.portal-natal-page__systems a.is-active {
+  border-color: var(--color-gold-edge-strong);
+  color: var(--color-gold-flare);
+  background:
+    radial-gradient(circle at 50% 110%, color-mix(in oklch, var(--color-accent) 28%, transparent), transparent 54%),
+    var(--color-surface-gilded);
+  box-shadow:
+    0 0 1rem color-mix(in oklch, var(--color-accent) 16%, transparent),
+    inset 0 calc(var(--rule-thin) * -1) 0 var(--color-accent);
+}
+
+.portal-natal-page__systems a.is-active strong {
+  color: var(--color-gold-flare);
+  text-shadow: 0 0 .55rem color-mix(in oklch, var(--color-accent) 48%, transparent);
+}
+
+.portal-natal-page__systems a.is-active small {
+  color: color-mix(in oklch, var(--color-gold-flare) 72%, var(--color-ink));
+}
+
+.portal-natal-page__systems span {
+  color: color-mix(in oklch, var(--color-accent) 84%, var(--color-ink));
+}
+
+.portal-natal-page__wheel {
+  z-index: 2;
+  inset: 9rem 0 5rem 12rem;
+}
+
+.portal-natal-wheel {
+  width: min(72cqw, 46rem);
+  overflow: visible;
+  filter: drop-shadow(0 0 1.4rem color-mix(in oklch, var(--color-oracle) 16%, transparent));
+  transform-origin: center;
+  animation: natal-wheel-breathe 7s var(--ease-in-out) infinite alternate;
+}
+
+.portal-natal__aura {
+  fill: color-mix(in oklch, var(--color-oracle) 5%, transparent);
+  stroke: color-mix(in oklch, var(--color-oracle-edge) 34%, transparent);
+  stroke-width: 1;
+  stroke-dasharray: 1 8;
+}
+
+.portal-natal__halo {
+  fill: none;
+  stroke: color-mix(in oklch, var(--color-accent) 48%, transparent);
+  stroke-width: 1;
+  stroke-dasharray: 4 9;
+}
+
+.portal-natal__outer {
+  fill: color-mix(in oklch, var(--color-paper-2) 60%, transparent);
+  stroke: var(--color-accent);
+  stroke-width: 2.8;
+  filter: drop-shadow(0 0 .35rem color-mix(in oklch, var(--color-accent) 56%, transparent));
+}
+
+.portal-natal__field { pointer-events: none; }
+.portal-natal__tick { stroke: color-mix(in oklch, var(--color-accent) 54%, transparent); stroke-width: .7; }
+.portal-natal__tick--major { stroke: var(--color-accent); stroke-width: 1.6; }
+.portal-natal__ring { stroke: color-mix(in oklch, var(--color-accent) 66%, transparent); }
+.portal-natal__ring--inner { stroke: color-mix(in oklch, var(--color-oracle) 52%, transparent); }
+.portal-natal__ring--orbit { stroke-dasharray: 2 7; opacity: .64; }
+.portal-natal__core-ring { fill: color-mix(in oklch, var(--color-paper-2) 90%, transparent); stroke: color-mix(in oklch, var(--color-accent) 66%, transparent); }
+.portal-natal__sign-line { stroke: color-mix(in oklch, var(--color-accent) 74%, transparent); }
+.portal-natal__house-line { stroke: color-mix(in oklch, var(--color-oracle) 48%, transparent); }
+.portal-natal__sign-name { fill: color-mix(in oklch, var(--color-ink) 84%, var(--color-ink-2)); font-size: 12px; }
+.portal-natal__sign-glyph { fill: var(--color-accent); font-size: 24px; filter: drop-shadow(0 0 .25rem color-mix(in oklch, var(--color-accent) 50%, transparent)); }
+.portal-natal__house-number { fill: var(--color-accent); font-size: 14px; }
+.portal-natal__aspect { stroke-width: .88; stroke-linecap: round; opacity: .48; }
+.portal-natal__aspect.natal-aspect--gold { stroke: var(--color-accent); }
+.portal-natal__aspect.natal-aspect--blue { stroke: var(--color-info); }
+.portal-natal__aspect.natal-aspect--rose { stroke: var(--color-relationship); }
+.portal-natal__planet { --planet-tone: var(--color-accent); }
+.portal-natal__planet--tone-1 { --planet-tone: var(--color-oracle); }
+.portal-natal__planet--tone-2 { --planet-tone: var(--color-info); }
+.portal-natal__planet--tone-3 { --planet-tone: var(--color-relationship); }
+.portal-natal__planet--tone-4 { --planet-tone: var(--color-insight); }
+.portal-natal__planet circle { fill: var(--planet-tone); stroke: none; }
+.portal-natal__planet text { fill: var(--planet-tone); font-size: 20px; font-weight: 700; }
+.portal-natal__dust { fill: var(--color-gold-flare); opacity: .58; filter: drop-shadow(0 0 .22rem var(--color-accent)); }
+.portal-natal__star { fill: color-mix(in oklch, var(--color-accent) 18%, transparent); stroke: var(--color-accent); }
+.portal-natal__axis-line {
+  stroke: color-mix(in oklch, var(--color-accent) 88%, transparent);
+  stroke-width: 1.15;
+  stroke-dasharray: 7 7;
+  stroke-linecap: round;
+  opacity: .88;
+  filter: drop-shadow(0 0 .22rem color-mix(in oklch, var(--color-accent) 76%, transparent));
+}
+.portal-natal__axis-label {
+  fill: var(--color-gold-flare);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .06em;
+  filter: drop-shadow(0 0 .3rem color-mix(in oklch, var(--color-accent) 72%, transparent));
+}
+
+.portal-natal-page__wheel figcaption {
+  right: 2rem;
+  bottom: -.4rem;
+  color: color-mix(in oklch, var(--color-ink-2) 82%, transparent);
+  letter-spacing: .12em;
+}
+
+.portal-natal-page__birth {
+  z-index: 7;
+  bottom: 5.6rem;
+  left: 1.35rem;
+  width: 13rem;
+  padding: 1rem;
+  border-color: var(--color-gold-edge-strong);
+  background: color-mix(in oklch, var(--color-paper-2) 88%, transparent);
+  box-shadow:
+    0 0 1.7rem color-mix(in oklch, var(--color-accent) 12%, transparent),
+    inset 0 0 1.5rem color-mix(in oklch, var(--color-oracle) 5%, transparent);
+}
+
+.portal-natal-page__birth header {
+  padding-bottom: .65rem;
+  border-bottom: var(--rule-thin) solid var(--color-gold-edge);
+  color: var(--color-accent);
+  font-family: var(--font-display);
+  letter-spacing: .12em;
+}
+
+.portal-natal-page__birth dt { color: color-mix(in oklch, var(--color-ink-2) 84%, transparent); }
+.portal-natal-page__birth dd { color: var(--color-ink); }
+
+.portal-natal-page__legend {
+  z-index: 8;
+  right: 1.35rem;
+  bottom: 1rem;
+  left: 1.35rem;
+  justify-content: center;
+  gap: clamp(.55rem, .85vw, 1rem);
+  padding: .72rem 1rem;
+  border-color: color-mix(in oklch, var(--color-oracle-edge) 55%, var(--color-gold-edge));
+  background: color-mix(in oklch, var(--color-paper-2) 86%, transparent);
+  box-shadow: inset 0 0 1.6rem color-mix(in oklch, var(--color-oracle) 6%, transparent);
+}
+
+.portal-natal-page__legend span { color: color-mix(in oklch, var(--color-ink) 72%, var(--color-ink-2)); }
+.portal-natal-page__legend i { color: var(--color-accent); filter: drop-shadow(0 0 .25rem color-mix(in oklch, var(--color-accent) 45%, transparent)); }
+
+.portal-natal-page__reading {
+  min-height: 58rem;
+  padding: 0;
+  border-color: transparent !important;
+  background: transparent !important;
+  box-shadow: none;
+}
+
+.portal-natal-page__quote {
+  min-height: 5rem;
+  gap: var(--space-md);
+  color: var(--color-accent);
+  font-size: clamp(1rem, 1.3vw, 1.35rem);
+  letter-spacing: .28em;
+  text-shadow: 0 0 1rem color-mix(in oklch, var(--color-accent) 22%, transparent);
+}
+
+.portal-natal-page__quote::before,
+.portal-natal-page__quote::after {
+  width: clamp(1.5rem, 4vw, 4rem);
+  height: var(--rule-thin);
+  content: '';
+  background: var(--surface-gold-line);
+}
+
+.portal-natal-page__quote svg { color: var(--color-accent-ink); filter: drop-shadow(0 0 .3rem var(--color-accent)); }
+
+.portal-natal-page__domains {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: repeat(3, minmax(0, 1fr));
+  gap: var(--space-md);
+}
+
+.portal-natal-page__domains > a {
+  position: relative;
+  min-height: 12.25rem;
+  align-items: center;
+  gap: var(--space-lg);
+  padding: 1.4rem 1.35rem;
+  overflow: hidden;
+  border-color: color-mix(in oklch, var(--tone) 64%, transparent) !important;
+  background:
+    radial-gradient(circle at 5% 16%, color-mix(in oklch, var(--tone) 16%, transparent), transparent 38%),
+    linear-gradient(135deg, color-mix(in oklch, var(--color-paper-3) 88%, transparent), color-mix(in oklch, var(--tone) 5%, var(--color-paper-2)));
+  box-shadow:
+    0 0 1.25rem color-mix(in oklch, var(--tone) 8%, transparent),
+    inset 0 0 2.8rem color-mix(in oklch, var(--tone) 5%, transparent);
+  transition:
+    border-color var(--dur-short) var(--ease-out),
+    box-shadow var(--dur-short) var(--ease-out),
+    transform var(--dur-short) var(--ease-out);
+}
+
+.portal-natal-page__domains > a::before {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  content: '';
+  pointer-events: none;
+  background: linear-gradient(115deg, transparent 18%, color-mix(in oklch, var(--tone) 12%, transparent) 50%, transparent 76%);
+  opacity: .7;
+}
+
+.portal-natal-page__domains > a::after {
+  position: absolute;
+  top: .85rem;
+  right: .9rem;
+  width: .34rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  content: '';
+  background: var(--tone);
+  box-shadow: 0 0 .7rem var(--tone);
+}
+
+.portal-natal-page__domains > a[data-tone='violet'] { --tone: var(--color-oracle); }
+.portal-natal-page__domains > a[data-tone='gold'] { --tone: var(--color-accent); }
+.portal-natal-page__domains > a[data-tone='cyan'] { --tone: var(--color-info); }
+.portal-natal-page__domains > a[data-tone='rose'] { --tone: var(--color-relationship); }
+.portal-natal-page__domains > a[data-tone='green'] { --tone: var(--color-success); }
+.portal-natal-page__domains > a[data-tone='blue'] { --tone: var(--color-insight); }
+
+.portal-natal-page__domain-icon {
+  position: relative;
+  z-index: 1;
+  width: 5rem;
+  height: 5rem;
+  border-color: color-mix(in oklch, var(--tone) 78%, transparent);
+  background: radial-gradient(circle, color-mix(in oklch, var(--tone) 22%, transparent), color-mix(in oklch, var(--color-paper-2) 86%, transparent));
+  box-shadow:
+    0 0 1.25rem color-mix(in oklch, var(--tone) 22%, transparent),
+    inset 0 0 1rem color-mix(in oklch, var(--tone) 11%, transparent);
+}
+
+.portal-natal-page__domain-icon::after {
+  position: absolute;
+  inset: -.45rem;
+  border: var(--rule-thin) dashed color-mix(in oklch, var(--tone) 42%, transparent);
+  border-radius: 50%;
+  content: '';
+}
+
+.portal-natal-page__domain-icon svg { width: 2.35rem; height: 2.35rem; stroke-width: 1.65; }
+.portal-natal-page__domain-copy { position: static; z-index: 1; min-width: 0; }
+
+.portal-natal-page__domain-badge {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  max-width: 8rem;
+  overflow: hidden;
+  padding: .2rem .48rem;
+  border: var(--rule-thin) solid color-mix(in oklch, var(--tone) 32%, transparent);
+  border-radius: var(--radius-pill);
+  color: var(--tone) !important;
+  background: color-mix(in oklch, var(--tone) 8%, var(--color-paper-2));
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.portal-natal-page__domains h2 {
+  margin: 0;
+  color: var(--color-ink);
+  font-size: clamp(1.35rem, 1.65vw, 1.75rem);
+  letter-spacing: .05em;
+}
+
+.portal-natal-page__domains p {
+  display: -webkit-box;
+  margin: .7rem 0 .8rem;
+  overflow: hidden;
+  color: color-mix(in oklch, var(--color-ink) 68%, var(--color-ink-2)) !important;
+  font-size: clamp(.78rem, .8vw, .92rem);
+  line-height: 1.75;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+.portal-natal-page__domain-meta {
+  display: flex !important;
+  align-items: center;
+  gap: var(--space-2xs);
+  padding-top: .7rem !important;
+  color: var(--tone) !important;
+  white-space: nowrap;
+}
+
+.portal-natal-page__domain-meta svg { width: .85rem; height: .85rem; }
+.portal-natal-page__domains > a > svg { position: relative; z-index: 1; width: 1rem; color: var(--tone); }
+
+.portal-natal-page__report {
+  position: relative;
+  isolation: isolate;
+  width: min(92%, 48rem);
+  min-height: 7.8rem;
+  justify-content: center;
+  margin-top: var(--space-md);
+  overflow: visible;
+  border-color: var(--color-gold-flare);
+  border-radius: 1.8rem;
+  color: var(--color-gold-flare) !important;
+  background:
+    radial-gradient(circle at 12% 32%, color-mix(in oklch, var(--color-gold-flare) 13%, transparent), transparent 25%),
+    linear-gradient(110deg, color-mix(in oklch, var(--color-accent) 18%, var(--color-paper-2)), color-mix(in oklch, var(--color-oracle) 34%, var(--color-paper-2)), color-mix(in oklch, var(--color-oracle) 58%, var(--color-paper-2))) !important;
+  box-shadow:
+    0 0 2.4rem color-mix(in oklch, var(--color-accent) 22%, transparent),
+    0 0 3.2rem color-mix(in oklch, var(--color-oracle) 18%, transparent),
+    inset 0 0 2.4rem color-mix(in oklch, var(--color-accent-ink) 10%, transparent);
+  transition:
+    transform var(--dur-short) var(--ease-out),
+    box-shadow var(--dur-short) var(--ease-out);
+}
+
+.portal-natal-page__report::before,
+.portal-natal-page__report::after {
+  position: absolute;
+  z-index: -1;
+  content: '';
+  pointer-events: none;
+}
+
+.portal-natal-page__report::before {
+  inset: -.45rem 1rem;
+  border: var(--rule-thin) solid color-mix(in oklch, var(--color-accent) 60%, transparent);
+  border-radius: inherit;
+}
+
+.portal-natal-page__report::after {
+  top: 0;
+  bottom: 0;
+  left: -28%;
+  width: 24%;
+  background: linear-gradient(90deg, transparent, color-mix(in oklch, var(--color-accent-ink) 24%, transparent), transparent);
+  transform: skewX(-18deg);
+  animation: natal-report-sheen 5.5s var(--ease-in-out) infinite;
+}
+
+.portal-natal-page__report-orbit {
+  position: absolute;
+  z-index: -2;
+  right: -8%;
+  left: -8%;
+  height: 3.5rem;
+  border: var(--rule-thin) solid color-mix(in oklch, var(--color-accent) 68%, transparent);
+  border-radius: 50%;
+  transform: rotate(-4deg);
+  box-shadow: 0 0 1rem color-mix(in oklch, var(--color-accent) 18%, transparent);
+}
+
+.portal-natal-page__report > svg:first-of-type { width: 3.1rem; height: 3.1rem; }
+.portal-natal-page__report strong { font-size: clamp(1.65rem, 2.2vw, 2.25rem); letter-spacing: .08em; }
+.portal-natal-page__report small { margin-top: .35rem; color: color-mix(in oklch, var(--color-gold-flare) 72%, var(--color-ink-2)) !important; }
+.portal-natal-page__boundary { color: color-mix(in oklch, var(--color-ink-2) 75%, transparent); letter-spacing: .08em; }
+
+@media (hover: hover) and (pointer: fine) {
+  .portal-natal-page__systems a:hover { transform: translateY(-1px); }
+  .portal-natal-page__domains > a:hover {
+    border-color: var(--tone) !important;
+    box-shadow: 0 0 1.7rem color-mix(in oklch, var(--tone) 16%, transparent), inset 0 0 2.8rem color-mix(in oklch, var(--tone) 7%, transparent);
+    transform: translateY(-2px);
+  }
+  .portal-natal-page__report:hover {
+    box-shadow: 0 0 3rem color-mix(in oklch, var(--color-accent) 30%, transparent), 0 0 3.8rem color-mix(in oklch, var(--color-oracle) 22%, transparent), inset 0 0 2.4rem color-mix(in oklch, var(--color-accent-ink) 12%, transparent);
+    transform: translateY(-2px);
+  }
+}
+
+@keyframes natal-wheel-breathe {
+  from { transform: scale(.992); }
+  to { transform: scale(1); }
+}
+
+@keyframes natal-report-sheen {
+  0%, 58% { transform: translateX(0) skewX(-18deg); opacity: 0; }
+  68% { opacity: .8; }
+  88%, 100% { transform: translateX(620%) skewX(-18deg); opacity: 0; }
+}
+
+@media (max-width: 86rem) {
+  .portal-natal-page__reading { min-height: auto; }
+  .portal-natal-page__domains > a { min-height: 11.5rem; }
+}
+
+@media (max-width: 48rem) {
+  .portal-natal-page__chart { min-height: 54rem; }
+  .portal-natal-page__title { top: 1rem; left: 1rem; max-width: calc(100% - 2rem); }
+  .portal-natal-page__title h1 { font-size: clamp(1.8rem, 8vw, 2.35rem) !important; }
+  .portal-natal-page__title p { max-width: 19rem; overflow: hidden; font-size: .66rem; letter-spacing: .08em; text-overflow: ellipsis; white-space: nowrap; }
+  .portal-natal-page__title-orbit { width: 12.5rem; height: 3.2rem; }
+  .portal-natal-page__systems { top: 5.6rem; right: .75rem; left: .75rem; gap: .35rem; }
+  .portal-natal-page__systems a { min-height: 3.15rem; padding: .42rem .5rem; }
+  .portal-natal-page__systems span { font-size: .58rem; }
+  .portal-natal-page__systems strong { font-size: .72rem; }
+  .portal-natal-page__systems small { font-size: .54rem; }
+  .portal-natal-page__wheel { inset: 11.7rem -1rem auto; height: 28rem; }
+  .portal-natal-wheel { width: min(104%, 31rem); }
+  .portal-natal-page__wheel figcaption { display: none; }
+  .portal-natal-page__birth { right: .7rem; bottom: 4.35rem; left: .7rem; width: auto; padding: .75rem; }
+  .portal-natal-page__birth header { margin-bottom: .55rem; padding-bottom: .45rem; }
+  .portal-natal-page__birth dl { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; }
+  .portal-natal-page__birth dt { font-size: .64rem; }
+  .portal-natal-page__birth dd { overflow: hidden; font-size: .7rem; text-overflow: ellipsis; white-space: nowrap; }
+  .portal-natal-page__legend { right: .7rem; bottom: .65rem; left: .7rem; justify-content: flex-start; }
+  .portal-natal-page__quote { min-height: 4.4rem; gap: .45rem; padding-inline: .25rem; font-size: .78rem; letter-spacing: .08em; white-space: nowrap; }
+  .portal-natal-page__quote::before,
+  .portal-natal-page__quote::after { width: min(1.5rem, 5vw); }
+  .portal-natal-page__domains { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; gap: var(--space-sm); }
+  .portal-natal-page__domains > a { min-height: 11.5rem; }
+  .portal-natal-page__domain-badge { top: 1rem; }
+  .portal-natal-page__report { width: calc(100% - var(--space-sm)); min-height: 6.8rem; gap: var(--space-sm); padding: 1rem; }
+  .portal-natal-page__report > svg:first-of-type { width: 2.4rem; height: 2.4rem; }
+  .portal-natal-page__report strong { font-size: clamp(1.15rem, 5.4vw, 1.5rem); white-space: nowrap; }
+  .portal-natal-page__report small { display: -webkit-box; font-size: .66rem; line-height: 1.4; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
+  .portal-natal-page__report-orbit { right: -2%; left: -2%; }
+}
+
+@media (min-width: 40rem) and (max-width: 48rem) {
+  .portal-natal-wheel { width: min(96%, 28rem); }
+}
+
+@media (max-width: 26rem) {
+  .portal-natal-page__chart { min-height: 52rem; }
+  .portal-natal-page__systems a { grid-template-columns: minmax(0, 1fr); }
+  .portal-natal-page__systems span { display: none; }
+  .portal-natal-page__systems strong,
+  .portal-natal-page__systems small { text-align: center; }
+  .portal-natal-page__wheel { inset-inline: -.65rem; }
+  .portal-natal-page__domain-icon { width: 3.8rem; height: 3.8rem; }
+  .portal-natal-page__domains > a { gap: .8rem; padding-inline: .85rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .portal-natal-wheel,
+  .portal-natal-page__report::after { animation: none !important; }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "policyVersion": "knowledge-graph-v1",
+  "mappings": [
+    { "topicId": "bazi.day-master-strength", "title": "日主强弱判断", "domain": "bazi", "signals": ["日主强弱", "月令", "通根"], "claim": "日主强弱用于结构路由，不能直接外推人生吉凶。" },
+    { "topicId": "bazi.five-elements-balance", "title": "五行旺衰与平衡", "domain": "bazi", "signals": ["五行分布", "旺衰"], "claim": "五行分布必须结合月令与全盘结构解释。" },
+    { "topicId": "bazi.hidden-stems-roots", "title": "藏干与通根", "domain": "bazi", "signals": ["藏干", "通根"], "claim": "藏干与通根属于日主力量的程序事实证据。" },
+    { "topicId": "bazi.ten-gods-basics", "title": "十神基础角色", "domain": "bazi", "signals": ["十神", "月柱十神"], "claim": "十神需要按议题消歧，不能作为固定人格标签。" },
+    { "topicId": "bazi.timing-phase-judgment", "title": "阶段与时机判断", "domain": "bazi", "signals": ["当前大运", "当前流年", "冲合刑害半合"], "claim": "大运流年提供阶段坐标，不构成每日吉凶或必然应期。" },
+    { "topicId": "bazi.useful-god-direction", "title": "用神与喜忌方向", "domain": "bazi", "signals": ["用神方向", "喜忌"], "claim": "用神方向必须建立在程序盘面与强弱证据上。" },
+    { "topicId": "liuyao.moving-day-relations", "title": "动变与日月生克", "domain": "liuyao", "signals": ["动爻", "化进化退", "日月生克"], "claim": "动变与日月关系用于描述变化节奏，不作必然成败。" },
+    { "topicId": "liuyao.six-relations-spirits", "title": "六亲六神读法", "domain": "liuyao", "signals": ["六亲", "六神"], "claim": "六亲为角色主线，六神只作气氛辅助。" },
+    { "topicId": "liuyao.world-response-use-god", "title": "世应与用神", "domain": "liuyao", "signals": ["世爻", "应爻", "用神"], "claim": "世应与用神必须使用程序选取结果，不得凭模型改算。" },
+    { "topicId": "liuyao.yingqi-window", "title": "应期观察窗口", "domain": "liuyao", "signals": ["应期", "观察窗口"], "claim": "应期只表达可验证时间窗口，不给必然日期。" },
+    { "topicId": "qimen.action-window", "title": "奇门行动窗口", "domain": "qimen", "signals": ["门迫", "星迫", "击刑", "入墓"], "claim": "格局关系转化为试探与加减压动作，不作绝对吉凶。" },
+    { "topicId": "qimen.duty-and-useful-palace", "title": "值符值使与用神宫", "domain": "qimen", "signals": ["值符", "值使", "用神宫"], "claim": "值符值使与用神宫必须以程序飞宫结果为准。" },
+    { "topicId": "qimen.escape-bureau", "title": "阴阳遁与局数", "domain": "qimen", "signals": ["阴遁", "阳遁", "局数"], "claim": "阴阳遁与局数属于计算政策事实，解释层不得改排。" },
+    { "topicId": "qimen.palace-fly-reading", "title": "九宫飞布读法", "domain": "qimen", "signals": ["九宫", "天地盘", "落宫"], "claim": "九宫飞布必须来自确定性程序，不能由模型补盘。" },
+    { "topicId": "zhougong.dream-core-signals", "title": "梦境核心信号", "domain": "zhougong", "signals": ["核心意象", "梦境主题", "情绪底色"], "claim": "梦境信号是象征提醒与醒后状态线索，不是预言。" },
+    { "topicId": "palmistry.main-lines-pressure", "title": "掌纹主线与压力边界", "domain": "palmistry", "signals": ["生命线", "智慧线", "感情线"], "claim": "掌纹主线只作节奏与边界提醒，不是医疗或寿命诊断。" },
+    { "topicId": "ziwei.time-school-policy", "title": "紫微时间与流派政策", "domain": "ziwei", "signals": ["闰月政策", "子初换日", "太阳时比较"], "claim": "闰月、换日与太阳时必须作为显式流派政策记录，不能静默改盘。" },
+    { "topicId": "astrology.ephemeris-boundary", "title": "占星历书与边界政策", "domain": "astrology", "signals": ["天文历书", "恒星时", "行星矩阵", "相位"], "claim": "占星矩阵必须来自版本化历书，并在数值边界附近表达不确定性。" },
+    { "topicId": "human-design.bodygraph-boundary", "title": "人类图结构候选边界", "domain": "human-design", "signals": ["激活", "通道", "中心", "类型", "权威"], "claim": "BodyGraph 结构必须由版本化规则确定性推导，并受版权与黄金用例门控制。" }
+  ]
+}

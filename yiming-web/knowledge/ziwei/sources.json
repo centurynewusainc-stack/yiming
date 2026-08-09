@@ -1,0 +1,10 @@
+{
+  "method": "ziwei",
+  "contentPolicy": "reference-only-until-edition-and-license-review",
+  "sources": [
+    { "id": "ziwei-doushu-quanshu", "title": "紫微斗数全书", "role": "traditional-reference", "editionVerified": false, "ingestAllowed": false },
+    { "id": "ziwei-doushu-quanji", "title": "紫微斗数全集", "role": "traditional-reference", "editionVerified": false, "ingestAllowed": false },
+    { "id": "ziwei-policy-project", "title": "易明紫微基础盘计算政策", "role": "project-policy", "editionVerified": true, "ingestAllowed": true }
+  ],
+  "notes": ["首版只登记书目，不复制未核版本原文。", "黄金用例需由至少两个独立排盘来源人工交叉核对后转为 approved。"]
+}

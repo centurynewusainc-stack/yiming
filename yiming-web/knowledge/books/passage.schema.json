@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://yiming.local/schemas/knowledge-book-passage-v1.json",
+  "title": "Destiny Knowledge book passage",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["passageId", "bookId", "editionId", "domain", "locator", "originalText", "normalizedText", "licenseStatus", "reviewStatus"],
+  "properties": {
+    "passageId": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]{5,200}$" },
+    "bookId": { "type": "string", "pattern": "^book\\." },
+    "editionId": { "type": "string", "pattern": "^edition\\." },
+    "domain": { "enum": ["bazi", "liuyao", "qimen", "zhougong", "palmistry", "ziwei", "astrology", "human-design"] },
+    "locator": { "type": "object", "minProperties": 1, "additionalProperties": { "type": "string", "maxLength": 160 } },
+    "originalText": { "type": "string", "minLength": 1 },
+    "normalizedText": { "type": "string", "minLength": 1 },
+    "translation": { "type": ["string", "null"] },
+    "modernExplanation": { "type": ["string", "null"] },
+    "topics": { "type": "array", "items": { "type": "string" }, "maxItems": 30 },
+    "licenseStatus": { "type": "string", "minLength": 1 },
+    "reviewStatus": { "enum": ["draft", "reviewed", "rejected"] },
+    "ocrConfidence": { "type": "number", "minimum": 0, "maximum": 1 },
+    "correctionProvenance": { "enum": ["ai-suggested-human-approved", "human-corrected-text"] },
+    "contentHash": { "type": "string" }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "policyVersion": "astrology-core-v1",
+  "verificationStatus": "pending-z1-ephemeris-cross-check",
+  "tolerance": { "sunDegrees": 0.02, "anglesDegrees": 0.1 },
+  "cases": [
+    { "id": "j2000-reference", "input": { "birthDate": "2000-01-01", "birthTime": "20:00", "latitude": 0, "longitude": 0, "timezone": "Asia/Shanghai" }, "expected": { "julianDayUtc": 2451545.0, "sunNearDegrees": 280.37 } },
+    { "id": "beijing-summer", "input": { "birthDate": "1990-06-21", "birthTime": "12:00", "latitude": 39.9042, "longitude": 116.4074, "timezone": "Asia/Shanghai" }, "expected": { "sunSign": "双子或巨蟹边界", "manualEphemerisRequired": true } },
+    { "id": "latitude-policy-reject", "input": { "birthDate": "2000-01-01", "birthTime": "12:00", "latitude": 70, "longitude": 0, "timezone": "Asia/Shanghai" }, "expectedError": "纬度" }
+  ]
+}

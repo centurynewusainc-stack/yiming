@@ -1,0 +1,635 @@
+/* Hallmark · pre-emit critique: P5 H4 E4 S5 R4 V4 */
+/* Hallmark · genre: atmospheric · theme: studied-DNA (source: user screenshot) · macrostructure: Workbench + Long Document + Reference Workbench · nav: N7/N4 · footer: Ft5 · contrast: pass (40–41) · honest: pass (46) · chrome: pass (47) · responsive: pass (34,49–57) · icons: pass (30) */
+@import '../tokens.css';
+
+#root {
+  width: 100%;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #FF9900aa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* AI Destiny OS 全站壳层。旧业务页面保留 DOM 与 API，只统一视觉语言。 */
+.destiny-app {
+  min-height: 100dvh;
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+}
+
+.destiny-app:not(.destiny-app--home) {
+  background-image:
+    radial-gradient(circle at 86% 0%, color-mix(in oklch, var(--color-oracle) 18%, transparent), transparent 26rem),
+    linear-gradient(180deg, color-mix(in oklch, var(--color-paper-2) 46%, transparent), transparent 32rem),
+    url('/home/destiny-cosmos-desktop-optimized.jpg');
+  background-position: center top;
+  background-size: auto, auto, 100vw 100dvh;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.destiny-desktop-nav,
+.destiny-mobile-header,
+.destiny-mobile-tabs,
+.destiny-rail {
+  border-color: var(--color-rule-cool);
+  background:
+    linear-gradient(180deg, oklch(12% 0.035 286 / .97), oklch(9% 0.026 285 / .94)),
+    radial-gradient(circle at 18% 0%, color-mix(in oklch, var(--color-oracle) 13%, transparent), transparent 22rem);
+  box-shadow: 0 12px 38px oklch(5% 0.02 285 / .32);
+}
+
+.destiny-desktop-nav { border-bottom: var(--rule-thin) solid var(--color-rule-cool); }
+.destiny-mobile-header { border-bottom: var(--rule-thin) solid var(--color-rule-cool); }
+.destiny-mobile-tabs { border-top: var(--rule-thin) solid var(--color-rule-cool); }
+.destiny-rail { border-right: var(--rule-thin) solid var(--color-rule-cool); }
+
+.destiny-workbench {
+  position: relative;
+  isolation: isolate;
+}
+
+.destiny-workbench::before {
+  position: fixed;
+  z-index: -1;
+  inset: 5.75rem 0 0;
+  pointer-events: none;
+  content: '';
+  background:
+    linear-gradient(90deg, transparent, color-mix(in oklch, var(--color-rule) 28%, transparent) 50%, transparent) 50% 0 / min(72rem, 90vw) 1px no-repeat,
+    radial-gradient(circle at 50% 8%, color-mix(in oklch, var(--color-oracle) 9%, transparent), transparent 28rem);
+}
+
+.destiny-route > * {
+  animation: destiny-route-arrive var(--dur-medium) var(--ease-out) both;
+}
+
+@keyframes destiny-route-arrive {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.destiny-secondary-page {
+  background: transparent !important;
+}
+
+.destiny-page-hero {
+  position: relative;
+  overflow: hidden;
+  border: var(--rule-thin) solid var(--color-rule) !important;
+  background:
+    radial-gradient(circle at 86% 4%, color-mix(in oklch, var(--color-oracle) 18%, transparent), transparent 20rem),
+    linear-gradient(135deg, color-mix(in oklch, var(--color-paper-2) 96%, transparent), color-mix(in oklch, var(--color-paper-3) 88%, transparent)) !important;
+  box-shadow: 0 26px 70px oklch(5% 0.02 285 / .42) !important;
+  margin-bottom: var(--space-lg);
+  padding: clamp(var(--space-md), 4vw, var(--space-2xl));
+}
+
+.destiny-page-hero::after {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  content: '';
+  opacity: .38;
+  background-image:
+    radial-gradient(circle at 14% 22%, var(--color-accent) 0 1px, transparent 1.5px),
+    radial-gradient(circle at 72% 64%, var(--color-oracle) 0 1px, transparent 1.5px);
+  background-size: 7.5rem 7.5rem, 10rem 10rem;
+}
+
+.destiny-page-hero > * { position: relative; z-index: 1; }
+
+.destiny-panel {
+  border: var(--rule-thin) solid var(--color-rule-cool);
+  border-radius: var(--radius-panel);
+  background: color-mix(in oklch, var(--color-paper-2) 90%, transparent);
+  box-shadow: 0 22px 58px oklch(5% 0.02 285 / .34);
+  backdrop-filter: blur(18px);
+}
+
+.celestial-boundary-strip {
+  margin-top: var(--space-md);
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, .65fr);
+  gap: var(--space-sm);
+}
+
+.celestial-boundary-strip > * {
+  margin: 0 !important;
+  border-color: var(--color-rule-cool) !important;
+  background: color-mix(in oklch, var(--color-paper-2) 88%, transparent) !important;
+}
+
+/* 尚未逐页迁移的术数与工具页：把旧标题块升级为首页同源的“仪器首屏”。 */
+.destiny-workbench--chart .destiny-route main:not(.portal-page) > div > section:first-child:not(.celestial-page-hero),
+.destiny-workbench--time .destiny-route main:not(.portal-page) > div > section:first-child:not(.celestial-page-hero),
+.destiny-workbench--oracle .destiny-route main:not(.portal-page) > div > section:first-child:not(.celestial-page-hero),
+.destiny-workbench--archive .destiny-route main:not(.portal-page) > div > section:first-child:not(.celestial-page-hero),
+.destiny-route .divination-page > div > div:first-child:not(.destiny-special-hero-wrap) {
+  position: relative;
+  min-height: 22rem;
+  overflow: hidden;
+  padding-right: 48% !important;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: left !important;
+  isolation: isolate;
+}
+
+.destiny-workbench--chart .destiny-route main:not(.portal-page) > div > section:first-child:not(.celestial-page-hero)::after,
+.destiny-workbench--time .destiny-route main:not(.portal-page) > div > section:first-child:not(.celestial-page-hero)::after,
+.destiny-workbench--oracle .destiny-route main:not(.portal-page) > div > section:first-child:not(.celestial-page-hero)::after,
+.destiny-workbench--archive .destiny-route main:not(.portal-page) > div > section:first-child:not(.celestial-page-hero)::after,
+.destiny-route .divination-page > div > div:first-child:not(.destiny-special-hero-wrap)::after {
+  position: absolute;
+  z-index: -2;
+  inset: 0 0 0 43%;
+  content: '';
+  background-position: center;
+  background-size: cover;
+  filter: saturate(.8) contrast(1.05) brightness(.78);
+}
+
+.destiny-workbench--chart .destiny-route main:not(.portal-page) > div > section:first-child:not(.celestial-page-hero)::after,
+.destiny-route .divination-page > div > div:first-child:not(.destiny-special-hero-wrap)::after {
+  background-image: url('/secondary/celestial-chart-instrument.jpg');
+}
+
+.destiny-workbench--time .destiny-route main:not(.portal-page) > div > section:first-child:not(.celestial-page-hero)::after {
+  background-image: url('/secondary/celestial-almanac.jpg');
+}
+
+.destiny-workbench--oracle .destiny-route main:not(.portal-page) > div > section:first-child:not(.celestial-page-hero)::after,
+.destiny-workbench--archive .destiny-route main:not(.portal-page) > div > section:first-child:not(.celestial-page-hero)::after {
+  background-image: url('/secondary/celestial-oracle-archive.jpg');
+}
+
+.destiny-workbench--chart .destiny-route main:not(.portal-page) > div > section:first-child:not(.celestial-page-hero)::before,
+.destiny-workbench--time .destiny-route main:not(.portal-page) > div > section:first-child:not(.celestial-page-hero)::before,
+.destiny-workbench--oracle .destiny-route main:not(.portal-page) > div > section:first-child:not(.celestial-page-hero)::before,
+.destiny-workbench--archive .destiny-route main:not(.portal-page) > div > section:first-child:not(.celestial-page-hero)::before,
+.destiny-route .divination-page > div > div:first-child:not(.destiny-special-hero-wrap)::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  pointer-events: none;
+  content: '';
+  background: linear-gradient(90deg, var(--color-paper-2) 0 38%, color-mix(in oklch, var(--color-paper-2) 72%, transparent) 58%, color-mix(in oklch, var(--color-paper) 18%, transparent));
+}
+
+.destiny-route .divination-page > div > div:first-child:not(.destiny-special-hero-wrap) > * {
+  max-width: 40rem;
+  margin-inline: 0 !important;
+}
+
+.destiny-route .divination-page > div > div:first-child:not(.destiny-special-hero-wrap) > div:first-child {
+  justify-content: flex-start;
+}
+
+.destiny-route main > div > section:not(.celestial-page-hero) > h2:first-child,
+.destiny-route main > div > form > section > h2:first-child {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.destiny-route main > div > section:not(.celestial-page-hero) > h2:first-child::before,
+.destiny-route main > div > form > section > h2:first-child::before {
+  width: 1.75rem;
+  height: var(--rule-thin);
+  flex: 0 0 auto;
+  content: '';
+  background: var(--color-accent);
+  box-shadow: 0 0 1rem color-mix(in oklch, var(--color-accent) 45%, transparent);
+}
+
+/* 未逐页迁移到语义类的旧路由，也使用同一首屏仪表盘标题面板。 */
+.destiny-route main > div > section:first-child:not([class*="grid"]),
+.destiny-route .divination-page > div > div:first-child {
+  border-color: var(--color-rule) !important;
+  background:
+    radial-gradient(circle at 88% 0%, color-mix(in oklch, var(--color-oracle) 16%, transparent), transparent 18rem),
+    color-mix(in oklch, var(--color-paper-2) 92%, transparent) !important;
+  box-shadow: 0 22px 58px oklch(5% 0.02 285 / .34);
+}
+
+.destiny-route > [class*="min-h-screen"],
+.destiny-route main[class*="min-h-screen"] {
+  background-color: transparent !important;
+}
+
+.destiny-app:not(.destiny-app--home) main,
+.destiny-app:not(.destiny-app--home) [class*="bg-[#F6F3EC]"],
+.destiny-app:not(.destiny-app--home) [class*="bg-[#f6f0e4]"],
+.destiny-app:not(.destiny-app--home) [class*="bg-[#F6F0E4]"] {
+  background-color: transparent !important;
+  color: var(--color-ink) !important;
+}
+
+.destiny-app:not(.destiny-app--home) main {
+  min-width: 0;
+}
+
+.destiny-app:not(.destiny-app--home) main > div {
+  width: 100%;
+}
+
+.destiny-app:not(.destiny-app--home) main:not(.portal-page) h1,
+.destiny-app:not(.destiny-app--home) main:not(.portal-page) h2,
+.destiny-app:not(.destiny-app--home) main:not(.portal-page) h3,
+.destiny-app:not(.destiny-app--home) main:not(.portal-page) h4 {
+  min-width: 0;
+  color: var(--color-ink) !important;
+  font-family: var(--font-display);
+  font-style: normal;
+  overflow-wrap: anywhere;
+}
+
+.destiny-app:not(.destiny-app--home) main:not(.portal-page) h1 {
+  font-size: clamp(2.25rem, 4.4vw, 4.75rem) !important;
+  line-height: 1.04 !important;
+  letter-spacing: .01em;
+}
+
+.destiny-app:not(.destiny-app--home) [class*="text-[#17171B]"],
+.destiny-app:not(.destiny-app--home) [class*="text-[#17171b]"],
+.destiny-app:not(.destiny-app--home) [class*="text-black"],
+.destiny-app:not(.destiny-app--home) [class*="text-white"],
+.destiny-app:not(.destiny-app--home) [class*="text-[#f7f0dd]"] {
+  color: var(--color-ink) !important;
+}
+
+.destiny-app:not(.destiny-app--home) [class*="text-[#5B5960]"],
+.destiny-app:not(.destiny-app--home) [class*="text-[#777"],
+.destiny-app:not(.destiny-app--home) [class*="text-[#888"],
+.destiny-app:not(.destiny-app--home) [class*="text-[#999"],
+.destiny-app:not(.destiny-app--home) [class*="text-[#AAAAAA]"],
+.destiny-app:not(.destiny-app--home) [class*="text-[#CCCCCC]"],
+.destiny-app:not(.destiny-app--home) [class*="text-[#d8d1c5]"],
+.destiny-app:not(.destiny-app--home) [class*="text-white/"] {
+  color: var(--color-ink-2) !important;
+}
+
+.destiny-app:not(.destiny-app--home) [class*="text-[#FF9900]"],
+.destiny-app:not(.destiny-app--home) [class*="text-[#C55220]"],
+.destiny-app:not(.destiny-app--home) [class*="text-[#8a4a2a]"],
+.destiny-app:not(.destiny-app--home) [class*="text-[#8a7142]"],
+.destiny-app:not(.destiny-app--home) [class*="text-[#cfb66d]"],
+.destiny-app:not(.destiny-app--home) [class*="text-xi-"] {
+  color: var(--color-accent) !important;
+}
+
+.destiny-app:not(.destiny-app--home) [class*="bg-[#fffdf8]"],
+.destiny-app:not(.destiny-app--home) [class*="bg-[#FFFDF8]"],
+.destiny-app:not(.destiny-app--home) [class*="bg-[#efe7d8]"],
+.destiny-app:not(.destiny-app--home) [class*="bg-[#f6ecdf]"],
+.destiny-app:not(.destiny-app--home) [class*="bg-[#efe2d7]"],
+.destiny-app:not(.destiny-app--home) [class*="bg-[#f5efe3]"],
+.destiny-app:not(.destiny-app--home) [class*="bg-[#eef4ec]"],
+.destiny-app:not(.destiny-app--home) [class~="bg-white"],
+.destiny-app:not(.destiny-app--home) [class*="bg-white/"],
+.destiny-app:not(.destiny-app--home) [class*="bg-[#0B0B0B]"],
+.destiny-app:not(.destiny-app--home) [class*="bg-[#111111]"],
+.destiny-app:not(.destiny-app--home) [class*="bg-[#151515]"],
+.destiny-app:not(.destiny-app--home) [class*="bg-[#0D0D0D]"],
+.destiny-app:not(.destiny-app--home) [class*="bg-[#0F0F0F]"],
+.destiny-app:not(.destiny-app--home) [class*="bg-[#101010]"],
+.destiny-app:not(.destiny-app--home) [class*="bg-[#1A1A1A]"],
+.destiny-app:not(.destiny-app--home) [class*="bg-[#1a1a1a]"],
+.destiny-app:not(.destiny-app--home) [class*="bg-[#222222]"],
+.destiny-app:not(.destiny-app--home) [class*="bg-[#2a2a2a]"],
+.destiny-app:not(.destiny-app--home) [class*="bg-void-8"],
+.destiny-app:not(.destiny-app--home) [class*="bg-void-9"] {
+  border-color: var(--color-rule-cool) !important;
+  background-color: color-mix(in oklch, var(--color-paper-2) 90%, transparent) !important;
+  color: var(--color-ink) !important;
+  box-shadow: 0 18px 48px oklch(5% 0.02 285 / .3) !important;
+  backdrop-filter: blur(16px);
+}
+
+.destiny-app:not(.destiny-app--home) [class*="bg-[#17171B]"],
+.destiny-app:not(.destiny-app--home) [class*="bg-black"] {
+  border-color: var(--color-rule) !important;
+  background-color: color-mix(in oklch, var(--color-paper) 95%, transparent) !important;
+  color: var(--color-ink) !important;
+}
+
+.destiny-app:not(.destiny-app--home) [class*="bg-[#EEE9DE]"],
+.destiny-app:not(.destiny-app--home) [class*="bg-[#eee9de]"],
+.destiny-app:not(.destiny-app--home) [class*="bg-[#f1ebdf]"],
+.destiny-app:not(.destiny-app--home) [class*="bg-[#ead"],
+.destiny-app:not(.destiny-app--home) [class*="bg-[#dce"] {
+  background-color: var(--color-paper-3) !important;
+  color: var(--color-ink) !important;
+}
+
+.destiny-app:not(.destiny-app--home) [class*="bg-[#f7f0dd]"],
+.destiny-app:not(.destiny-app--home) [class*="bg-[#F6F3EC]"] {
+  background-color: var(--color-ink) !important;
+  color: var(--color-accent-ink) !important;
+}
+
+.destiny-app:not(.destiny-app--home) [class*="border-black"],
+.destiny-app:not(.destiny-app--home) [class*="border-white"],
+.destiny-app:not(.destiny-app--home) [class*="border-[#333"],
+.destiny-app:not(.destiny-app--home) [class*="border-[#444"],
+.destiny-app:not(.destiny-app--home) [class*="border-void-"],
+.destiny-app:not(.destiny-app--home) [class*="border-lan-"] {
+  border-color: var(--color-rule-cool) !important;
+}
+
+.destiny-app:not(.destiny-app--home) [class*="border-[#FF9900]"],
+.destiny-app:not(.destiny-app--home) [class*="border-[#C55220]"],
+.destiny-app:not(.destiny-app--home) [class*="border-[#8a7142]"],
+.destiny-app:not(.destiny-app--home) [class*="border-xi-"] {
+  border-color: var(--color-rule) !important;
+}
+
+.destiny-app:not(.destiny-app--home) [class~="bg-[#FF9900]"],
+.destiny-app:not(.destiny-app--home) [class~="bg-[#C55220]"],
+.destiny-app:not(.destiny-app--home) [class~="bg-[#8a4a2a]"],
+.destiny-app:not(.destiny-app--home) [class~="bg-xi-500"],
+.destiny-app:not(.destiny-app--home) button[class*="bg-gradient"],
+.destiny-app:not(.destiny-app--home) a[class*="bg-gradient"] {
+  background: var(--color-accent) !important;
+  color: var(--color-accent-ink) !important;
+}
+
+.destiny-app:not(.destiny-app--home) [class*="bg-red-50"],
+.destiny-app:not(.destiny-app--home) [class*="bg-red-100"] {
+  border: var(--rule-thin) solid color-mix(in oklch, var(--color-danger) 48%, transparent) !important;
+  background-color: color-mix(in oklch, var(--color-danger) 14%, var(--color-paper-2)) !important;
+  color: color-mix(in oklch, var(--color-danger) 58%, var(--color-ink)) !important;
+}
+
+.destiny-app:not(.destiny-app--home) [class*="bg-emerald-50"],
+.destiny-app:not(.destiny-app--home) [class*="bg-green-50"] {
+  border: var(--rule-thin) solid color-mix(in oklch, var(--color-success) 42%, transparent) !important;
+  background-color: color-mix(in oklch, var(--color-success) 13%, var(--color-paper-2)) !important;
+  color: color-mix(in oklch, var(--color-success) 60%, var(--color-ink)) !important;
+}
+
+.destiny-app:not(.destiny-app--home) [class*="text-red-"],
+.destiny-app:not(.destiny-app--home) [class*="text-rose-"] {
+  color: color-mix(in oklch, var(--color-danger) 58%, var(--color-ink)) !important;
+}
+
+.destiny-app:not(.destiny-app--home) [class*="text-emerald-"],
+.destiny-app:not(.destiny-app--home) [class*="text-green-"] {
+  color: color-mix(in oklch, var(--color-success) 62%, var(--color-ink)) !important;
+}
+
+.destiny-app:not(.destiny-app--home) main section[class*="rounded"],
+.destiny-app:not(.destiny-app--home) main article[class*="rounded"],
+.destiny-app:not(.destiny-app--home) main div[class*="rounded"][class*="border"] {
+  border-radius: var(--radius-card) !important;
+}
+
+.destiny-app:not(.destiny-app--home) main section[class*="rounded"][class*="border"],
+.destiny-app:not(.destiny-app--home) main article[class*="rounded"][class*="border"],
+.destiny-app:not(.destiny-app--home) main div[class*="rounded"][class*="border"] {
+  box-shadow: 0 14px 42px oklch(5% 0.02 285 / .22);
+}
+
+.destiny-app:not(.destiny-app--home) main button:not([class*="rounded-full"]),
+.destiny-app:not(.destiny-app--home) main a[class*="rounded"] {
+  min-height: 42px;
+}
+
+.destiny-app:not(.destiny-app--home) input[type="checkbox"],
+.destiny-app:not(.destiny-app--home) input[type="radio"] {
+  min-height: auto;
+  accent-color: var(--color-accent);
+}
+
+.destiny-app:not(.destiny-app--home) input,
+.destiny-app:not(.destiny-app--home) textarea,
+.destiny-app:not(.destiny-app--home) select {
+  min-height: 44px;
+  border-width: var(--rule-thin) !important;
+  border-color: var(--color-rule-cool) !important;
+  border-radius: var(--radius-input) !important;
+  outline: 2px solid transparent;
+  outline-offset: 1px;
+  background-color: var(--color-field) !important;
+  color: var(--color-ink) !important;
+  -webkit-text-fill-color: var(--color-ink) !important;
+  color-scheme: dark;
+}
+
+.destiny-app:not(.destiny-app--home) input::placeholder,
+.destiny-app:not(.destiny-app--home) textarea::placeholder {
+  color: var(--color-ink-2) !important;
+}
+
+.destiny-app:not(.destiny-app--home) input[type="datetime-local"],
+.destiny-app:not(.destiny-app--home) input[type="datetime-local"]::-webkit-datetime-edit,
+.destiny-app:not(.destiny-app--home) input[type="datetime-local"]::-webkit-datetime-edit-text,
+.destiny-app:not(.destiny-app--home) input[type="datetime-local"]::-webkit-datetime-edit-month-field,
+.destiny-app:not(.destiny-app--home) input[type="datetime-local"]::-webkit-datetime-edit-day-field,
+.destiny-app:not(.destiny-app--home) input[type="datetime-local"]::-webkit-datetime-edit-year-field,
+.destiny-app:not(.destiny-app--home) input[type="datetime-local"]::-webkit-datetime-edit-hour-field,
+.destiny-app:not(.destiny-app--home) input[type="datetime-local"]::-webkit-datetime-edit-minute-field {
+  color: var(--color-ink) !important;
+  -webkit-text-fill-color: var(--color-ink) !important;
+}
+
+.destiny-app:not(.destiny-app--home) input[type="datetime-local"]::-webkit-calendar-picker-indicator {
+  filter: invert(82%) sepia(35%) saturate(640%) hue-rotate(355deg) brightness(95%);
+}
+
+.destiny-app:not(.destiny-app--home) input:focus,
+.destiny-app:not(.destiny-app--home) textarea:focus,
+.destiny-app:not(.destiny-app--home) select:focus {
+  border-color: var(--color-accent) !important;
+  outline: 2px solid var(--color-focus) !important;
+}
+
+.destiny-app button,
+.destiny-app a {
+  transition-property: color, background-color, border-color, opacity, transform;
+  transition-duration: var(--dur-short);
+  transition-timing-function: var(--ease-out);
+}
+
+.destiny-app button:focus-visible,
+.destiny-app a:focus-visible {
+  outline: 2px solid var(--color-focus) !important;
+  outline-offset: 3px;
+}
+
+.destiny-app button:active,
+.destiny-app a:active {
+  transform: translateY(1px);
+}
+
+.destiny-app button:disabled,
+.destiny-app [aria-disabled="true"] {
+  cursor: not-allowed !important;
+  opacity: .55 !important;
+  filter: saturate(.45);
+}
+
+.destiny-app:not(.destiny-app--home) code,
+.destiny-app:not(.destiny-app--home) [class*="font-mono"] {
+  color: var(--color-accent-soft);
+  font-family: var(--font-utility);
+}
+
+.destiny-app:not(.destiny-app--home) table {
+  width: 100%;
+  border-collapse: collapse;
+  color: var(--color-ink);
+}
+
+.destiny-app:not(.destiny-app--home) th {
+  color: var(--color-accent-soft);
+  font-family: var(--font-utility);
+  font-size: var(--text-xs);
+  letter-spacing: .08em;
+}
+
+.destiny-app:not(.destiny-app--home) td,
+.destiny-app:not(.destiny-app--home) th {
+  border-color: var(--color-rule-cool) !important;
+}
+
+@media (max-width: 47.999rem) {
+  .destiny-app:not(.destiny-app--home) {
+    background-image:
+      linear-gradient(180deg, color-mix(in oklch, var(--color-oracle) 12%, transparent), transparent 22rem),
+      url('/home/destiny-cosmos-mobile-optimized.jpg');
+    background-size: 100% 100dvh;
+    background-attachment: scroll;
+  }
+
+  .destiny-app:not(.destiny-app--home) main:not(.portal-page) {
+    padding-inline: var(--space-sm) !important;
+    padding-block-start: var(--space-md) !important;
+    padding-block-end: calc(var(--shell-mobile-tabs) + var(--space-lg)) !important;
+  }
+
+  .destiny-workbench {
+    padding-inline: var(--space-xs) !important;
+  }
+
+  .destiny-page-hero,
+  .destiny-panel {
+    padding: var(--space-md) !important;
+    border-radius: var(--radius-card) !important;
+  }
+
+  .celestial-boundary-strip { grid-template-columns: minmax(0, 1fr); }
+
+  .destiny-workbench--chart .destiny-route main:not(.portal-page) > div > section:first-child:not(.celestial-page-hero),
+  .destiny-workbench--time .destiny-route main:not(.portal-page) > div > section:first-child:not(.celestial-page-hero),
+  .destiny-workbench--oracle .destiny-route main:not(.portal-page) > div > section:first-child:not(.celestial-page-hero),
+  .destiny-workbench--archive .destiny-route main:not(.portal-page) > div > section:first-child:not(.celestial-page-hero),
+  .destiny-route .divination-page > div > div:first-child:not(.destiny-special-hero-wrap) {
+    min-height: 0;
+    padding-top: 15rem !important;
+    padding-right: var(--space-md) !important;
+  }
+
+  .destiny-workbench--chart .destiny-route main:not(.portal-page) > div > section:first-child:not(.celestial-page-hero)::after,
+  .destiny-workbench--time .destiny-route main:not(.portal-page) > div > section:first-child:not(.celestial-page-hero)::after,
+  .destiny-workbench--oracle .destiny-route main:not(.portal-page) > div > section:first-child:not(.celestial-page-hero)::after,
+  .destiny-workbench--archive .destiny-route main:not(.portal-page) > div > section:first-child:not(.celestial-page-hero)::after,
+  .destiny-route .divination-page > div > div:first-child:not(.destiny-special-hero-wrap)::after {
+    inset: 0 0 auto;
+    height: 14rem;
+  }
+
+  .destiny-workbench--chart .destiny-route main:not(.portal-page) > div > section:first-child:not(.celestial-page-hero)::before,
+  .destiny-workbench--time .destiny-route main:not(.portal-page) > div > section:first-child:not(.celestial-page-hero)::before,
+  .destiny-workbench--oracle .destiny-route main:not(.portal-page) > div > section:first-child:not(.celestial-page-hero)::before,
+  .destiny-workbench--archive .destiny-route main:not(.portal-page) > div > section:first-child:not(.celestial-page-hero)::before,
+  .destiny-route .divination-page > div > div:first-child:not(.destiny-special-hero-wrap)::before {
+    background: linear-gradient(180deg, transparent 0 8rem, var(--color-paper-2) 14rem);
+  }
+
+  .destiny-secondary-page > div {
+    padding-inline: 0 !important;
+    padding-block-start: var(--space-md) !important;
+  }
+
+  .destiny-secondary-page label[class*="w-24"] {
+    width: 5rem !important;
+    font-size: var(--text-sm) !important;
+  }
+
+  .destiny-secondary-page [style*="width: 560px"] {
+    width: min(100%, 560px) !important;
+    height: auto !important;
+    aspect-ratio: 16 / 9;
+  }
+
+  .destiny-secondary-page [style*="width: 560px"] video {
+    width: 100% !important;
+    height: 100% !important;
+  }
+
+  .destiny-app:not(.destiny-app--home) main h1 {
+    font-size: clamp(2rem, 11vw, 3.25rem) !important;
+  }
+
+  .destiny-app:not(.destiny-app--home) main [class*="grid-cols-2"],
+  .destiny-app:not(.destiny-app--home) main [class*="grid-cols-3"],
+  .destiny-app:not(.destiny-app--home) main [class*="grid-cols-4"],
+  .destiny-app:not(.destiny-app--home) main [class*="lg:grid-cols-"],
+  .destiny-app:not(.destiny-app--home) main [class*="md:grid-cols-"] {
+    min-width: 0;
+  }
+
+  .destiny-app:not(.destiny-app--home) table {
+    min-width: 42rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .destiny-app *,
+  .destiny-app *::before,
+  .destiny-app *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}

@@ -1,0 +1,4 @@
+const crypto=require('crypto');
+const isCheckoutReady=()=>process.env.BILLING_PROVIDER==='signed_redirect'&&Boolean(process.env.BILLING_CHECKOUT_BASE_URL&&process.env.BILLING_CHECKOUT_SECRET&&process.env.BILLING_WEBHOOK_SECRET&&process.env.BILLING_RETURN_URL);
+const createCheckoutSession=({order,product})=>{if(!isCheckoutReady())return null;const expiresAt=Date.now()+15*60_000;const fields={orderId:order.id,productId:product.id,amountMinor:product.amountMinor,currency:product.currency,expiresAt,returnUrl:process.env.BILLING_RETURN_URL};const payload=Buffer.from(JSON.stringify(fields)).toString('base64url');const signature=crypto.createHmac('sha256',process.env.BILLING_CHECKOUT_SECRET).update(payload).digest('hex');const url=new URL(process.env.BILLING_CHECKOUT_BASE_URL);url.searchParams.set('payload',payload);url.searchParams.set('signature',signature);return{checkoutUrl:url.toString(),expiresAt}}
+module.exports={createCheckoutSession,isCheckoutReady};

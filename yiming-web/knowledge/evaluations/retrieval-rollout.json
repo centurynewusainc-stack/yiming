@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "candidateEnabled": false,
+  "activeMode": "deterministic-topic-v1",
+  "candidateMode": "hybrid-metadata-v1",
+  "requiredMetrics": {
+    "recallAt3": 0.9,
+    "mrr": 0.82,
+    "forbiddenHitRate": 0,
+    "minimumImprovementOverBaseline": 0.02
+  },
+  "lastEvaluation": null,
+  "reason": "C2 研发完成前及 Z1 离线评测通过前，报告保持确定性主题匹配。"
+}

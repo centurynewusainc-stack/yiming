@@ -1,0 +1,67 @@
+name: Quality Gate
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: yiming_test
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres -d yiming_test"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+
+    env:
+      DATABASE_URL: postgres://postgres:postgres@127.0.0.1:5432/yiming_test
+      POSTGRES_TEST_URL: postgres://postgres:postgres@127.0.0.1:5432/yiming_test
+
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            backend/package-lock.json
+      - name: Install frontend and test dependencies
+        run: npm ci
+      - name: Install backend dependencies
+        run: npm ci --prefix backend
+      - name: Dependency vulnerability gate
+        run: |
+          npm audit --audit-level=high
+          npm audit --prefix backend --audit-level=high
+      - name: Verify deterministic knowledge artifacts
+        run: |
+          npm run knowledge:build
+          git diff --exit-code -- src/knowledge/generated/knowledge-chunks.json src/knowledge/generated/knowledge-topics.json
+      - name: Migrate test database
+        run: npm run db:migrate --prefix backend
+      - name: Verify production configuration contract
+        env:
+          NODE_ENV: production
+          DATA_STORE: postgres
+          ALLOWED_ORIGINS: https://yiming.example.test
+          TRUST_PROXY: "1"
+        run: npm run security:check --prefix backend
+      - name: Lint
+        run: npm run lint
+      - name: Method quality gate
+        run: npm run quality:check
+      - name: Full test suite, including PostgreSQL integration
+        run: npm run test
+      - name: Production build
+        run: npm run build

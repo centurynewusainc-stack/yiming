@@ -1,0 +1,77 @@
+@import '../../tokens.css';
+/* Hallmark · pre-emit critique: P5 H5 E5 S5 R5 V5 · genre: atmospheric · macrostructure: shared product rail · theme: studied-DNA (source: five user PNG pages) · nav: N2 · contrast/slop/responsive/mobile: pass */
+
+.product-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  height: 4.75rem;
+  display: grid;
+  grid-template-columns: minmax(11.25rem, .8fr) auto minmax(13.75rem, .8fr);
+  align-items: center;
+  gap: .75rem;
+  padding: 0 clamp(1.25rem, 2.4vw, 2.75rem);
+  border-bottom: 1px solid var(--destiny-rule-cool);
+  border-radius: 0 0 1.75rem 1.75rem;
+  color: var(--destiny-ink);
+  background: color-mix(in oklch, var(--destiny-paper) 92%, transparent);
+  box-shadow: 0 .75rem 2.5rem var(--color-shadow);
+  backdrop-filter: blur(18px);
+}
+.product-header__brand { width: fit-content; display: inline-flex; align-items: center; gap: .75rem; color: var(--destiny-gold); font-family: var(--destiny-font-display); font-size: clamp(1.05rem, 1.2vw, 1.38rem); font-weight: 700; white-space: nowrap; }
+.product-header__mark { position: relative; width: 2.75rem; height: 2.75rem; display: grid; place-items: center; border: 1px solid var(--destiny-rule); border-radius: 50%; }
+.product-header__mark svg { width: 1.75rem; height: 1.75rem; }
+.product-header__mark::after { position: absolute; width: 3.4rem; height: 1px; content: ''; background: var(--destiny-rule); transform: rotate(90deg); }
+.product-header__nav { height: 100%; display: flex; gap: clamp(.6rem, 1.15vw, 1.4rem); }
+.product-header__nav a { position: relative; min-width: max-content; display: grid; place-items: center; color: var(--destiny-ink-muted); font-size: clamp(.75rem, .85vw, .88rem); font-weight: 650; white-space: nowrap; transition: color 180ms ease-out; }
+.product-header__nav a:hover, .product-header__nav a:focus-visible, .product-header__nav a.is-active { color: var(--destiny-gold); }
+.product-header__nav a.is-active::after { position: absolute; bottom: 0; width: 2.65rem; height: 2px; content: ''; background: var(--destiny-gold); box-shadow: 0 0 .75rem color-mix(in oklch, var(--destiny-gold) 70%, transparent); }
+.product-header__actions { display: flex; align-items: center; justify-content: flex-end; gap: .75rem; }
+.product-header__upgrade, .product-header__capabilities { min-height: 2.5rem; padding: 0 1rem; display: inline-flex; align-items: center; gap: .5rem; border: 1px solid var(--destiny-rule); border-radius: 999px; color: var(--destiny-gold); background: var(--color-surface-inset); font-size: .8rem; font-weight: 700; white-space: nowrap; }
+.product-header__capabilities { color: var(--destiny-ink-muted); }
+.product-header__icon, .product-header__profile { min-height: 2.5rem; border-radius: 999px; color: var(--destiny-ink-muted); transition: color 180ms ease-out, background-color 180ms ease-out; }
+.product-header__icon { width: 2.5rem; display: grid; place-items: center; }
+.product-header__profile { display: inline-flex; align-items: center; gap: .5rem; padding: 0 .5rem 0 .25rem; white-space: nowrap; }
+.product-header__icon:hover, .product-header__profile:hover, .product-header__icon:focus-visible, .product-header__profile:focus-visible { color: var(--destiny-gold); background: var(--destiny-paper-soft); }
+.product-header__avatar { width: 2.4rem; height: 2.4rem; display: grid; place-items: center; border: 1px solid var(--destiny-gold-soft); border-radius: 50%; color: var(--destiny-gold); background: radial-gradient(circle at 35% 28%, var(--destiny-violet), var(--destiny-paper-soft) 68%); }
+.product-header__avatar svg { width: 1.75rem; height: 1.75rem; }
+.product-header__menu-button, .product-header__mobile-nav { display: none; }
+.product-header__capability-panel { position: absolute; top: calc(100% + var(--space-xs)); right: clamp(var(--space-sm), 3vw, var(--space-xl)); width: min(56rem, calc(100% - var(--space-lg))); display: grid; grid-template-columns: 1.15fr 1fr 1fr; gap: var(--space-xs); padding: var(--space-md); border: 1px solid var(--color-gold-edge); border-radius: var(--radius-panel); color: var(--color-ink); background: var(--surface-celestial); box-shadow: var(--shadow-panel); }
+.product-header__capability-panel::before { position: absolute; inset: 0 var(--space-xl) auto; height: var(--rule-thin); content: ''; background: var(--surface-gold-line); }
+.product-header__capability-panel section { min-width: 0; padding: var(--space-sm); border: 1px solid var(--color-rule-cool); border-radius: var(--radius-card); background: var(--color-surface-inset); }
+.product-header__capability-panel h2 { margin: 0 0 var(--space-sm); display: flex; align-items: center; gap: var(--space-2xs); color: var(--color-accent); font-family: var(--font-display); font-size: var(--text-lg); font-style: normal; }
+.product-header__capability-panel h2 svg { width: 1rem; }
+.product-header__capability-panel section > div { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-2xs); }
+.product-header__capability-panel a, .product-header__capability-panel button { min-height: 2.75rem; display: flex; align-items: center; gap: var(--space-2xs); padding-inline: var(--space-xs); border-radius: var(--radius-input); color: var(--color-ink-2); font-size: var(--text-sm); text-align: start; white-space: nowrap; }
+.product-header__capability-panel a:hover, .product-header__capability-panel a:focus-visible, .product-header__capability-panel button:hover, .product-header__capability-panel button:focus-visible { color: var(--color-accent); background: var(--color-paper-3); }
+.product-header__trust { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: var(--space-xs); padding: var(--space-xs) var(--space-sm); border-top: var(--rule-thin) solid var(--color-rule-cool); color: var(--color-ink-2); font-size: var(--text-xs); }
+.product-header__trust span { display: inline-flex; align-items: center; gap: var(--space-3xs); white-space: nowrap; }
+.product-header__trust strong { color: var(--color-accent); }
+
+@media (max-width: 67.99rem) {
+  .product-header { grid-template-columns: 1fr auto; }
+  .product-header__nav { display: none; }
+  .product-header__menu-button { display: grid; }
+  .product-header__mobile-nav { position: absolute; top: 4.75rem; right: 1rem; left: 1rem; padding: .75rem; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .5rem; border: 1px solid var(--destiny-rule); border-radius: 1rem; background: var(--destiny-paper-raised); box-shadow: 0 1.5rem 3rem var(--color-shadow); }
+  .product-header__mobile-nav a { min-height: 2.75rem; display: flex; align-items: center; justify-content: center; gap: .45rem; border-radius: .65rem; color: var(--destiny-ink-muted); font-size: .8rem; white-space: nowrap; }
+  .product-header__mobile-nav a:hover, .product-header__mobile-nav a:focus-visible, .product-header__mobile-nav a.is-active { color: var(--destiny-gold); background: var(--destiny-paper-soft); }
+}
+@media (max-width: 53.75rem) {
+  .product-header { height: 4.25rem; padding-inline: 1rem; border-radius: 0 0 1.25rem 1.25rem; }
+  .product-header__desktop { display: none !important; }
+  .product-header__upgrade { display: none; }
+  .product-header__capabilities span { display: none; }
+  .product-header__capabilities { width: 2.5rem; padding: 0; justify-content: center; }
+  .product-header__capability-panel { right: var(--space-sm); left: var(--space-sm); width: auto; grid-template-columns: minmax(0, 1fr); max-height: calc(100dvh - 6rem); overflow-y: auto; }
+  .product-header__mobile-nav { top: 4.4rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 32.5rem) {
+  .product-header__brand { font-size: 1rem; }
+  .product-header__mark { width: 2.2rem; height: 2.2rem; }
+  .product-header__profile { display: none; }
+}
+
+/* Pad 与 H5 已由 Rail / BottomTab 提供同源导航，避免出现双顶栏。 */
+@media (max-width: 79.99rem) {
+  .product-header { display: none; }
+}

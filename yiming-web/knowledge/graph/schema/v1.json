@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "policyVersion": "knowledge-graph-v1",
+  "entityTypes": ["method", "topic", "program_signal"],
+  "predicates": ["HAS_TOPIC", "EXPLAINED_BY", "RELATED_TO"],
+  "sourceTypes": ["reviewed_topic", "curated_schema"],
+  "reviewStatuses": ["draft", "reviewed", "published", "retired"],
+  "rules": {
+    "maxQueryDepth": 2,
+    "llmMayPublish": false,
+    "conclusionOutputAllowed": false,
+    "minimumPublishedSourceWeight": 0.7
+  }
+}

@@ -1,0 +1,214 @@
+/* Hallmark · pre-emit critique: P5 H5 E4 S5 R4 V5 · macrostructure: Workbench · genre: atmospheric · theme: studied-DNA · generated: imagegen, colour-graded in CSS · display: Songti SC · body: PingFang SC · nav: custom dashboard rail · footer: Ft5 · contrast/slop/responsive: pass */
+@import '../../tokens.css';
+
+.destiny-home { min-height: 100vh; position: relative; overflow-x: clip; background-color: var(--destiny-paper); background-image: linear-gradient(90deg, oklch(9% 0.025 285 / .26), transparent 52%, oklch(9% 0.025 285 / .06)), radial-gradient(circle at 50% 35%, transparent 0 24%, oklch(9% 0.025 285 / .1) 78%), url('/home/destiny-cosmos-desktop-optimized.jpg'); background-position: center top; background-size: 100% 100dvh, 100% 100dvh, 100vw 100dvh; background-repeat: no-repeat; background-attachment: fixed; color: var(--destiny-ink); font-family: var(--destiny-font-body); }
+.destiny-nav { height: 76px; padding: 0 clamp(20px, 2.4vw, 44px); display: grid; grid-template-columns: minmax(180px, .8fr) auto minmax(220px, .8fr); align-items: center; gap: var(--destiny-space-3); border-bottom: 1px solid var(--destiny-rule-cool); border-radius: 0 0 28px 28px; background: oklch(10% 0.025 285 / .84); backdrop-filter: blur(18px); position: relative; z-index: 20; }
+.destiny-brand { display: inline-flex; align-items: center; gap: var(--destiny-space-3); width: fit-content; color: var(--destiny-gold); font-family: var(--destiny-font-display); font-size: clamp(17px, 1.2vw, 22px); font-weight: 700; white-space: nowrap; }
+.destiny-brand-mark { width: 44px; height: 44px; display: grid; place-items: center; border: 1px solid var(--destiny-rule); border-radius: 50%; position: relative; }
+.destiny-brand-mark svg { width: 28px; height: 28px; }
+.destiny-brand-mark::after { content: ''; position: absolute; width: 54px; height: 1px; background: var(--destiny-rule); transform: rotate(90deg); }
+.destiny-nav-links { display: flex; align-self: stretch; gap: clamp(10px, 1.15vw, 22px); }
+.destiny-nav-links a { position: relative; display: grid; place-items: center; color: var(--destiny-ink-muted); font-size: clamp(12px, .85vw, 14px); font-weight: 650; white-space: nowrap; transition: color 180ms ease-out; }
+.destiny-nav-links a:hover, .destiny-nav-links a:focus-visible, .destiny-nav-links .is-active { color: var(--destiny-gold); }
+.destiny-nav-links .is-active::after { content: ''; position: absolute; bottom: 0; width: 42px; height: 2px; background: var(--destiny-gold); box-shadow: 0 0 12px color-mix(in oklch, var(--destiny-gold) 70%, transparent); }
+.destiny-nav-actions { display: flex; align-items: center; justify-content: flex-end; gap: var(--destiny-space-3); }
+.destiny-upgrade { min-height: 40px; padding: 0 18px; display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--destiny-rule); border-radius: 999px; color: var(--destiny-gold); background: oklch(20% 0.035 45 / .6); font-size: 13px; font-weight: 700; white-space: nowrap; transition: transform 180ms ease-out, background-color 180ms ease-out; }
+.destiny-upgrade:hover, .destiny-upgrade:focus-visible { transform: translateY(-2px); background: var(--destiny-paper-soft); }
+.destiny-icon-button, .destiny-profile-button { min-height: 40px; color: var(--destiny-ink-muted); border-radius: 999px; transition: color 180ms ease-out, background-color 180ms ease-out; }
+.destiny-icon-button { width: 40px; display: grid; place-items: center; }
+.destiny-profile-button { display: inline-flex; align-items: center; gap: 10px; padding: 0 8px 0 2px; white-space: nowrap; }
+.destiny-icon-button:hover, .destiny-profile-button:hover, .destiny-icon-button:focus-visible, .destiny-profile-button:focus-visible { color: var(--destiny-gold); background: var(--destiny-paper-soft); }
+.destiny-avatar { width: 38px; height: 38px; display: grid; place-items: center; border: 1px solid var(--destiny-gold-soft); border-radius: 50%; color: var(--destiny-gold); background: radial-gradient(circle at 35% 28%, var(--destiny-violet), var(--destiny-paper-soft) 68%); }
+.destiny-avatar svg { width: 28px; height: 28px; }
+.mobile-only, .destiny-mobile-menu { display: none; }
+
+.destiny-masthead { padding: 28px 24px 20px; text-align: center; }
+.destiny-masthead h1 { margin: 0; color: var(--destiny-gold); font-family: var(--destiny-font-display); font-size: clamp(52px, 5vw, 84px); font-weight: 700; letter-spacing: .015em; line-height: 1; text-shadow: 0 2px 20px oklch(78% 0.12 82 / .18); }
+.destiny-subtitle { margin: 18px auto 0; display: flex; align-items: center; justify-content: center; gap: 22px; color: var(--destiny-gold); font-family: var(--destiny-font-display); font-size: clamp(17px, 1.6vw, 25px); letter-spacing: .16em; }
+.destiny-subtitle span { width: clamp(70px, 10vw, 160px); height: 1px; background: linear-gradient(90deg, transparent, var(--destiny-gold-soft)); }
+.destiny-subtitle span:last-child { transform: rotate(180deg); }
+
+.destiny-dashboard { width: min(1840px, calc(100% - 48px)); margin: 0 auto; display: grid; grid-template-columns: minmax(390px, 1.08fr) minmax(500px, 1.16fr) minmax(360px, .9fr); gap: 16px; }
+.destiny-panel { min-width: 0; min-height: 472px; padding: 22px; border: 1px solid var(--destiny-rule); border-radius: var(--destiny-radius-md); background: linear-gradient(145deg, oklch(17% 0.03 286 / .9), oklch(12% 0.025 285 / .94)); backdrop-filter: blur(14px); }
+.destiny-panel-head { min-height: 32px; display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; }
+.destiny-panel-head h2 { margin: 0; display: flex; align-items: center; gap: 10px; color: var(--destiny-ink); font-family: var(--destiny-font-display); font-size: 21px; font-weight: 700; letter-spacing: .05em; }
+.destiny-panel-head h2 svg { color: var(--destiny-gold); }
+.destiny-heading-icon { width: 24px; height: 24px; flex: 0 0 auto; }
+.destiny-quiet-link { min-height: 32px; display: inline-flex; align-items: center; gap: 6px; padding: 0 12px; border: 1px solid var(--destiny-rule-cool); border-radius: 999px; color: var(--destiny-ink-muted); font-size: 12px; white-space: nowrap; }
+.destiny-quiet-link:hover, .destiny-quiet-link:focus-visible { color: var(--destiny-gold); border-color: var(--destiny-rule); }
+.destiny-tabs { margin-top: 12px; display: flex; gap: 6px; }
+.destiny-tabs button { padding: 7px 12px; border-radius: 999px; color: var(--destiny-ink-muted); font-size: 12px; white-space: nowrap; }
+.destiny-tabs button[aria-selected='true'] { color: var(--destiny-gold); background: oklch(24% 0.045 55 / .7); box-shadow: inset 0 0 0 1px var(--destiny-rule); }
+.destiny-chart-body { min-height: 298px; display: grid; grid-template-columns: 150px 1fr; align-items: center; gap: 10px; }
+.destiny-chart-meta { display: grid; gap: 6px; align-content: center; }
+.destiny-chart-meta > span { color: var(--destiny-ink-muted); font-size: 11px; letter-spacing: .16em; }
+.destiny-chart-meta strong { color: var(--destiny-gold); font-family: var(--destiny-font-display); font-size: 28px; }
+.destiny-chart-meta p { margin: 10px 0; color: var(--destiny-ink-muted); font-size: 12px; line-height: 1.8; }
+.destiny-chart-meta a { display: inline-flex; align-items: center; gap: 5px; color: var(--destiny-gold); font-size: 12px; font-weight: 700; }
+.destiny-wheel-wrap { width: min(100%, 310px); aspect-ratio: 1; justify-self: center; position: relative; display: grid; place-items: center; }
+.destiny-wheel-orbit { position: absolute; inset: 2%; border: 1px solid var(--destiny-rule); border-radius: 50%; animation: destiny-spin 28s linear infinite; }
+.destiny-wheel-orbit::before, .destiny-wheel-orbit::after { content: ''; position: absolute; inset: 8%; border: 1px dashed var(--destiny-rule-cool); border-radius: 50%; }
+.destiny-wheel-orbit::after { inset: 21%; border-style: solid; }
+.destiny-emblem { display: block; object-fit: contain; }
+.destiny-emblem-chart { width: 100%; aspect-ratio: 1; border-radius: 50%; mix-blend-mode: screen; filter: saturate(.82) contrast(1.06); animation: destiny-breathe 5.5s ease-in-out infinite; }
+.destiny-chart-foot { margin: 0 -10px -10px; padding-top: 14px; display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--destiny-rule-cool); }
+.destiny-chart-foot span { padding: 0 10px; display: grid; gap: 4px; color: var(--destiny-ink); font-size: 11px; text-align: center; border-right: 1px solid var(--destiny-rule-cool); }
+.destiny-chart-foot span:last-child { border: 0; }
+.destiny-chart-foot small { color: var(--destiny-ink-muted); font-size: 10px; }
+
+.destiny-orb { width: 30px; height: 30px; display: grid; place-items: center; color: var(--destiny-violet); animation: destiny-breathe 4.5s ease-in-out infinite; }
+.destiny-orb svg { width: 30px; height: 30px; filter: drop-shadow(0 0 7px color-mix(in oklch, var(--destiny-violet) 54%, transparent)); }
+.destiny-advisor-panel { display: flex; flex-direction: column; }
+.destiny-advisor-stage { flex: 1; min-height: 202px; position: relative; display: grid; place-content: center; text-align: center; overflow: hidden; }
+.destiny-advisor-stage h2 { margin: 0; position: relative; z-index: 1; font-family: var(--destiny-font-display); font-size: clamp(25px, 2vw, 34px); letter-spacing: .08em; }
+.destiny-advisor-stage p { margin: 12px auto 0; max-width: 480px; position: relative; z-index: 1; color: var(--destiny-ink-muted); font-size: 12px; line-height: 1.7; }
+.destiny-orbits { position: absolute; inset: 12% 3%; opacity: .72; }
+.destiny-orbits span { position: absolute; inset: 24% 8%; border: 1px solid oklch(65% .18 307 / .55); border-radius: 50%; transform: rotate(-8deg); animation: destiny-orbit 9s ease-in-out infinite; }
+.destiny-orbits span:nth-child(2) { inset: 32% 16%; transform: rotate(9deg); opacity: .6; animation-delay: -3s; }
+.destiny-orbits span:nth-child(3) { inset: 12% 24%; transform: rotate(84deg); opacity: .36; animation-delay: -6s; }
+.destiny-question-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.destiny-question-grid button { min-height: 36px; padding: 7px 12px; border: 1px solid var(--destiny-rule-cool); border-radius: 999px; color: var(--destiny-ink-muted); background: var(--destiny-paper-soft); font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; transition: border-color 180ms ease-out, color 180ms ease-out, transform 180ms ease-out; }
+.destiny-question-grid button:hover, .destiny-question-grid button:focus-visible { color: var(--destiny-gold); border-color: var(--destiny-rule); transform: translateY(-1px); }
+.destiny-ask-form { height: 62px; margin-top: 16px; padding: 8px 9px 8px 20px; display: flex; align-items: center; gap: 12px; border: 1px solid var(--destiny-rule); border-radius: 22px; background: oklch(17% .03 286 / .82); }
+.destiny-ask-form:focus-within { outline: 2px solid color-mix(in oklch, var(--destiny-violet) 65%, transparent); outline-offset: 2px; }
+.destiny-ask-form input { flex: 1; min-width: 0; border: 0; outline: 0; color: var(--destiny-ink) !important; background: transparent !important; box-shadow: none !important; font-size: 14px; }
+.destiny-ask-form input::placeholder { color: var(--destiny-ink-muted); }
+.destiny-ask-form button { width: 44px; height: 44px; flex: 0 0 auto; display: grid; place-items: center; border: 1px solid var(--destiny-gold-soft); border-radius: 50%; color: var(--destiny-ink); background: var(--destiny-violet); box-shadow: inset 0 0 14px oklch(92% .03 83 / .18); transition: transform 180ms ease-out; }
+.destiny-ask-form button:hover, .destiny-ask-form button:focus-visible { transform: rotate(-7deg) scale(1.04); }
+.destiny-disclaimer { margin: 12px 0 0; color: var(--destiny-ink-muted); font-size: 10px; text-align: center; }
+
+.destiny-date-head p { margin: 5px 0 0 30px; color: var(--destiny-ink-muted); font-size: 11px; font-variant-numeric: tabular-nums; }
+.destiny-status { display: grid; justify-items: end; gap: 2px; }
+.destiny-status span { color: var(--destiny-gold); font-family: var(--destiny-font-display); font-size: 18px; }
+.destiny-status small { color: var(--destiny-ink-muted); font-size: 10px; }
+.destiny-signal-section { margin-top: 14px; padding: 15px 16px; border: 1px solid var(--destiny-rule-cool); border-radius: var(--destiny-radius-sm); background: oklch(16% .03 286 / .68); }
+.destiny-signal-section h3 { margin: 0 0 10px; display: flex; align-items: center; gap: 8px; color: var(--destiny-gold); font-family: var(--destiny-font-display); font-size: 14px; }
+.destiny-signal-section strong { display: block; color: var(--destiny-ink); font-size: 13px; }
+.destiny-signal-section p { margin: 6px 0 0; color: var(--destiny-ink-muted); font-size: 11px; line-height: 1.7; }
+.destiny-signal-section small { display: block; margin-top: 7px; color: var(--destiny-ink-muted); font-size: 10px; line-height: 1.6; }
+.destiny-almanac-row h3 { margin-bottom: 12px; }
+.destiny-almanac-badge { width: 24px; height: 24px; display: grid; place-items: center; border-radius: 50%; font-family: var(--destiny-font-display); font-size: 14px; }
+.destiny-almanac-badge.is-suitable { color: var(--destiny-paper); background: var(--destiny-gold); }
+.destiny-almanac-badge.is-avoid { color: var(--destiny-ink); background: color-mix(in oklch, var(--destiny-violet) 52%, var(--destiny-paper-soft)); }
+.destiny-almanac-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.destiny-almanac-tags span { min-width: 52px; padding: 7px 10px; border: 1px solid var(--destiny-rule-cool); border-radius: 999px; color: var(--destiny-ink); background: color-mix(in oklch, var(--destiny-paper-soft) 78%, transparent); font-size: 11px; text-align: center; }
+.destiny-action-list { min-height: 105px; }
+.destiny-action-list p { display: flex; align-items: baseline; gap: 8px; }
+.destiny-action-list p span { width: 5px; height: 5px; flex: 0 0 auto; border-radius: 50%; background: var(--destiny-gold); }
+.destiny-action-list .is-empty span { background: var(--destiny-ink-muted); }
+.destiny-daily-note p { color: var(--destiny-ink); }
+.destiny-signal-cta { margin-top: 14px; display: inline-flex; align-items: center; gap: 7px; color: var(--destiny-gold); font-size: 12px; font-weight: 700; }
+
+.destiny-entry-grid { width: min(1840px, calc(100% - 48px)); margin: 16px auto 34px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.destiny-entry-card { min-height: 150px; padding: 14px 22px 14px 12px; display: grid; grid-template-columns: 42% minmax(0, 1fr); align-items: center; border: 1px solid var(--destiny-rule); border-radius: var(--destiny-radius-md); background: oklch(14% .028 286 / .9); overflow: hidden; transition: transform 200ms ease-out, background-color 200ms ease-out; }
+.destiny-entry-card:hover, .destiny-entry-card:focus-visible { transform: translateY(-3px); background: var(--destiny-paper-raised); }
+.destiny-entry-card .destiny-emblem { width: 100%; aspect-ratio: 1; mix-blend-mode: screen; filter: saturate(.8) contrast(1.08); animation: destiny-float 5.8s ease-in-out infinite; }
+.destiny-entry-destiny .destiny-emblem { width: 94%; justify-self: center; transform-origin: 47% 50%; }
+.destiny-entry-cycle .destiny-emblem { width: 92%; justify-self: center; transform-origin: 50% 48%; }
+.destiny-entry-career .destiny-emblem { width: 90%; justify-self: center; transform-origin: 52% 50%; }
+.destiny-entry-relationship .destiny-emblem { width: 100%; justify-self: center; }
+.destiny-entry-card:nth-child(2) .destiny-emblem { animation-delay: -1.4s; }
+.destiny-entry-card:nth-child(3) .destiny-emblem { animation-delay: -2.8s; }
+.destiny-entry-card:nth-child(4) .destiny-emblem { animation-delay: -4.2s; }
+.destiny-entry-card h2 { margin: 0; font-family: var(--destiny-font-display); font-size: clamp(18px, 1.4vw, 24px); }
+.destiny-entry-card p { margin: 9px 0 11px; color: var(--destiny-ink-muted); font-size: 11px; line-height: 1.6; }
+.destiny-entry-card span { display: inline-flex; align-items: center; gap: 7px; color: var(--destiny-gold); font-size: 12px; }
+.destiny-footer { width: min(1840px, calc(100% - 48px)); margin: 0 auto; padding: 40px 0 28px; border-top: 1px solid var(--destiny-rule-cool); }
+.destiny-footer > p { width: 100%; max-width: none; margin: 0; font-family: var(--destiny-font-display); font-size: clamp(9.5px, 3.35vw, 50px); line-height: 1.15; text-align: center; white-space: nowrap; }
+.destiny-footer > div { margin-top: 28px; padding-top: 14px; display: flex; align-items: center; gap: 22px; border-top: 1px solid var(--destiny-rule-cool); color: var(--destiny-ink-muted); font-size: 11px; }
+.destiny-footer a, .destiny-footer button { display: inline-flex; align-items: center; gap: 6px; color: inherit; white-space: nowrap; }
+.destiny-footer a:hover, .destiny-footer button:hover, .destiny-footer a:focus-visible, .destiny-footer button:focus-visible { color: var(--destiny-gold); }
+.destiny-home :focus-visible { outline: 2px solid var(--destiny-gold); outline-offset: 3px; }
+
+/* 收口层：让首页与二级页共享同一套古金与星紫秩序。 */
+.destiny-panel,
+.destiny-entry-card { border-color: var(--color-gold-edge); background: var(--surface-celestial); box-shadow: var(--shadow-panel); }
+.destiny-advisor-panel { background: var(--surface-oracle); }
+.destiny-panel::before,
+.destiny-entry-card::before { content: ''; position: absolute; inset: 0 var(--space-xl) auto; height: var(--rule-thin); pointer-events: none; background: var(--surface-gold-line); }
+.destiny-panel,
+.destiny-entry-card { position: relative; }
+.destiny-panel h2,
+.destiny-entry-card h2 { color: var(--color-ink); font-style: normal; }
+.destiny-chart-meta p,
+.destiny-entry-card p,
+.destiny-advisor-stage p,
+.destiny-disclaimer { color: var(--color-ink-2); }
+.destiny-entry-card:hover,
+.destiny-entry-card:focus-visible { border-color: var(--color-gold-edge-strong); background: var(--color-surface-gilded); }
+.destiny-footer > p { color: var(--color-accent); }
+.destiny-footer > div { justify-content: flex-end; }
+
+@keyframes destiny-spin { to { transform: rotate(360deg); } }
+@keyframes destiny-breathe { 0%, 100% { opacity: .82; transform: scale(.985); } 50% { opacity: 1; transform: scale(1.015); } }
+@keyframes destiny-orbit { 0%, 100% { opacity: .3; transform: rotate(-8deg) scale(.96); } 50% { opacity: .8; transform: rotate(-2deg) scale(1.03); } }
+@keyframes destiny-float { 0%, 100% { transform: translateY(2px); opacity: .88; } 50% { transform: translateY(-4px); opacity: 1; } }
+
+@media (max-width: 1279.98px) {
+  .destiny-home { background-image: linear-gradient(90deg, oklch(9% 0.025 285 / .26), transparent 52%, oklch(9% 0.025 285 / .06)), radial-gradient(circle at 50% 35%, transparent 0 24%, oklch(9% 0.025 285 / .1) 78%), url('/home/destiny-cosmos-desktop-optimized.jpg'); }
+  .destiny-nav { grid-template-columns: 1fr auto; }
+  .destiny-nav-links { display: none; }
+  .destiny-nav-actions > .mobile-only { display: grid; }
+  .destiny-mobile-menu { position: absolute; left: 16px; right: 16px; top: 76px; padding: 10px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; border: 1px solid var(--destiny-rule); border-radius: 16px; background: var(--destiny-paper-raised); }
+  .destiny-mobile-menu a { min-height: 42px; display: flex; align-items: center; justify-content: center; gap: 7px; border-radius: 10px; color: var(--destiny-ink-muted); font-size: 13px; white-space: nowrap; }
+  .destiny-mobile-menu a:hover, .destiny-mobile-menu a:focus-visible { color: var(--destiny-gold); background: var(--destiny-paper-soft); }
+  .destiny-dashboard { grid-template-columns: 1fr 1.08fr; }
+  .destiny-signal-panel { grid-column: 1 / -1; min-height: auto; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; }
+  .destiny-signal-panel > * { margin-top: 0; }
+  .destiny-date-head { grid-column: 1 / -1; }
+  .destiny-signal-cta { align-self: center; justify-self: end; grid-column: 3; }
+  .destiny-entry-card { grid-template-columns: 38% 1fr; }
+}
+
+@media (max-width: 860px) {
+  .destiny-home { background-image: linear-gradient(180deg, oklch(9% 0.025 285 / .16), transparent 28%, oklch(9% 0.025 285 / .24)), url('/home/destiny-cosmos-mobile-optimized.jpg'); background-attachment: scroll; }
+  .desktop-only { display: none !important; }
+  .mobile-only { display: grid; }
+  .destiny-nav { height: 68px; padding: 0 16px; border-radius: 0 0 20px 20px; }
+  .destiny-brand-mark { width: 38px; height: 38px; }
+  .destiny-upgrade { display: none; }
+  .destiny-nav-actions .mobile-only { color: var(--destiny-gold); border: 1px solid var(--destiny-rule); background: var(--destiny-paper-raised); }
+  .destiny-mobile-menu { top: 72px; }
+  .destiny-masthead { padding-top: 30px; }
+  .destiny-masthead h1 { font-size: clamp(42px, 12vw, 68px); }
+  .destiny-dashboard { width: calc(100% - 28px); grid-template-columns: 1fr; }
+  .destiny-panel { min-height: auto; }
+  .destiny-chart-panel { min-height: 455px; }
+  .destiny-advisor-panel { min-height: 470px; }
+  .destiny-signal-panel { grid-column: auto; display: block; }
+  .destiny-signal-panel > * { margin-top: 14px; }
+  .destiny-signal-panel .destiny-date-head { margin-top: 0; }
+  .destiny-entry-grid { width: calc(100% - 28px); grid-template-columns: 1fr 1fr; }
+  .destiny-footer { width: calc(100% - 28px); }
+}
+
+@media (max-width: 520px) {
+  .destiny-brand { font-size: 16px; }
+  .destiny-brand-mark { width: 34px; height: 34px; }
+  .destiny-profile-button { display: none; }
+  .destiny-mobile-menu { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .destiny-masthead { padding: 26px 14px 18px; }
+  .destiny-masthead h1 { font-size: 40px; }
+  .destiny-subtitle { gap: 10px; font-size: 14px; letter-spacing: .1em; }
+  .destiny-subtitle span { width: 34px; }
+  .destiny-panel { padding: 18px; }
+  .destiny-panel-head h2 { font-size: 18px; }
+  .destiny-quiet-link { padding-inline: 9px; }
+  .destiny-tabs { overflow-x: auto; scrollbar-width: none; }
+  .destiny-chart-body { min-height: 340px; grid-template-columns: 1fr; }
+  .destiny-chart-meta { order: 2; text-align: center; }
+  .destiny-chart-meta p { max-width: 30ch; margin-inline: auto; }
+  .destiny-chart-meta a { justify-content: center; }
+  .destiny-wheel-wrap { width: 230px; }
+  .destiny-chart-foot { margin-top: 12px; }
+  .destiny-chart-foot span { font-size: 10px; }
+  .destiny-question-grid { grid-template-columns: 1fr; }
+  .destiny-advisor-stage { min-height: 190px; }
+  .destiny-entry-grid { grid-template-columns: 1fr; }
+  .destiny-entry-card { min-height: 132px; grid-template-columns: 120px 1fr; }
+  .destiny-footer > div { flex-wrap: wrap; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .destiny-home *, .destiny-home *::before, .destiny-home *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}

@@ -1,0 +1,1737 @@
+{
+  "schemaVersion": 1,
+  "policyVersion": "knowledge-graph-v1",
+  "buildId": "graph_95b117d33860916b7f6e",
+  "generatedAt": "deterministic",
+  "rules": {
+    "maxQueryDepth": 2,
+    "llmMayPublish": false,
+    "conclusionOutputAllowed": false,
+    "minimumPublishedSourceWeight": 0.7
+  },
+  "entities": [
+    {
+      "id": "method.bazi",
+      "entityType": "method",
+      "label": "bazi",
+      "domain": "bazi",
+      "version": "knowledge-graph-v1",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "bazi.day-master-strength",
+      "entityType": "topic",
+      "label": "日主强弱判断",
+      "domain": "bazi",
+      "version": "193b8e816232c99b",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.bazi.c5c0c52152cb",
+      "entityType": "program_signal",
+      "label": "日主强弱",
+      "domain": "bazi",
+      "version": "193b8e816232c99b",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.bazi.4aaa99c07eb3",
+      "entityType": "program_signal",
+      "label": "月令",
+      "domain": "bazi",
+      "version": "193b8e816232c99b",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.bazi.4953be48806b",
+      "entityType": "program_signal",
+      "label": "通根",
+      "domain": "bazi",
+      "version": "193b8e816232c99b",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "bazi.five-elements-balance",
+      "entityType": "topic",
+      "label": "五行旺衰与平衡",
+      "domain": "bazi",
+      "version": "f85664058c5cc99f",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.bazi.3de59c6f6388",
+      "entityType": "program_signal",
+      "label": "五行分布",
+      "domain": "bazi",
+      "version": "f85664058c5cc99f",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.bazi.612ff0b6d889",
+      "entityType": "program_signal",
+      "label": "旺衰",
+      "domain": "bazi",
+      "version": "f85664058c5cc99f",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "bazi.hidden-stems-roots",
+      "entityType": "topic",
+      "label": "藏干与通根",
+      "domain": "bazi",
+      "version": "c98449b7dcc3a8a6",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.bazi.da17b1ce1fa9",
+      "entityType": "program_signal",
+      "label": "藏干",
+      "domain": "bazi",
+      "version": "c98449b7dcc3a8a6",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "bazi.ten-gods-basics",
+      "entityType": "topic",
+      "label": "十神基础角色",
+      "domain": "bazi",
+      "version": "2196c0757cebed52",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.bazi.f77baa5067c1",
+      "entityType": "program_signal",
+      "label": "十神",
+      "domain": "bazi",
+      "version": "2196c0757cebed52",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.bazi.61cf57510193",
+      "entityType": "program_signal",
+      "label": "月柱十神",
+      "domain": "bazi",
+      "version": "2196c0757cebed52",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "bazi.timing-phase-judgment",
+      "entityType": "topic",
+      "label": "阶段与时机判断",
+      "domain": "bazi",
+      "version": "fbba6437f5bbb40f",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.bazi.1fdfbd5f2190",
+      "entityType": "program_signal",
+      "label": "当前大运",
+      "domain": "bazi",
+      "version": "fbba6437f5bbb40f",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.bazi.0e3b5dc348b1",
+      "entityType": "program_signal",
+      "label": "当前流年",
+      "domain": "bazi",
+      "version": "fbba6437f5bbb40f",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.bazi.735003a4a32c",
+      "entityType": "program_signal",
+      "label": "冲合刑害半合",
+      "domain": "bazi",
+      "version": "fbba6437f5bbb40f",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "bazi.useful-god-direction",
+      "entityType": "topic",
+      "label": "用神与喜忌方向",
+      "domain": "bazi",
+      "version": "7d8b5df028dbfe09",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.bazi.5de485663421",
+      "entityType": "program_signal",
+      "label": "用神方向",
+      "domain": "bazi",
+      "version": "7d8b5df028dbfe09",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.bazi.6c897c2539a9",
+      "entityType": "program_signal",
+      "label": "喜忌",
+      "domain": "bazi",
+      "version": "7d8b5df028dbfe09",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "method.liuyao",
+      "entityType": "method",
+      "label": "liuyao",
+      "domain": "liuyao",
+      "version": "knowledge-graph-v1",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "liuyao.moving-day-relations",
+      "entityType": "topic",
+      "label": "动变与日月生克",
+      "domain": "liuyao",
+      "version": "92a42f4d7bbdf8bc",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.liuyao.bb5060713d33",
+      "entityType": "program_signal",
+      "label": "动爻",
+      "domain": "liuyao",
+      "version": "92a42f4d7bbdf8bc",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.liuyao.67fe52c7801c",
+      "entityType": "program_signal",
+      "label": "化进化退",
+      "domain": "liuyao",
+      "version": "92a42f4d7bbdf8bc",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.liuyao.3ceb598b1908",
+      "entityType": "program_signal",
+      "label": "日月生克",
+      "domain": "liuyao",
+      "version": "92a42f4d7bbdf8bc",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "liuyao.six-relations-spirits",
+      "entityType": "topic",
+      "label": "六亲六神读法",
+      "domain": "liuyao",
+      "version": "6b226087926211b1",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.liuyao.fd966a7325a7",
+      "entityType": "program_signal",
+      "label": "六亲",
+      "domain": "liuyao",
+      "version": "6b226087926211b1",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.liuyao.803e08978ba1",
+      "entityType": "program_signal",
+      "label": "六神",
+      "domain": "liuyao",
+      "version": "6b226087926211b1",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "liuyao.world-response-use-god",
+      "entityType": "topic",
+      "label": "世应与用神",
+      "domain": "liuyao",
+      "version": "9c21074011074e2d",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.liuyao.f8cfa856ed5a",
+      "entityType": "program_signal",
+      "label": "世爻",
+      "domain": "liuyao",
+      "version": "9c21074011074e2d",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.liuyao.0b4a3a8bc7c2",
+      "entityType": "program_signal",
+      "label": "应爻",
+      "domain": "liuyao",
+      "version": "9c21074011074e2d",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.liuyao.73d98511c378",
+      "entityType": "program_signal",
+      "label": "用神",
+      "domain": "liuyao",
+      "version": "9c21074011074e2d",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "liuyao.yingqi-window",
+      "entityType": "topic",
+      "label": "应期观察窗口",
+      "domain": "liuyao",
+      "version": "48709decffc5534a",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.liuyao.4feea3b193fd",
+      "entityType": "program_signal",
+      "label": "应期",
+      "domain": "liuyao",
+      "version": "48709decffc5534a",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.liuyao.90a99289ecd9",
+      "entityType": "program_signal",
+      "label": "观察窗口",
+      "domain": "liuyao",
+      "version": "48709decffc5534a",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "method.qimen",
+      "entityType": "method",
+      "label": "qimen",
+      "domain": "qimen",
+      "version": "knowledge-graph-v1",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "qimen.action-window",
+      "entityType": "topic",
+      "label": "奇门行动窗口",
+      "domain": "qimen",
+      "version": "47bac347ff559028",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.qimen.70b2d11f6fa2",
+      "entityType": "program_signal",
+      "label": "门迫",
+      "domain": "qimen",
+      "version": "47bac347ff559028",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.qimen.820dc4febc8c",
+      "entityType": "program_signal",
+      "label": "星迫",
+      "domain": "qimen",
+      "version": "47bac347ff559028",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.qimen.839de8b09dbe",
+      "entityType": "program_signal",
+      "label": "击刑",
+      "domain": "qimen",
+      "version": "47bac347ff559028",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.qimen.73fd83bdda2c",
+      "entityType": "program_signal",
+      "label": "入墓",
+      "domain": "qimen",
+      "version": "47bac347ff559028",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "qimen.duty-and-useful-palace",
+      "entityType": "topic",
+      "label": "值符值使与用神宫",
+      "domain": "qimen",
+      "version": "577f90c758258581",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.qimen.0d7b65d879d3",
+      "entityType": "program_signal",
+      "label": "值符",
+      "domain": "qimen",
+      "version": "577f90c758258581",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.qimen.8071d5b23c76",
+      "entityType": "program_signal",
+      "label": "值使",
+      "domain": "qimen",
+      "version": "577f90c758258581",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.qimen.f28f6ebaf1dd",
+      "entityType": "program_signal",
+      "label": "用神宫",
+      "domain": "qimen",
+      "version": "577f90c758258581",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "qimen.escape-bureau",
+      "entityType": "topic",
+      "label": "阴阳遁与局数",
+      "domain": "qimen",
+      "version": "62d14ef0ee671fb1",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.qimen.b1330fc737d4",
+      "entityType": "program_signal",
+      "label": "阴遁",
+      "domain": "qimen",
+      "version": "62d14ef0ee671fb1",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.qimen.352dff572f1c",
+      "entityType": "program_signal",
+      "label": "阳遁",
+      "domain": "qimen",
+      "version": "62d14ef0ee671fb1",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.qimen.e552aaac11b5",
+      "entityType": "program_signal",
+      "label": "局数",
+      "domain": "qimen",
+      "version": "62d14ef0ee671fb1",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "qimen.palace-fly-reading",
+      "entityType": "topic",
+      "label": "九宫飞布读法",
+      "domain": "qimen",
+      "version": "3dad5b022027bd15",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.qimen.5ba19d1281ad",
+      "entityType": "program_signal",
+      "label": "九宫",
+      "domain": "qimen",
+      "version": "3dad5b022027bd15",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.qimen.4dd3bf72cd20",
+      "entityType": "program_signal",
+      "label": "天地盘",
+      "domain": "qimen",
+      "version": "3dad5b022027bd15",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.qimen.c653d0ebb8b5",
+      "entityType": "program_signal",
+      "label": "落宫",
+      "domain": "qimen",
+      "version": "3dad5b022027bd15",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "method.zhougong",
+      "entityType": "method",
+      "label": "zhougong",
+      "domain": "zhougong",
+      "version": "knowledge-graph-v1",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "zhougong.dream-core-signals",
+      "entityType": "topic",
+      "label": "梦境核心信号",
+      "domain": "zhougong",
+      "version": "324aedcf99f6ca79",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.zhougong.d177d429cdcd",
+      "entityType": "program_signal",
+      "label": "核心意象",
+      "domain": "zhougong",
+      "version": "324aedcf99f6ca79",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.zhougong.372b6589d732",
+      "entityType": "program_signal",
+      "label": "梦境主题",
+      "domain": "zhougong",
+      "version": "324aedcf99f6ca79",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.zhougong.70e54de4b863",
+      "entityType": "program_signal",
+      "label": "情绪底色",
+      "domain": "zhougong",
+      "version": "324aedcf99f6ca79",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "method.palmistry",
+      "entityType": "method",
+      "label": "palmistry",
+      "domain": "palmistry",
+      "version": "knowledge-graph-v1",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "palmistry.main-lines-pressure",
+      "entityType": "topic",
+      "label": "掌纹主线与压力边界",
+      "domain": "palmistry",
+      "version": "800cf31c9bfb1ca4",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.palmistry.4641b079bea5",
+      "entityType": "program_signal",
+      "label": "生命线",
+      "domain": "palmistry",
+      "version": "800cf31c9bfb1ca4",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.palmistry.7aab2d3786a0",
+      "entityType": "program_signal",
+      "label": "智慧线",
+      "domain": "palmistry",
+      "version": "800cf31c9bfb1ca4",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.palmistry.545ffa421988",
+      "entityType": "program_signal",
+      "label": "感情线",
+      "domain": "palmistry",
+      "version": "800cf31c9bfb1ca4",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "method.ziwei",
+      "entityType": "method",
+      "label": "ziwei",
+      "domain": "ziwei",
+      "version": "knowledge-graph-v1",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "ziwei.time-school-policy",
+      "entityType": "topic",
+      "label": "紫微时间与流派政策",
+      "domain": "ziwei",
+      "version": "b1e973ad642deb94",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.ziwei.9386f282e1fe",
+      "entityType": "program_signal",
+      "label": "闰月政策",
+      "domain": "ziwei",
+      "version": "b1e973ad642deb94",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.ziwei.83329daf363b",
+      "entityType": "program_signal",
+      "label": "子初换日",
+      "domain": "ziwei",
+      "version": "b1e973ad642deb94",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.ziwei.16589ad97775",
+      "entityType": "program_signal",
+      "label": "太阳时比较",
+      "domain": "ziwei",
+      "version": "b1e973ad642deb94",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "method.astrology",
+      "entityType": "method",
+      "label": "astrology",
+      "domain": "astrology",
+      "version": "knowledge-graph-v1",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "astrology.ephemeris-boundary",
+      "entityType": "topic",
+      "label": "占星历书与边界政策",
+      "domain": "astrology",
+      "version": "c2a8a59dd89f1b31",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.astrology.3e2f1db8e04f",
+      "entityType": "program_signal",
+      "label": "天文历书",
+      "domain": "astrology",
+      "version": "c2a8a59dd89f1b31",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.astrology.f3dd01ae5e38",
+      "entityType": "program_signal",
+      "label": "恒星时",
+      "domain": "astrology",
+      "version": "c2a8a59dd89f1b31",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.astrology.aa3edff13b0d",
+      "entityType": "program_signal",
+      "label": "行星矩阵",
+      "domain": "astrology",
+      "version": "c2a8a59dd89f1b31",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.astrology.5a2ae941d27d",
+      "entityType": "program_signal",
+      "label": "相位",
+      "domain": "astrology",
+      "version": "c2a8a59dd89f1b31",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "method.human-design",
+      "entityType": "method",
+      "label": "human-design",
+      "domain": "human-design",
+      "version": "knowledge-graph-v1",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "human-design.bodygraph-boundary",
+      "entityType": "topic",
+      "label": "人类图结构候选边界",
+      "domain": "human-design",
+      "version": "ac0bd1c41e7046d7",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.human-design.dd1286c29e9b",
+      "entityType": "program_signal",
+      "label": "激活",
+      "domain": "human-design",
+      "version": "ac0bd1c41e7046d7",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.human-design.0c04098e48ab",
+      "entityType": "program_signal",
+      "label": "通道",
+      "domain": "human-design",
+      "version": "ac0bd1c41e7046d7",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.human-design.260cca3889c2",
+      "entityType": "program_signal",
+      "label": "中心",
+      "domain": "human-design",
+      "version": "ac0bd1c41e7046d7",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.human-design.ba40014ff496",
+      "entityType": "program_signal",
+      "label": "类型",
+      "domain": "human-design",
+      "version": "ac0bd1c41e7046d7",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "signal.human-design.864b16ab7547",
+      "entityType": "program_signal",
+      "label": "权威",
+      "domain": "human-design",
+      "version": "ac0bd1c41e7046d7",
+      "reviewStatus": "reviewed"
+    }
+  ],
+  "sources": [
+    {
+      "id": "source.bazi.day-master-strength",
+      "sourceType": "reviewed_topic",
+      "sourceRef": "bazi.day-master-strength",
+      "version": "193b8e816232c99b",
+      "weight": 0.8,
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "source.bazi.five-elements-balance",
+      "sourceType": "reviewed_topic",
+      "sourceRef": "bazi.five-elements-balance",
+      "version": "f85664058c5cc99f",
+      "weight": 0.8,
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "source.bazi.hidden-stems-roots",
+      "sourceType": "reviewed_topic",
+      "sourceRef": "bazi.hidden-stems-roots",
+      "version": "c98449b7dcc3a8a6",
+      "weight": 0.8,
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "source.bazi.ten-gods-basics",
+      "sourceType": "reviewed_topic",
+      "sourceRef": "bazi.ten-gods-basics",
+      "version": "2196c0757cebed52",
+      "weight": 0.8,
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "source.bazi.timing-phase-judgment",
+      "sourceType": "reviewed_topic",
+      "sourceRef": "bazi.timing-phase-judgment",
+      "version": "fbba6437f5bbb40f",
+      "weight": 0.8,
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "source.bazi.useful-god-direction",
+      "sourceType": "reviewed_topic",
+      "sourceRef": "bazi.useful-god-direction",
+      "version": "7d8b5df028dbfe09",
+      "weight": 0.8,
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "source.liuyao.moving-day-relations",
+      "sourceType": "reviewed_topic",
+      "sourceRef": "liuyao.moving-day-relations",
+      "version": "92a42f4d7bbdf8bc",
+      "weight": 0.8,
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "source.liuyao.six-relations-spirits",
+      "sourceType": "reviewed_topic",
+      "sourceRef": "liuyao.six-relations-spirits",
+      "version": "6b226087926211b1",
+      "weight": 0.8,
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "source.liuyao.world-response-use-god",
+      "sourceType": "reviewed_topic",
+      "sourceRef": "liuyao.world-response-use-god",
+      "version": "9c21074011074e2d",
+      "weight": 0.8,
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "source.liuyao.yingqi-window",
+      "sourceType": "reviewed_topic",
+      "sourceRef": "liuyao.yingqi-window",
+      "version": "48709decffc5534a",
+      "weight": 0.8,
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "source.qimen.action-window",
+      "sourceType": "reviewed_topic",
+      "sourceRef": "qimen.action-window",
+      "version": "47bac347ff559028",
+      "weight": 0.8,
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "source.qimen.duty-and-useful-palace",
+      "sourceType": "reviewed_topic",
+      "sourceRef": "qimen.duty-and-useful-palace",
+      "version": "577f90c758258581",
+      "weight": 0.8,
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "source.qimen.escape-bureau",
+      "sourceType": "reviewed_topic",
+      "sourceRef": "qimen.escape-bureau",
+      "version": "62d14ef0ee671fb1",
+      "weight": 0.8,
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "source.qimen.palace-fly-reading",
+      "sourceType": "reviewed_topic",
+      "sourceRef": "qimen.palace-fly-reading",
+      "version": "3dad5b022027bd15",
+      "weight": 0.8,
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "source.zhougong.dream-core-signals",
+      "sourceType": "reviewed_topic",
+      "sourceRef": "zhougong.dream-core-signals",
+      "version": "324aedcf99f6ca79",
+      "weight": 0.8,
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "source.palmistry.main-lines-pressure",
+      "sourceType": "reviewed_topic",
+      "sourceRef": "palmistry.main-lines-pressure",
+      "version": "800cf31c9bfb1ca4",
+      "weight": 0.8,
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "source.ziwei.time-school-policy",
+      "sourceType": "reviewed_topic",
+      "sourceRef": "ziwei.time-school-policy",
+      "version": "b1e973ad642deb94",
+      "weight": 0.8,
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "source.astrology.ephemeris-boundary",
+      "sourceType": "reviewed_topic",
+      "sourceRef": "astrology.ephemeris-boundary",
+      "version": "c2a8a59dd89f1b31",
+      "weight": 0.8,
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "source.human-design.bodygraph-boundary",
+      "sourceType": "reviewed_topic",
+      "sourceRef": "human-design.bodygraph-boundary",
+      "version": "ac0bd1c41e7046d7",
+      "weight": 0.8,
+      "reviewStatus": "reviewed"
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim.bazi.day-master-strength",
+      "statement": "日主强弱用于结构路由，不能直接外推人生吉凶。",
+      "sourceId": "source.bazi.day-master-strength",
+      "confidence": 0.8,
+      "conflictGroup": null,
+      "version": "193b8e816232c99b",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "claim.bazi.five-elements-balance",
+      "statement": "五行分布必须结合月令与全盘结构解释。",
+      "sourceId": "source.bazi.five-elements-balance",
+      "confidence": 0.8,
+      "conflictGroup": null,
+      "version": "f85664058c5cc99f",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "claim.bazi.hidden-stems-roots",
+      "statement": "藏干与通根属于日主力量的程序事实证据。",
+      "sourceId": "source.bazi.hidden-stems-roots",
+      "confidence": 0.8,
+      "conflictGroup": null,
+      "version": "c98449b7dcc3a8a6",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "claim.bazi.ten-gods-basics",
+      "statement": "十神需要按议题消歧，不能作为固定人格标签。",
+      "sourceId": "source.bazi.ten-gods-basics",
+      "confidence": 0.8,
+      "conflictGroup": null,
+      "version": "2196c0757cebed52",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "claim.bazi.timing-phase-judgment",
+      "statement": "大运流年提供阶段坐标，不构成每日吉凶或必然应期。",
+      "sourceId": "source.bazi.timing-phase-judgment",
+      "confidence": 0.8,
+      "conflictGroup": null,
+      "version": "fbba6437f5bbb40f",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "claim.bazi.useful-god-direction",
+      "statement": "用神方向必须建立在程序盘面与强弱证据上。",
+      "sourceId": "source.bazi.useful-god-direction",
+      "confidence": 0.8,
+      "conflictGroup": null,
+      "version": "7d8b5df028dbfe09",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "claim.liuyao.moving-day-relations",
+      "statement": "动变与日月关系用于描述变化节奏，不作必然成败。",
+      "sourceId": "source.liuyao.moving-day-relations",
+      "confidence": 0.8,
+      "conflictGroup": null,
+      "version": "92a42f4d7bbdf8bc",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "claim.liuyao.six-relations-spirits",
+      "statement": "六亲为角色主线，六神只作气氛辅助。",
+      "sourceId": "source.liuyao.six-relations-spirits",
+      "confidence": 0.8,
+      "conflictGroup": null,
+      "version": "6b226087926211b1",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "claim.liuyao.world-response-use-god",
+      "statement": "世应与用神必须使用程序选取结果，不得凭模型改算。",
+      "sourceId": "source.liuyao.world-response-use-god",
+      "confidence": 0.8,
+      "conflictGroup": null,
+      "version": "9c21074011074e2d",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "claim.liuyao.yingqi-window",
+      "statement": "应期只表达可验证时间窗口，不给必然日期。",
+      "sourceId": "source.liuyao.yingqi-window",
+      "confidence": 0.8,
+      "conflictGroup": null,
+      "version": "48709decffc5534a",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "claim.qimen.action-window",
+      "statement": "格局关系转化为试探与加减压动作，不作绝对吉凶。",
+      "sourceId": "source.qimen.action-window",
+      "confidence": 0.8,
+      "conflictGroup": null,
+      "version": "47bac347ff559028",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "claim.qimen.duty-and-useful-palace",
+      "statement": "值符值使与用神宫必须以程序飞宫结果为准。",
+      "sourceId": "source.qimen.duty-and-useful-palace",
+      "confidence": 0.8,
+      "conflictGroup": null,
+      "version": "577f90c758258581",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "claim.qimen.escape-bureau",
+      "statement": "阴阳遁与局数属于计算政策事实，解释层不得改排。",
+      "sourceId": "source.qimen.escape-bureau",
+      "confidence": 0.8,
+      "conflictGroup": null,
+      "version": "62d14ef0ee671fb1",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "claim.qimen.palace-fly-reading",
+      "statement": "九宫飞布必须来自确定性程序，不能由模型补盘。",
+      "sourceId": "source.qimen.palace-fly-reading",
+      "confidence": 0.8,
+      "conflictGroup": null,
+      "version": "3dad5b022027bd15",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "claim.zhougong.dream-core-signals",
+      "statement": "梦境信号是象征提醒与醒后状态线索，不是预言。",
+      "sourceId": "source.zhougong.dream-core-signals",
+      "confidence": 0.8,
+      "conflictGroup": null,
+      "version": "324aedcf99f6ca79",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "claim.palmistry.main-lines-pressure",
+      "statement": "掌纹主线只作节奏与边界提醒，不是医疗或寿命诊断。",
+      "sourceId": "source.palmistry.main-lines-pressure",
+      "confidence": 0.8,
+      "conflictGroup": null,
+      "version": "800cf31c9bfb1ca4",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "claim.ziwei.time-school-policy",
+      "statement": "闰月、换日与太阳时必须作为显式流派政策记录，不能静默改盘。",
+      "sourceId": "source.ziwei.time-school-policy",
+      "confidence": 0.8,
+      "conflictGroup": null,
+      "version": "b1e973ad642deb94",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "claim.astrology.ephemeris-boundary",
+      "statement": "占星矩阵必须来自版本化历书，并在数值边界附近表达不确定性。",
+      "sourceId": "source.astrology.ephemeris-boundary",
+      "confidence": 0.8,
+      "conflictGroup": null,
+      "version": "c2a8a59dd89f1b31",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "claim.human-design.bodygraph-boundary",
+      "statement": "BodyGraph 结构必须由版本化规则确定性推导，并受版权与黄金用例门控制。",
+      "sourceId": "source.human-design.bodygraph-boundary",
+      "confidence": 0.8,
+      "conflictGroup": null,
+      "version": "ac0bd1c41e7046d7",
+      "reviewStatus": "reviewed"
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation.adabaa5076ae4a16fa26",
+      "subjectId": "method.bazi",
+      "predicate": "HAS_TOPIC",
+      "objectId": "bazi.day-master-strength",
+      "claimId": "claim.bazi.day-master-strength",
+      "weight": 0.9,
+      "version": "193b8e816232c99b",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.afa03a977d7919bf2363",
+      "subjectId": "signal.bazi.c5c0c52152cb",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "bazi.day-master-strength",
+      "claimId": "claim.bazi.day-master-strength",
+      "weight": 0.85,
+      "version": "193b8e816232c99b",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.09cb8f19f01d644cbc48",
+      "subjectId": "signal.bazi.4aaa99c07eb3",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "bazi.day-master-strength",
+      "claimId": "claim.bazi.day-master-strength",
+      "weight": 0.85,
+      "version": "193b8e816232c99b",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.7e7ffc0be828c4ad4c75",
+      "subjectId": "signal.bazi.4953be48806b",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "bazi.day-master-strength",
+      "claimId": "claim.bazi.day-master-strength",
+      "weight": 0.85,
+      "version": "193b8e816232c99b",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.d3a2572eec473a4501be",
+      "subjectId": "method.bazi",
+      "predicate": "HAS_TOPIC",
+      "objectId": "bazi.five-elements-balance",
+      "claimId": "claim.bazi.five-elements-balance",
+      "weight": 0.9,
+      "version": "f85664058c5cc99f",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.7e8bb6a0522c7fa567ce",
+      "subjectId": "signal.bazi.3de59c6f6388",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "bazi.five-elements-balance",
+      "claimId": "claim.bazi.five-elements-balance",
+      "weight": 0.85,
+      "version": "f85664058c5cc99f",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.c6cf1911284ef23d9315",
+      "subjectId": "signal.bazi.612ff0b6d889",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "bazi.five-elements-balance",
+      "claimId": "claim.bazi.five-elements-balance",
+      "weight": 0.85,
+      "version": "f85664058c5cc99f",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.214683a12e7d1c5042b2",
+      "subjectId": "method.bazi",
+      "predicate": "HAS_TOPIC",
+      "objectId": "bazi.hidden-stems-roots",
+      "claimId": "claim.bazi.hidden-stems-roots",
+      "weight": 0.9,
+      "version": "c98449b7dcc3a8a6",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.f04266b2017c88e33590",
+      "subjectId": "signal.bazi.da17b1ce1fa9",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "bazi.hidden-stems-roots",
+      "claimId": "claim.bazi.hidden-stems-roots",
+      "weight": 0.85,
+      "version": "c98449b7dcc3a8a6",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.6e85a7c6e934a33af445",
+      "subjectId": "signal.bazi.4953be48806b",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "bazi.hidden-stems-roots",
+      "claimId": "claim.bazi.hidden-stems-roots",
+      "weight": 0.85,
+      "version": "c98449b7dcc3a8a6",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.6e2f2cea27878250bbd5",
+      "subjectId": "method.bazi",
+      "predicate": "HAS_TOPIC",
+      "objectId": "bazi.ten-gods-basics",
+      "claimId": "claim.bazi.ten-gods-basics",
+      "weight": 0.9,
+      "version": "2196c0757cebed52",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.17fb34a00ac50a2d20f9",
+      "subjectId": "signal.bazi.f77baa5067c1",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "bazi.ten-gods-basics",
+      "claimId": "claim.bazi.ten-gods-basics",
+      "weight": 0.85,
+      "version": "2196c0757cebed52",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.64150454ef9ef1674033",
+      "subjectId": "signal.bazi.61cf57510193",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "bazi.ten-gods-basics",
+      "claimId": "claim.bazi.ten-gods-basics",
+      "weight": 0.85,
+      "version": "2196c0757cebed52",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.26087a4c57e908d6f5f0",
+      "subjectId": "method.bazi",
+      "predicate": "HAS_TOPIC",
+      "objectId": "bazi.timing-phase-judgment",
+      "claimId": "claim.bazi.timing-phase-judgment",
+      "weight": 0.9,
+      "version": "fbba6437f5bbb40f",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.b5570bd9605ebabc3ddc",
+      "subjectId": "signal.bazi.1fdfbd5f2190",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "bazi.timing-phase-judgment",
+      "claimId": "claim.bazi.timing-phase-judgment",
+      "weight": 0.85,
+      "version": "fbba6437f5bbb40f",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.57f4c6eb320e877f573f",
+      "subjectId": "signal.bazi.0e3b5dc348b1",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "bazi.timing-phase-judgment",
+      "claimId": "claim.bazi.timing-phase-judgment",
+      "weight": 0.85,
+      "version": "fbba6437f5bbb40f",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.005d09b834b1cd9d4cb5",
+      "subjectId": "signal.bazi.735003a4a32c",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "bazi.timing-phase-judgment",
+      "claimId": "claim.bazi.timing-phase-judgment",
+      "weight": 0.85,
+      "version": "fbba6437f5bbb40f",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.8388b0f686b6714f8dc3",
+      "subjectId": "method.bazi",
+      "predicate": "HAS_TOPIC",
+      "objectId": "bazi.useful-god-direction",
+      "claimId": "claim.bazi.useful-god-direction",
+      "weight": 0.9,
+      "version": "7d8b5df028dbfe09",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.5be3f087c5156532e5b8",
+      "subjectId": "signal.bazi.5de485663421",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "bazi.useful-god-direction",
+      "claimId": "claim.bazi.useful-god-direction",
+      "weight": 0.85,
+      "version": "7d8b5df028dbfe09",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.dad74b984a0bf3aa9411",
+      "subjectId": "signal.bazi.6c897c2539a9",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "bazi.useful-god-direction",
+      "claimId": "claim.bazi.useful-god-direction",
+      "weight": 0.85,
+      "version": "7d8b5df028dbfe09",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.5c95d5396b6154a5a1f9",
+      "subjectId": "method.liuyao",
+      "predicate": "HAS_TOPIC",
+      "objectId": "liuyao.moving-day-relations",
+      "claimId": "claim.liuyao.moving-day-relations",
+      "weight": 0.9,
+      "version": "92a42f4d7bbdf8bc",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.9a81c4cf0f9b39fc847a",
+      "subjectId": "signal.liuyao.bb5060713d33",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "liuyao.moving-day-relations",
+      "claimId": "claim.liuyao.moving-day-relations",
+      "weight": 0.85,
+      "version": "92a42f4d7bbdf8bc",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.dd09519c65db7cb9dce0",
+      "subjectId": "signal.liuyao.67fe52c7801c",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "liuyao.moving-day-relations",
+      "claimId": "claim.liuyao.moving-day-relations",
+      "weight": 0.85,
+      "version": "92a42f4d7bbdf8bc",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.0c719ff2a6dc20dfd808",
+      "subjectId": "signal.liuyao.3ceb598b1908",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "liuyao.moving-day-relations",
+      "claimId": "claim.liuyao.moving-day-relations",
+      "weight": 0.85,
+      "version": "92a42f4d7bbdf8bc",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.8198a2dd33670e91858f",
+      "subjectId": "method.liuyao",
+      "predicate": "HAS_TOPIC",
+      "objectId": "liuyao.six-relations-spirits",
+      "claimId": "claim.liuyao.six-relations-spirits",
+      "weight": 0.9,
+      "version": "6b226087926211b1",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.5f0114887ecb7b7487ca",
+      "subjectId": "signal.liuyao.fd966a7325a7",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "liuyao.six-relations-spirits",
+      "claimId": "claim.liuyao.six-relations-spirits",
+      "weight": 0.85,
+      "version": "6b226087926211b1",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.9888283b2651e98b5fa9",
+      "subjectId": "signal.liuyao.803e08978ba1",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "liuyao.six-relations-spirits",
+      "claimId": "claim.liuyao.six-relations-spirits",
+      "weight": 0.85,
+      "version": "6b226087926211b1",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.3d96904b89afa2a14f8e",
+      "subjectId": "method.liuyao",
+      "predicate": "HAS_TOPIC",
+      "objectId": "liuyao.world-response-use-god",
+      "claimId": "claim.liuyao.world-response-use-god",
+      "weight": 0.9,
+      "version": "9c21074011074e2d",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.ccaebbb758ca3da512cf",
+      "subjectId": "signal.liuyao.f8cfa856ed5a",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "liuyao.world-response-use-god",
+      "claimId": "claim.liuyao.world-response-use-god",
+      "weight": 0.85,
+      "version": "9c21074011074e2d",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.13da4bfbcc573a972b65",
+      "subjectId": "signal.liuyao.0b4a3a8bc7c2",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "liuyao.world-response-use-god",
+      "claimId": "claim.liuyao.world-response-use-god",
+      "weight": 0.85,
+      "version": "9c21074011074e2d",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.113b783eec3390d66c48",
+      "subjectId": "signal.liuyao.73d98511c378",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "liuyao.world-response-use-god",
+      "claimId": "claim.liuyao.world-response-use-god",
+      "weight": 0.85,
+      "version": "9c21074011074e2d",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.91b90e650540a55459ae",
+      "subjectId": "method.liuyao",
+      "predicate": "HAS_TOPIC",
+      "objectId": "liuyao.yingqi-window",
+      "claimId": "claim.liuyao.yingqi-window",
+      "weight": 0.9,
+      "version": "48709decffc5534a",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.a893d0bee570b1175fd5",
+      "subjectId": "signal.liuyao.4feea3b193fd",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "liuyao.yingqi-window",
+      "claimId": "claim.liuyao.yingqi-window",
+      "weight": 0.85,
+      "version": "48709decffc5534a",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.6b1aa8099da3f558fb13",
+      "subjectId": "signal.liuyao.90a99289ecd9",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "liuyao.yingqi-window",
+      "claimId": "claim.liuyao.yingqi-window",
+      "weight": 0.85,
+      "version": "48709decffc5534a",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.45f8ad4a56d1e95092c6",
+      "subjectId": "method.qimen",
+      "predicate": "HAS_TOPIC",
+      "objectId": "qimen.action-window",
+      "claimId": "claim.qimen.action-window",
+      "weight": 0.9,
+      "version": "47bac347ff559028",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.2239f874aea0b60aa14f",
+      "subjectId": "signal.qimen.70b2d11f6fa2",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "qimen.action-window",
+      "claimId": "claim.qimen.action-window",
+      "weight": 0.85,
+      "version": "47bac347ff559028",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.653fdf8c328ea23b0715",
+      "subjectId": "signal.qimen.820dc4febc8c",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "qimen.action-window",
+      "claimId": "claim.qimen.action-window",
+      "weight": 0.85,
+      "version": "47bac347ff559028",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.24d52f3603ddf15a7a8c",
+      "subjectId": "signal.qimen.839de8b09dbe",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "qimen.action-window",
+      "claimId": "claim.qimen.action-window",
+      "weight": 0.85,
+      "version": "47bac347ff559028",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.d0876cc4a2c6dcf7e117",
+      "subjectId": "signal.qimen.73fd83bdda2c",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "qimen.action-window",
+      "claimId": "claim.qimen.action-window",
+      "weight": 0.85,
+      "version": "47bac347ff559028",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.d72bc5d85fbcfb31bc64",
+      "subjectId": "method.qimen",
+      "predicate": "HAS_TOPIC",
+      "objectId": "qimen.duty-and-useful-palace",
+      "claimId": "claim.qimen.duty-and-useful-palace",
+      "weight": 0.9,
+      "version": "577f90c758258581",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.5a0703bef081f03491ba",
+      "subjectId": "signal.qimen.0d7b65d879d3",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "qimen.duty-and-useful-palace",
+      "claimId": "claim.qimen.duty-and-useful-palace",
+      "weight": 0.85,
+      "version": "577f90c758258581",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.cd4f8d10107c6ef77fdb",
+      "subjectId": "signal.qimen.8071d5b23c76",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "qimen.duty-and-useful-palace",
+      "claimId": "claim.qimen.duty-and-useful-palace",
+      "weight": 0.85,
+      "version": "577f90c758258581",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.0237ebe1985a54f85c7e",
+      "subjectId": "signal.qimen.f28f6ebaf1dd",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "qimen.duty-and-useful-palace",
+      "claimId": "claim.qimen.duty-and-useful-palace",
+      "weight": 0.85,
+      "version": "577f90c758258581",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.248de7f6f0a68cb9b8b0",
+      "subjectId": "method.qimen",
+      "predicate": "HAS_TOPIC",
+      "objectId": "qimen.escape-bureau",
+      "claimId": "claim.qimen.escape-bureau",
+      "weight": 0.9,
+      "version": "62d14ef0ee671fb1",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.e96f03f63165f6da700f",
+      "subjectId": "signal.qimen.b1330fc737d4",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "qimen.escape-bureau",
+      "claimId": "claim.qimen.escape-bureau",
+      "weight": 0.85,
+      "version": "62d14ef0ee671fb1",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.19b6076f7aa2066ae467",
+      "subjectId": "signal.qimen.352dff572f1c",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "qimen.escape-bureau",
+      "claimId": "claim.qimen.escape-bureau",
+      "weight": 0.85,
+      "version": "62d14ef0ee671fb1",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.55948d1fd4e0ac3870d9",
+      "subjectId": "signal.qimen.e552aaac11b5",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "qimen.escape-bureau",
+      "claimId": "claim.qimen.escape-bureau",
+      "weight": 0.85,
+      "version": "62d14ef0ee671fb1",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.cc5cc191b1908357bf2e",
+      "subjectId": "method.qimen",
+      "predicate": "HAS_TOPIC",
+      "objectId": "qimen.palace-fly-reading",
+      "claimId": "claim.qimen.palace-fly-reading",
+      "weight": 0.9,
+      "version": "3dad5b022027bd15",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.b91d4b18668efedc8042",
+      "subjectId": "signal.qimen.5ba19d1281ad",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "qimen.palace-fly-reading",
+      "claimId": "claim.qimen.palace-fly-reading",
+      "weight": 0.85,
+      "version": "3dad5b022027bd15",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.e37a247c925d4a0fb321",
+      "subjectId": "signal.qimen.4dd3bf72cd20",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "qimen.palace-fly-reading",
+      "claimId": "claim.qimen.palace-fly-reading",
+      "weight": 0.85,
+      "version": "3dad5b022027bd15",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.56bf2194a35679f39fb9",
+      "subjectId": "signal.qimen.c653d0ebb8b5",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "qimen.palace-fly-reading",
+      "claimId": "claim.qimen.palace-fly-reading",
+      "weight": 0.85,
+      "version": "3dad5b022027bd15",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.2121eeda0ddc23d2109b",
+      "subjectId": "method.zhougong",
+      "predicate": "HAS_TOPIC",
+      "objectId": "zhougong.dream-core-signals",
+      "claimId": "claim.zhougong.dream-core-signals",
+      "weight": 0.9,
+      "version": "324aedcf99f6ca79",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.64f702022be19f965d60",
+      "subjectId": "signal.zhougong.d177d429cdcd",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "zhougong.dream-core-signals",
+      "claimId": "claim.zhougong.dream-core-signals",
+      "weight": 0.85,
+      "version": "324aedcf99f6ca79",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.c7bbf84ef8a6c9f84172",
+      "subjectId": "signal.zhougong.372b6589d732",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "zhougong.dream-core-signals",
+      "claimId": "claim.zhougong.dream-core-signals",
+      "weight": 0.85,
+      "version": "324aedcf99f6ca79",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.d2b882ba3b0a5fe0d6e0",
+      "subjectId": "signal.zhougong.70e54de4b863",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "zhougong.dream-core-signals",
+      "claimId": "claim.zhougong.dream-core-signals",
+      "weight": 0.85,
+      "version": "324aedcf99f6ca79",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.031c872e1ff44581f535",
+      "subjectId": "method.palmistry",
+      "predicate": "HAS_TOPIC",
+      "objectId": "palmistry.main-lines-pressure",
+      "claimId": "claim.palmistry.main-lines-pressure",
+      "weight": 0.9,
+      "version": "800cf31c9bfb1ca4",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.28ac19135d007f904719",
+      "subjectId": "signal.palmistry.4641b079bea5",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "palmistry.main-lines-pressure",
+      "claimId": "claim.palmistry.main-lines-pressure",
+      "weight": 0.85,
+      "version": "800cf31c9bfb1ca4",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.64daec9bdbc73206d46e",
+      "subjectId": "signal.palmistry.7aab2d3786a0",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "palmistry.main-lines-pressure",
+      "claimId": "claim.palmistry.main-lines-pressure",
+      "weight": 0.85,
+      "version": "800cf31c9bfb1ca4",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.89f4b5766072c62746cd",
+      "subjectId": "signal.palmistry.545ffa421988",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "palmistry.main-lines-pressure",
+      "claimId": "claim.palmistry.main-lines-pressure",
+      "weight": 0.85,
+      "version": "800cf31c9bfb1ca4",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.673cdbf3f11a11e44f32",
+      "subjectId": "method.ziwei",
+      "predicate": "HAS_TOPIC",
+      "objectId": "ziwei.time-school-policy",
+      "claimId": "claim.ziwei.time-school-policy",
+      "weight": 0.9,
+      "version": "b1e973ad642deb94",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.22076d0694eb4a548913",
+      "subjectId": "signal.ziwei.9386f282e1fe",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "ziwei.time-school-policy",
+      "claimId": "claim.ziwei.time-school-policy",
+      "weight": 0.85,
+      "version": "b1e973ad642deb94",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.d5bb24985ee3dc84920e",
+      "subjectId": "signal.ziwei.83329daf363b",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "ziwei.time-school-policy",
+      "claimId": "claim.ziwei.time-school-policy",
+      "weight": 0.85,
+      "version": "b1e973ad642deb94",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.6e235f64497f5c47416a",
+      "subjectId": "signal.ziwei.16589ad97775",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "ziwei.time-school-policy",
+      "claimId": "claim.ziwei.time-school-policy",
+      "weight": 0.85,
+      "version": "b1e973ad642deb94",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.a193fe525dc4551d7972",
+      "subjectId": "method.astrology",
+      "predicate": "HAS_TOPIC",
+      "objectId": "astrology.ephemeris-boundary",
+      "claimId": "claim.astrology.ephemeris-boundary",
+      "weight": 0.9,
+      "version": "c2a8a59dd89f1b31",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.cddc82289a6450d16812",
+      "subjectId": "signal.astrology.3e2f1db8e04f",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "astrology.ephemeris-boundary",
+      "claimId": "claim.astrology.ephemeris-boundary",
+      "weight": 0.85,
+      "version": "c2a8a59dd89f1b31",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.1d6c8bd3217af1155ba8",
+      "subjectId": "signal.astrology.f3dd01ae5e38",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "astrology.ephemeris-boundary",
+      "claimId": "claim.astrology.ephemeris-boundary",
+      "weight": 0.85,
+      "version": "c2a8a59dd89f1b31",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.ec90f2cce7afa25a9a3a",
+      "subjectId": "signal.astrology.aa3edff13b0d",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "astrology.ephemeris-boundary",
+      "claimId": "claim.astrology.ephemeris-boundary",
+      "weight": 0.85,
+      "version": "c2a8a59dd89f1b31",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.b9364221da940e3131af",
+      "subjectId": "signal.astrology.5a2ae941d27d",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "astrology.ephemeris-boundary",
+      "claimId": "claim.astrology.ephemeris-boundary",
+      "weight": 0.85,
+      "version": "c2a8a59dd89f1b31",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.97ad0ce038ff55c5d4d2",
+      "subjectId": "method.human-design",
+      "predicate": "HAS_TOPIC",
+      "objectId": "human-design.bodygraph-boundary",
+      "claimId": "claim.human-design.bodygraph-boundary",
+      "weight": 0.9,
+      "version": "ac0bd1c41e7046d7",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.0c1f4a7b46686cdd1c7b",
+      "subjectId": "signal.human-design.dd1286c29e9b",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "human-design.bodygraph-boundary",
+      "claimId": "claim.human-design.bodygraph-boundary",
+      "weight": 0.85,
+      "version": "ac0bd1c41e7046d7",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.3a6043fff4b3c5290ba9",
+      "subjectId": "signal.human-design.0c04098e48ab",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "human-design.bodygraph-boundary",
+      "claimId": "claim.human-design.bodygraph-boundary",
+      "weight": 0.85,
+      "version": "ac0bd1c41e7046d7",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.e7e5bb3973ddacf6b96f",
+      "subjectId": "signal.human-design.260cca3889c2",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "human-design.bodygraph-boundary",
+      "claimId": "claim.human-design.bodygraph-boundary",
+      "weight": 0.85,
+      "version": "ac0bd1c41e7046d7",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.29005c94e31625259aa2",
+      "subjectId": "signal.human-design.ba40014ff496",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "human-design.bodygraph-boundary",
+      "claimId": "claim.human-design.bodygraph-boundary",
+      "weight": 0.85,
+      "version": "ac0bd1c41e7046d7",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "relation.c867cec68a82d505c15f",
+      "subjectId": "signal.human-design.864b16ab7547",
+      "predicate": "EXPLAINED_BY",
+      "objectId": "human-design.bodygraph-boundary",
+      "claimId": "claim.human-design.bodygraph-boundary",
+      "weight": 0.85,
+      "version": "ac0bd1c41e7046d7",
+      "reviewStatus": "reviewed"
+    }
+  ],
+  "counts": {
+    "entities": 81,
+    "sources": 19,
+    "claims": 19,
+    "relations": 74
+  }
+}

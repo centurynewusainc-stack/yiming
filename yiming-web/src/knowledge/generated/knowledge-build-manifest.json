@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 3,
+  "policyVersion": "destiny-knowledge-v2",
+  "buildId": "knowledge_0d2dbbcb6d85226044de",
+  "previousBuildId": "knowledge_0d2dbbcb6d85226044de",
+  "generatedAt": "deterministic",
+  "counts": {
+    "books": 11,
+    "editions": 11,
+    "topics": 19,
+    "passages": 103,
+    "ingestedBookPassages": 1,
+    "chunks": 104,
+    "added": 0,
+    "changed": 0,
+    "removed": 0,
+    "unchanged": 104
+  },
+  "delta": {
+    "added": [],
+    "changed": [],
+    "removed": [],
+    "invalidatedRefs": []
+  },
+  "vectorizationEligible": true,
+  "vectorizationBlockers": []
+}

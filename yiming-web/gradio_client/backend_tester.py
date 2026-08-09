@@ -95,7 +95,7 @@ class BackendTester:
 • 配置状态: {'✅ 已配置' if data.get('configured') else '❌ 未配置'}
 • 错误消息: {data.get('message', 'N/A')}
 
-💡 请检查后端服务的环境变量中是否正确设置了 GEMINI_API_KEY
+💡 请检查后端服务的环境变量中是否正确设置了 DEEPSEEK_API_KEY
 """
                 log = self.log_message(f"API密钥验证失败: {data.get('message', 'N/A')}", "WARN")
                 
@@ -113,16 +113,13 @@ class BackendTester:
         
         try:
             payload = {
-                "contents": [
-                    {
-                        "parts": [{"text": question}]
-                    }
-                ]
+                "prompt": question,
+                "maxTokens": 4096
             }
             
             # 🔍 记录请求参数详情
             print(f"\n🚀 [请求详情] 标准文本生成API")
-            print(f"📍 请求URL: {self.base_url}/api/gemini/generate")
+            print(f"📍 请求URL: {self.base_url}/api/deepseek/generate")
             print(f"📋 请求头: {{'Content-Type': 'application/json'}}")
             print(f"📦 请求体 (JSON):")
             print(json.dumps(payload, ensure_ascii=False, indent=2))
@@ -131,7 +128,7 @@ class BackendTester:
             
             start_time = time.time()
             response = self.session.post(
-                f"{self.base_url}/api/gemini/generate",
+                f"{self.base_url}/api/deepseek/generate",
                 json=payload,
                 headers={"Content-Type": "application/json"}
             )
@@ -152,15 +149,11 @@ class BackendTester:
             print(f"📚 响应数据结构:")
             print(json.dumps(data, ensure_ascii=False, indent=2))
             
-            # 提取生成的文本
-            if data.get('candidates') and len(data['candidates']) > 0:
-                candidate = data['candidates'][0]
-                if candidate.get('content') and candidate['content'].get('parts'):
-                    generated_text = candidate['content']['parts'][0].get('text', '没有生成内容')
-                else:
-                    generated_text = "无法解析生成的内容"
+            # DeepSeek 标准接口直接返回提供商、模型和文本内容
+            if data.get('provider') != 'deepseek':
+                generated_text = "响应提供商不是 DeepSeek"
             else:
-                generated_text = "没有生成候选结果"
+                generated_text = data.get('content') or "没有生成内容"
             
             duration = (end_time - start_time) * 1000  # 转换为毫秒
             
@@ -227,7 +220,7 @@ class BackendTester:
             
             # 🔍 记录流式请求参数详情
             print(f"\n🚀 [请求详情] 流式文本生成API")
-            print(f"📍 请求URL: {self.base_url}/api/gemini/stream")
+            print(f"📍 请求URL: {self.base_url}/api/deepseek/stream")
             print(f"📋 请求头: {{'Content-Type': 'application/json'}}")
             print(f"📦 请求体 (JSON):")
             print(json.dumps(payload, ensure_ascii=False, indent=2))
@@ -238,7 +231,7 @@ class BackendTester:
             yield "🚀 正在建立流式连接...", self.log_message("开始流式生成测试")
             
             response = self.session.post(
-                f"{self.base_url}/api/gemini/stream",
+                f"{self.base_url}/api/deepseek/stream",
                 json=payload,
                 headers={"Content-Type": "application/json"},
                 stream=True
@@ -419,7 +412,7 @@ class BackendTester:
             
             # 🔍 记录视觉分析请求参数详情
             print(f"\n🚀 [请求详情] 视觉分析API")
-            print(f"📍 请求URL: {self.base_url}/api/gemini/vision")
+            print(f"📍 请求URL: {self.base_url}/api/deepseek/vision")
             print(f"📋 请求头: {{'Content-Type': 'application/json'}}")
             print(f"📦 请求体结构:")
             payload_summary = {
@@ -445,7 +438,7 @@ class BackendTester:
             
             start_time = time.time()
             response = self.session.post(
-                f"{self.base_url}/api/gemini/vision",
+                f"{self.base_url}/api/deepseek/vision",
                 json=payload,
                 headers={"Content-Type": "application/json"}
             )
@@ -565,7 +558,7 @@ class BackendTester:
             
             # 🔍 记录流式视觉分析请求参数详情
             print(f"\n🚀 [请求详情] 流式视觉分析API")
-            print(f"📍 请求URL: {self.base_url}/api/gemini/vision-stream")
+            print(f"📍 请求URL: {self.base_url}/api/deepseek/vision-stream")
             print(f"📋 请求头: {{'Content-Type': 'application/json'}}")
             print(f"📦 请求体结构:")
             payload_summary = {
@@ -593,7 +586,7 @@ class BackendTester:
             yield "🚀 正在建立流式视觉分析连接...", self.log_message("开始流式视觉分析测试")
             
             response = self.session.post(
-                f"{self.base_url}/api/gemini/vision-stream",
+                f"{self.base_url}/api/deepseek/vision-stream",
                 json=payload,
                 headers={"Content-Type": "application/json"},
                 stream=True
@@ -1015,4 +1008,4 @@ if __name__ == "__main__":
         share=False,
         inbrowser=True,
         show_error=True
-    ) 
+    )

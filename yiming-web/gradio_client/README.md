@@ -39,7 +39,7 @@ python backend_tester.py
 
 ### 基础检查
 - **健康检查**: 验证后端服务是否正常运行
-- **API 密钥验证**: 检查 Gemini API 密钥配置是否正确
+- **API 密钥验证**: 检查 DeepSeek API 密钥配置是否正确
 
 ### 标准生成测试
 - 测试传统的请求-响应模式
@@ -69,7 +69,7 @@ python backend_tester.py
 
 - Python 3.8+
 - 网络连接到后端服务
-- 后端服务已正确配置 Gemini API 密钥
+- 后端服务已正确配置 DeepSeek API 密钥
 
 ## 测试结果解读
 

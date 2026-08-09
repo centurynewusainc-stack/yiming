@@ -50,11 +50,19 @@ app.use(cors({
     // 开发环境允许所有域名
     callback(null, isAllowedOrigin(origin, allowedOrigins));
   },
-  credentials: true
+  credentials: true,
+  exposedHeaders: ['X-AI-Provider', 'Deprecation']
 }));
 
 app.use(express.json({ limit: process.env.MAX_FILE_SIZE || '10mb' }));
 app.use(requestObservability);
+app.use(['/api/deepseek', '/api/gemini'], (req, res, next) => {
+  res.setHeader('X-AI-Provider', 'deepseek');
+  if (req.originalUrl.startsWith('/api/gemini/')) {
+    res.setHeader('Deprecation', 'true');
+  }
+  next();
+});
 app.use('/api', createTrustedDataRouter({ generateText: generateOrchestratedText }));
 app.use('/api', createKnowledgeRetrievalRouter());
 app.use('/api', createKnowledgeGraphRouter());
@@ -362,7 +370,7 @@ app.get('/api/health', (req, res) => {
 });
 
 // 2. 🌟 流式文本生成（重点功能）
-app.post('/api/gemini/stream', async (req, res) => {
+app.post(['/api/deepseek/stream', '/api/gemini/stream'], async (req, res) => {
   
   try {
     const { prompt, maxTokens = 4096 } = req.body;
@@ -498,11 +506,25 @@ app.post('/api/gemini/stream', async (req, res) => {
 });
 
 // 3. 标准文本生成（非流式，作为备用）
-app.post('/api/gemini/generate', async (req, res) => {
+app.post(['/api/deepseek/generate', '/api/gemini/generate'], async (req, res) => {
   try {
-    const { model, contents, generationConfig, responseFormat, thinking } = req.body;
-    
-    if (!contents || !Array.isArray(contents)) {
+    const {
+      model,
+      prompt,
+      contents,
+      generationConfig,
+      temperature,
+      topP,
+      maxTokens,
+      responseFormat,
+      thinking,
+    } = req.body;
+    const isCanonicalDeepSeekRequest = req.path.startsWith('/api/deepseek/');
+
+    if (isCanonicalDeepSeekRequest && (typeof prompt !== 'string' || !prompt.trim())) {
+      return res.status(400).json({ error: 'prompt 参数是必需的' });
+    }
+    if (!isCanonicalDeepSeekRequest && !Array.isArray(contents)) {
       return res.status(400).json({ error: 'contents 参数是必需的且必须为数组' });
     }
 
@@ -510,17 +532,22 @@ app.post('/api/gemini/generate', async (req, res) => {
     const selectedModel = model || getTextModel();
     const config = {
       ...DEEPSEEK_CONFIG.GENERATION_CONFIG,
-      ...generationConfig
+      ...generationConfig,
+      ...(temperature === undefined ? {} : { temperature }),
+      ...(topP === undefined ? {} : { topP }),
+      ...(maxTokens === undefined ? {} : { maxOutputTokens: maxTokens }),
     };
 
-    const messages = convertContentsToMessages(contents);
+    const completionMessages = isCanonicalDeepSeekRequest
+      ? [{ role: 'user', content: prompt }]
+      : convertContentsToMessages(contents);
 
     const requestCompletion = async (maxOutputTokens) => {
       const response = await axios.post(
         buildDeepSeekChatUrl(),
         buildCompletionPayload({
           model: selectedModel,
-          messages,
+          messages: completionMessages,
           config: { ...config, maxOutputTokens },
           responseFormat,
           thinking,
@@ -541,15 +568,18 @@ app.post('/api/gemini/generate', async (req, res) => {
       throw createEmptyCompletionError(completion);
     }
 
-    res.json({
-      candidates: [
-        {
-          content: {
-            parts: [{ text: completion.content }]
-          }
-        }
-      ],
-      usageMetadata: completion.usage
+    if (isCanonicalDeepSeekRequest) {
+      return res.json({
+        provider: 'deepseek',
+        model: selectedModel,
+        content: completion.content,
+        usage: completion.usage,
+      });
+    }
+
+    return res.json({
+      candidates: [{ content: { parts: [{ text: completion.content }] } }],
+      usageMetadata: completion.usage,
     });
   } catch (error) {
     if (error.code === 'EMPTY_MODEL_CONTENT') {
@@ -565,7 +595,7 @@ app.post('/api/gemini/generate', async (req, res) => {
 });
 
 // 4. 视觉分析（手相等图像分析）
-app.post('/api/gemini/vision', upload.single('image'), async (req, res) => {
+app.post(['/api/deepseek/vision', '/api/gemini/vision'], upload.single('image'), async (req, res) => {
   return sendDeepSeekTextOnly(res, '图像输入');
   /* c8 ignore start -- 保留旧协议结构，未来接入独立视觉供应商时迁移 */
   try {
@@ -613,7 +643,7 @@ app.post('/api/gemini/vision', upload.single('image'), async (req, res) => {
 });
 
 // 5. 流式视觉分析
-app.post('/api/gemini/vision-stream', upload.single('image'), async (req, res) => {
+app.post(['/api/deepseek/vision-stream', '/api/gemini/vision-stream'], upload.single('image'), async (req, res) => {
   return sendDeepSeekTextOnly(res, '流式图像分析');
   /* c8 ignore start -- 保留旧协议结构，未来接入独立视觉供应商时迁移 */
   try {
@@ -881,7 +911,7 @@ app.get('/api/marquee', (req, res) => {
 });
 
 // 8. 图生图接口（秦时明月头像生成）
-app.post('/api/gemini/image-generation', async (req, res) => {
+app.post(['/api/deepseek/image-generation', '/api/gemini/image-generation'], async (req, res) => {
   return sendDeepSeekTextOnly(res, '图像生成');
   /* c8 ignore start -- 保留旧协议结构，未来接入独立图像供应商时迁移 */
   try {
@@ -997,11 +1027,11 @@ app.listen(PORT, '0.0.0.0', () => {
   
   console.log('\n可用端点:');
   console.log('  GET  /api/health          - 健康检查');
-  console.log('  POST /api/gemini/stream   - DeepSeek 流式文本（兼容路径）');
-  console.log('  POST /api/gemini/generate - DeepSeek 标准文本（兼容路径）');
-  console.log('  POST /api/gemini/vision   - 不支持：DeepSeek V4 纯文本');
-  console.log('  POST /api/gemini/vision-stream - 不支持：DeepSeek V4 纯文本');
-  console.log('  POST /api/gemini/image-generation - 不支持：DeepSeek V4 纯文本');
+  console.log('  POST /api/deepseek/stream   - DeepSeek 流式文本');
+  console.log('  POST /api/deepseek/generate - DeepSeek 标准文本');
+  console.log('  POST /api/deepseek/vision   - 不支持：DeepSeek V4 纯文本');
+  console.log('  POST /api/deepseek/vision-stream - 不支持：DeepSeek V4 纯文本');
+  console.log('  POST /api/deepseek/image-generation - 不支持：DeepSeek V4 纯文本');
   console.log('  GET  /api/validate        - API密钥验证');
   console.log('  GET  /api/test-model      - 🧪 模型生成测试（实际调用模型）');
   console.log('  GET  /api/marquee         - 🎯 跑马灯消息');

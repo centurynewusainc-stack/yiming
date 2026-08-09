@@ -70,6 +70,14 @@ export const requireSubstantialAnalysisText = (value: unknown, emptyMessage: str
 // 🚀 流式响应控制开关 - 在这里修改即可控制全局行为
 const ENABLE_STREAMING = false; // true: 使用SSE流式API, false: 使用标准API+前端模拟流式效果
 
+const DEEPSEEK_SERVER_ROUTES = {
+  generate: '/api/deepseek/generate',
+  stream: '/api/deepseek/stream',
+  vision: '/api/deepseek/vision',
+  visionStream: '/api/deepseek/vision-stream',
+  imageGeneration: '/api/deepseek/image-generation',
+} as const
+
 
 /**
  * 从public目录加载大师配置数据
@@ -931,22 +939,16 @@ async function getServerStandardAnalysis(
     thinking?: 'disabled'
   } = {},
 ): Promise<string> {
-  const response = await fetch(`${serverUrl.replace(/\/$/, '')}/api/gemini/generate`, {
+  const response = await fetch(`${serverUrl.replace(/\/$/, '')}${DEEPSEEK_SERVER_ROUTES.generate}`, {
     method: 'POST',
     headers: {
       'Content-Type': 'application/json'
     },
     body: JSON.stringify({
-      contents: [{ 
-        role: 'user', 
-        parts: [{ text: prompt }] 
-      }],
-      generationConfig: {
-        temperature: 0.7,
-        topK: 32,
-        topP: 1,
-        maxOutputTokens: options.maxOutputTokens ?? 4096,
-      },
+      prompt,
+      temperature: 0.7,
+      topP: 1,
+      maxTokens: options.maxOutputTokens ?? 4096,
       responseFormat: options.responseFormat,
       thinking: options.thinking,
     })
@@ -956,20 +958,22 @@ async function getServerStandardAnalysis(
     throw new Error(`服务器标准API调用失败: HTTP ${response.status}`);
   }
 
+  const providerHeader = response.headers.get('X-AI-Provider');
+  if (providerHeader && providerHeader !== 'deepseek') {
+    throw new Error(`服务器返回的 AI 提供商不是 DeepSeek：${providerHeader}`);
+  }
+
   const data = await response.json();
   
-  if (!data.candidates || data.candidates.length === 0) {
+  if (data.provider !== 'deepseek') {
+    throw new Error('服务器返回的 AI 提供商不是 DeepSeek');
+  }
+
+  if (typeof data.content !== 'string') {
     throw new Error('服务器未返回有效数据');
   }
-  
-  const candidate = data.candidates[0];
-  if (!candidate.content || !candidate.content.parts || candidate.content.parts.length === 0) {
-    throw new Error('服务器返回数据格式错误');
-  }
-  
-  const analysisText = candidate.content.parts[0].text;
-  
-  return requireSubstantialAnalysisText(analysisText, '服务器返回的分析结果为空');
+
+  return requireSubstantialAnalysisText(data.content, '服务器返回的分析结果为空');
 }
 
 export async function getTextAnalysis(prompt: string): Promise<string> {
@@ -1056,7 +1060,7 @@ async function getServerStreamAnalysis(
   prompt: string,
   onUpdate?: (text: string) => void
 ): Promise<string> {
-  const response = await fetch(`${serverUrl.replace(/\/$/, '')}/api/gemini/stream`, {
+  const response = await fetch(`${serverUrl.replace(/\/$/, '')}${DEEPSEEK_SERVER_ROUTES.stream}`, {
     method: 'POST',
     headers: {
       'Content-Type': 'application/json'
@@ -1069,6 +1073,11 @@ async function getServerStreamAnalysis(
 
   if (!response.ok) {
     throw new Error(`服务器流式API调用失败: HTTP ${response.status}`);
+  }
+
+  const providerHeader = response.headers.get('X-AI-Provider');
+  if (providerHeader && providerHeader !== 'deepseek') {
+    throw new Error(`服务器返回的 AI 提供商不是 DeepSeek：${providerHeader}`);
   }
 
   // 设置响应编码为UTF-8，避免乱码
@@ -1556,7 +1565,7 @@ async function getServerVisionStreamAnalysis(
     ]
   };
 
-  const response = await fetch(`${serverUrl.replace(/\/$/, '')}/api/gemini/vision-stream`, {
+  const response = await fetch(`${serverUrl.replace(/\/$/, '')}${DEEPSEEK_SERVER_ROUTES.visionStream}`, {
     method: 'POST',
     headers: {
       'Content-Type': 'application/json'
@@ -1685,7 +1694,7 @@ async function getServerVisionStandardAnalysis(
     }
   };
 
-  const response = await fetch(`${serverUrl.replace(/\/$/, '')}/api/gemini/vision`, {
+  const response = await fetch(`${serverUrl.replace(/\/$/, '')}${DEEPSEEK_SERVER_ROUTES.vision}`, {
     method: 'POST',
     headers: {
       'Content-Type': 'application/json'
@@ -2042,7 +2051,7 @@ async function getServerImageGenerationStandard(
     }
   };
 
-  const response = await fetch(`${serverUrl.replace(/\/$/, '')}/api/gemini/image-generation`, {
+  const response = await fetch(`${serverUrl.replace(/\/$/, '')}${DEEPSEEK_SERVER_ROUTES.imageGeneration}`, {
     method: 'POST',
     headers: {
       'Content-Type': 'application/json'

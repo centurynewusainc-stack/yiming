@@ -11,8 +11,8 @@
 | `GET /api/health` | `status=ok`、`provider=deepseek`、`aiStatus=ready`、`apiConfigured=true` |
 | `GET /api/validate` | 密钥有效，模型列表可读取 |
 | `GET /api/test-model` | `deepseek-v4-flash` 实际生成成功，`finishReason=stop` |
-| `POST /api/gemini/generate` | 前端兼容的非流式生成契约返回有效文本 |
-| `POST /api/gemini/stream` | SSE 流式契约返回有效增量、结束事件完整、无错误事件 |
+| `POST /api/deepseek/generate` | DeepSeek 原生语义的非流式契约返回 `provider/model/content/usage` |
+| `POST /api/deepseek/stream` | SSE 流式契约返回有效增量、结束事件完整、无错误事件 |
 
 ## 边界
 

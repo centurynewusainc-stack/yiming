@@ -1,0 +1,47 @@
+name: 缺陷报告 / Bug report
+description: 报告可复现的产品或工程问题
+title: "[Bug] "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请勿在公开 Issue 中提交 API Key、Cookie、真实出生档案、咨询记录或安全漏洞。安全问题请使用 Security → Report a vulnerability。
+  - type: textarea
+    id: summary
+    attributes:
+      label: 问题描述
+      description: 说明实际结果与预期结果。
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: "1. 打开…\n2. 输入脱敏测试数据…\n3. 观察到…"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 版本或提交
+      placeholder: main / commit SHA / release tag
+  - type: dropdown
+    id: surface
+    attributes:
+      label: 发生位置
+      options:
+        - Web 桌面端
+        - H5 / PWA
+        - 后端 API
+        - 命理计算引擎
+        - 知识库 / RAG
+        - 文档或构建
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 脱敏后的日志或截图
+      description: 删除密钥、Cookie、邮箱、精确出生信息和内部地址后再粘贴。

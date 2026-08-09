@@ -79,6 +79,8 @@ Express API ── PostgreSQL / 本地开发存储
 
 ## 本地运行
 
+克隆后的仓库根目录可命名为 `yiming/`；前后端应用位于其中的 `yiming-web/` 子目录。以下命令默认在 `yiming-web/` 中执行。
+
 ### 1. 环境要求
 
 - Node.js 20 或更高版本

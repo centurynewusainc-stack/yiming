@@ -1,7 +1,7 @@
 # 易明本地部署与完整验证指南
 
-日期：2026-08-05  
-适用目录：`/Users/kryon/Desktop/yiming/yiming-web`  
+日期：2026-08-05
+适用目录：仓库内的 `yiming-web/`
 目标：验证研发完成度、DeepSeek 文本 AI、确定性术数引擎、知识/RAG、数据闭环、治理门禁及发布条件。
 
 ## 1. 当前本地部署基线
@@ -28,7 +28,7 @@
 DeepSeek 密钥只允许写入 `backend/.env`，不得写进前端代码、截图、测试记录或提交物。
 
 ```bash
-cd /Users/kryon/Desktop/yiming/yiming-web
+cd yiming-web
 open -e backend/.env
 ```
 
@@ -49,7 +49,7 @@ DEEPSEEK_FALLBACK_MODEL=deepseek-v4-pro
 重启并验证：
 
 ```bash
-cd /Users/kryon/Desktop/yiming/yiming-web
+cd yiming-web
 ./node_modules/.bin/pm2 restart yiming-dev
 curl -s http://127.0.0.1:3001/api/health
 curl -s http://127.0.0.1:3001/api/validate
@@ -68,7 +68,7 @@ curl -s http://127.0.0.1:3001/api/test-model
 ## 3. 每次开始验收前的环境检查
 
 ```bash
-cd /Users/kryon/Desktop/yiming/yiming-web
+cd yiming-web
 ./node_modules/.bin/pm2 list
 lsof -nP -iTCP:5173 -sTCP:LISTEN
 lsof -nP -iTCP:3001 -sTCP:LISTEN
@@ -93,7 +93,7 @@ npm run build
 在人工点页面前，先执行以下命令：
 
 ```bash
-cd /Users/kryon/Desktop/yiming/yiming-web
+cd yiming-web
 npm run lint
 npm run test
 npm run test --prefix backend
@@ -257,7 +257,7 @@ curl -i -X POST http://127.0.0.1:3001/api/gemini/image-generation \
 ## 14. 备份、恢复、并发与安全
 
 ```bash
-cd /Users/kryon/Desktop/yiming/yiming-web
+cd yiming-web
 npm run db:backup --prefix backend
 # 恢复必须使用独立测试库，禁止直接覆盖 yiming_local 或生产库
 npm run security:check --prefix backend

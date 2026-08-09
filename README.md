@@ -181,7 +181,7 @@ yiming-web/
 - 生产部署必须使用 HTTPS、精确 CORS 白名单、Cookie 会话和独立数据库备份。
 - 手相图片能力需要独立视觉模型；当前 DeepSeek 文本模型不能直接分析图片。
 
-配置说明见 [API_CONFIG.md](./yiming-web/API_CONFIG.md) 与 [SECURITY_GUIDE.md](./yiming-web/SECURITY_GUIDE.md)。
+配置说明见 [API_CONFIG.md](./yiming-web/API_CONFIG.md) 与 [SECURITY_GUIDE.md](./yiming-web/SECURITY_GUIDE.md)。视觉素材、字体和知识内容的授权边界见 [ASSETS.md](./ASSETS.md)。
 
 ## 贡献
 
@@ -191,6 +191,8 @@ yiming-web/
 2. 命理结论需要引用程序信号或知识依据，并明确不确定性。
 3. 不提交受版权保护且无授权的书籍全文。
 4. 新增功能需同时考虑测试、隐私、移动端和降级路径。
+
+完整流程见 [CONTRIBUTING.md](./CONTRIBUTING.md)，参与社区时请遵守 [CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md)。
 
 ## 开源许可
 

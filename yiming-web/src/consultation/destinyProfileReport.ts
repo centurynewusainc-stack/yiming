@@ -195,7 +195,10 @@ export const parseDestinyProfileReport = (
     if (!isRecord(value.confidence)) return null
     const level = value.confidence.level
     if (level !== '偏强' && level !== '中等' && level !== '需观察') return null
-    const confidence = { level, reason: normalizeText(value.confidence.reason) }
+    const confidence: DestinyProfileReport['confidence'] = {
+      level,
+      reason: normalizeText(value.confidence.reason),
+    }
     const boundary = normalizeText(value.boundary)
     if (!confidence.reason || !boundary) return null
 

@@ -1,6 +1,6 @@
 # 易明后端服务
 
-这是易明（yiming）的后端 API 服务，主要用于安全地与 DeepSeek 官方 OpenAI 兼容 API 交互，并提供流式文本响应。`/api/gemini/*` 是为现有前端保留的兼容路径，不代表仍在调用 Gemini。
+这是易明（yiming）的后端 API 服务，主要用于安全地与 DeepSeek 官方 OpenAI 兼容 API 交互，并提供流式文本响应。正式接口统一使用 `/api/deepseek/*`；旧 `/api/gemini/*` 仅为历史客户端保留，并返回 `Deprecation: true`。
 
 DeepSeek V4 当前为纯文本模型，视觉分析和图像生成兼容路径会返回 `501 DEEPSEEK_TEXT_ONLY`。如需恢复图片能力，应单独接入经过评审的视觉/图像供应商。
 
@@ -256,7 +256,7 @@ logs/
 
 ```
 [2025-06-25 16:15:45 CST] GET  /api/health     - 192.168.1.100   - Win10 Chrome/137
-[2025-06-25 16:15:52 CST] POST /api/gemini/stream - 10.10.9.123  - Win10 Chrome/137
+[2025-06-25 16:15:52 CST] POST /api/deepseek/stream - 10.10.9.123  - Win10 Chrome/137
 ```
 
 ### 故障排除
@@ -307,10 +307,10 @@ npx pm2 list
 | 端点 | 方法 | 描述 | 特色 |
 |------|------|------|------|
 | `/api/health` | GET | 健康检查 | 验证服务状态 |
-| `/api/gemini/stream` | POST | **🌟 流式文本生成** | **推荐使用** |
-| `/api/gemini/generate` | POST | 标准文本生成 | 备用方案 |
-| `/api/gemini/vision` | POST | 图像分析 | 手相等 |
-| `/api/gemini/vision-stream` | POST | 流式图像分析 | 手相流式 |
+| `/api/deepseek/stream` | POST | **🌟 流式文本生成** | **推荐使用** |
+| `/api/deepseek/generate` | POST | 标准文本生成 | 备用方案 |
+| `/api/deepseek/vision` | POST | 图像分析 | 手相等 |
+| `/api/deepseek/vision-stream` | POST | 流式图像分析 | 手相流式 |
 | `/api/validate` | GET | API密钥验证 | 测试配置 |
 
 ### 账号与数据端点
@@ -334,7 +334,7 @@ npx pm2 list
 **六爻占卜流式分析：**
 ```javascript
 // 调用流式API
-fetch('http://localhost:3001/api/gemini/stream', {
+fetch('http://localhost:3001/api/deepseek/stream', {
   method: 'POST',
   headers: {
     'Content-Type': 'application/json',
@@ -383,7 +383,7 @@ fetch('http://localhost:3001/api/gemini/stream', {
 
 | 变量 | 必需 | 默认值 | 说明 |
 |------|------|--------|------|
-| `GEMINI_API_KEY` | ✅ | - | Gemini API密钥 |
+| `DEEPSEEK_API_KEY` | ✅ | - | DeepSeek API密钥 |
 | `PORT` | ❌ | 3001 | 服务器端口 |
 | `NODE_ENV` | ❌ | development | 运行环境 |
 | `ALLOWED_ORIGINS` | ❌ | localhost:5173 | 允许的前端域名 |
@@ -443,7 +443,7 @@ python3 -m http.server 3000 -d dist
 ### API密钥保护
 - ✅ API密钥完全存储在服务器端
 - ✅ 前端代码中不包含任何敏感信息
-- ✅ 所有Gemini API调用通过后端代理
+- ✅ 所有DeepSeek API调用通过后端代理
 
 ### 访问控制
 - ✅ CORS配置限制访问来源
@@ -460,8 +460,8 @@ python3 -m http.server 3000 -d dist
 ### 日志信息
 服务器会输出详细的请求日志：
 ```
-[2024-01-15T10:30:15.123Z] POST /api/gemini/stream - 192.168.1.105
-正在建立流式连接: gemini-2.5-flash-lite-preview-06-17
+[2024-01-15T10:30:15.123Z] POST /api/deepseek/stream - 192.168.1.105
+正在建立流式连接: deepseek-v4-flash
 流式响应完成，原因: STOP
 ```
 
@@ -477,7 +477,7 @@ curl http://localhost:3001/api/health
 
 **1. API密钥错误**
 ```
-❌ GEMINI_API_KEY 格式不正确，应该以 AIza 开头
+❌ DEEPSEEK_API_KEY 未配置或不可用
 ```
 解决：检查 `.env` 文件中的API密钥格式。
 
@@ -491,7 +491,7 @@ Access to fetch at 'http://...' from origin 'http://...' has been blocked by COR
 ```
 流式API调用失败: Error: timeout of 60000ms exceeded
 ```
-解决：检查网络连接和Gemini API状态。
+解决：检查网络连接和DeepSeek API状态。
 
 ### 调试模式
 
@@ -525,19 +525,19 @@ npm run dev  # 自动重启服务器
 curl http://localhost:3001/api/health
 
 # 测试标准API
-curl -X POST http://localhost:3001/api/gemini/generate \
+curl -X POST http://localhost:3001/api/deepseek/generate \
   -H "Content-Type: application/json" \
-  -d '{"contents":[{"parts":[{"text":"测试消息"}]}]}'
+  -d '{"prompt":"测试消息","maxTokens":256}'
 
 # 测试流式API（需要支持SSE的客户端）
-curl -N http://localhost:3001/api/gemini/stream \
+curl -N http://localhost:3001/api/deepseek/stream \
   -H "Content-Type: application/json" \
-  -d '{"contents":[{"parts":[{"text":"测试流式消息"}]}]}'
+  -d '{"prompt":"测试流式消息","maxTokens":256}'
 ```
 
 ## 🎯 前端集成
 
-参考 `frontend-integration.js` 文件中的示例代码，将现有的直接Gemini API调用替换为后端调用。
+参考 `frontend-integration.js` 文件中的示例代码，将现有的直接DeepSeek API调用替换为后端调用。
 
 主要修改点：
 1. 将API调用地址改为后端地址
@@ -549,7 +549,7 @@ curl -N http://localhost:3001/api/gemini/stream \
 如遇到问题，请检查：
 
 1. **API密钥配置** - 确保 `.env` 文件正确设置
-2. **网络连接** - 确保能访问Google Gemini API
+2. **网络连接** - 确保能访问DeepSeek API
 3. **端口占用** - 确保3001端口未被其他程序占用
 4. **防火墙设置** - 确保局域网设备能访问服务器
 

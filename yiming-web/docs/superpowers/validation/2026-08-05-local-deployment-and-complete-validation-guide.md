@@ -63,7 +63,7 @@ curl -s http://127.0.0.1:3001/api/test-model
 3. test-model 中 `success` 为 `true`，回答包含“2”，并返回实际模型和 token usage。
 4. 日志和响应中不得出现密钥全文。
 
-注意：当前 DeepSeek V4 官方 API 是纯文本能力。项目保留 `/api/gemini/*` 旧路径只是为了兼容现有前端协议；其文本请求实际调用 DeepSeek。视觉分析和图像生成端点预期返回 HTTP 501 与 `DEEPSEEK_TEXT_ONLY`，不是部署故障。
+注意：当前 DeepSeek V4 官方 API 是纯文本能力。正式文本接口使用 `/api/deepseek/*`；旧 `/api/gemini/*` 只为历史客户端保留，并返回废弃标记。视觉分析和图像生成端点预期返回 HTTP 501 与 `DEEPSEEK_TEXT_ONLY`，不是部署故障。
 
 ## 3. 每次开始验收前的环境检查
 
@@ -128,22 +128,22 @@ curl -i http://127.0.0.1:3001/api/health
 curl -i http://127.0.0.1:3001/api/validate
 curl -i http://127.0.0.1:3001/api/test-model
 
-curl -i -X POST http://127.0.0.1:3001/api/gemini/generate \
+curl -i -X POST http://127.0.0.1:3001/api/deepseek/generate \
   -H 'Content-Type: application/json' \
-  -d '{"contents":[{"role":"user","parts":[{"text":"只回答：易明 DeepSeek 文本链路正常"}]}]}'
+  -d '{"prompt":"只回答：易明 DeepSeek 文本链路正常","maxTokens":64}'
 
-curl -N -X POST http://127.0.0.1:3001/api/gemini/stream \
+curl -N -X POST http://127.0.0.1:3001/api/deepseek/stream \
   -H 'Content-Type: application/json' \
   -d '{"prompt":"只回答：流式链路正常","maxTokens":64}'
 
-curl -i -X POST http://127.0.0.1:3001/api/gemini/vision \
+curl -i -X POST http://127.0.0.1:3001/api/deepseek/vision \
   -F 'contents=[]'
 
-curl -i -X POST http://127.0.0.1:3001/api/gemini/image-generation \
+curl -i -X POST http://127.0.0.1:3001/api/deepseek/image-generation \
   -H 'Content-Type: application/json' -d '{}'
 ```
 
-验证点：标准与流式文本均返回有效中文；空 prompt/contents 返回 400；无效密钥明确失败；视觉与生图稳定返回 501；任何响应都不泄漏密钥、Authorization、完整 Prompt 或服务端堆栈。
+验证点：标准与流式文本均返回有效中文，标准接口返回 `provider=deepseek`；空 prompt 返回 400；无效密钥明确失败；视觉与生图稳定返回 501；任何响应都不泄漏密钥、Authorization、完整 Prompt 或服务端堆栈。
 
 ### 5.2 数据与权限
 

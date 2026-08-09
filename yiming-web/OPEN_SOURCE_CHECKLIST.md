@@ -38,11 +38,11 @@
 - [x] 中文主 README 与英文 README；
 - [x] `CONTRIBUTING.md`、`CODE_OF_CONDUCT.md`、`SECURITY.md`；
 - [x] Issue 表单、Pull Request 模板、Dependabot、CodeQL 和质量 CI；
-- [ ] GitHub Private Vulnerability Reporting 已在仓库设置中启用；
-- [ ] 远端 Pull Request 的 GitHub Actions 全部通过；
-- [ ] 仓库已由 Private 切换为 Public，并以未登录视角复核 README、About、Topics 与安全入口。
+- [x] GitHub Private Vulnerability Reporting 已在仓库设置中启用；
+- [x] 远端 Pull Request 的 Quality Gate 与 CodeQL 全部通过；
+- [x] 仓库已由 Private 切换为 Public，并复核 README、About、Topics 与安全入口。
 
-最后三项必须在 GitHub 远端执行并复核，完成后才能宣布公开发布完成。
+公开后同时启用了 Dependency Graph、Dependabot 漏洞与恶意包提醒、自动及分组安全更新、Secret Protection 和 Push Protection。
 
 ## 后续发布命令
 

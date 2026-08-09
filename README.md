@@ -196,7 +196,7 @@ yiming-web/
 
 ## 开源许可
 
-本项目采用 [MIT License](./LICENSE)。正式公开前请继续完成[开源发布检查](./yiming-web/OPEN_SOURCE_CHECKLIST.md)，尤其是密钥、测试数据、依赖缓存和隐私信息扫描。
+本项目采用 [MIT License](./LICENSE)。首次公开发布的安全收口和验证记录见[开源发布检查](./yiming-web/OPEN_SOURCE_CHECKLIST.md)；后续发布仍须重新执行密钥、测试数据、依赖缓存和隐私信息扫描。
 
 ## 致谢
 

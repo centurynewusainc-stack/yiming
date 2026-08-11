@@ -1,153 +1,45 @@
-import React from 'react';
-import ReactMarkdown from 'react-markdown';
-import remarkGfm from 'remark-gfm';
+import ReactMarkdown from 'react-markdown'
+import remarkGfm from 'remark-gfm'
 
 interface LifeKlineMarkdownProps {
-  content: string;
+  content: string
 }
 
-/**
- * 人生K线专用的Markdown渲染组件
- * 使用绿色主题，适配深色背景
- */
-const LifeKlineMarkdown: React.FC<LifeKlineMarkdownProps> = ({ content }) => {
-  // 如果没有内容，返回空
-  if (!content || !content.trim()) {
-    return null;
-  }
+const text = 'text-[#cbd5d1] leading-7'
+const heading = 'font-semibold tracking-wide text-emerald-300'
+
+export default function LifeKlineMarkdown({ content }: LifeKlineMarkdownProps) {
+  if (!content.trim()) return null
 
   return (
     <div className="life-kline-markdown">
       <ReactMarkdown
         remarkPlugins={[remarkGfm]}
         components={{
-          // 标题样式 - 使用绿色主题
-          h1: ({ children }) => (
-            <h1 className="text-2xl font-bold text-[#22C55E] mb-4 mt-6 first:mt-0 border-b border-[#333333] pb-2">
-              {children}
-            </h1>
-          ),
-          h2: ({ children }) => (
-            <h2 className="text-xl font-bold text-[#22C55E] mb-3 mt-5 first:mt-0">
-              {children}
-            </h2>
-          ),
-          h3: ({ children }) => (
-            <h3 className="text-lg font-semibold text-[#34D399] mb-2 mt-4 first:mt-0">
-              {children}
-            </h3>
-          ),
-          h4: ({ children }) => (
-            <h4 className="text-base font-semibold text-[#6EE7B7] mb-2 mt-3 first:mt-0">
-              {children}
-            </h4>
-          ),
-          
-          // 段落样式
-          p: ({ children }) => (
-            <p className="text-[#CCCCCC] leading-relaxed mb-4 last:mb-0">
-              {children}
-            </p>
-          ),
-          
-          // 列表样式
-          ul: ({ children }) => (
-            <ul className="list-none text-[#CCCCCC] mb-4 space-y-3 ml-0">
-              {children}
-            </ul>
-          ),
-          ol: ({ children }) => (
-            <ol className="list-decimal list-inside text-[#CCCCCC] mb-4 space-y-3 ml-4">
-              {children}
-            </ol>
-          ),
-          li: ({ children }) => (
-            <li className="text-[#CCCCCC] leading-relaxed flex items-start">
-              <span className="text-[#22C55E] mr-2 mt-1">•</span>
-              <span className="flex-1">{children}</span>
-            </li>
-          ),
-          
-          // 强调样式
-          strong: ({ children }) => (
-            <strong className="font-bold text-[#22C55E]">
-              {children}
-            </strong>
-          ),
-          em: ({ children }) => (
-            <em className="italic text-[#34D399]">
-              {children}
-            </em>
-          ),
-          
-          // 代码样式
-          code: ({ children, className }) => {
-            const isInline = !className;
-            return isInline ? (
-              <code className="bg-[#2a2a2a] text-[#22C55E] px-1.5 py-0.5 rounded text-sm font-mono border border-[#444444]">
-                {children}
-              </code>
-            ) : (
-              <code className="block bg-[#222222] text-[#CCCCCC] p-4 rounded-lg text-sm font-mono overflow-x-auto border border-[#444444] my-4">
-                {children}
-              </code>
-            );
-          },
-          pre: ({ children }) => (
-            <pre className="bg-[#222222] text-[#CCCCCC] p-4 rounded-lg text-sm font-mono overflow-x-auto border border-[#444444] my-4">
-              {children}
-            </pre>
-          ),
-          
-          // 引用样式
-          blockquote: ({ children }) => (
-            <blockquote className="border-l-4 border-[#22C55E] pl-4 my-4 text-[#CCCCCC] italic bg-[#1a1a1a] py-2 rounded-r-lg">
-              {children}
-            </blockquote>
-          ),
-          
-          // 水平分割线
-          hr: () => (
-            <hr className="border-0 h-px bg-gradient-to-r from-transparent via-[#22C55E] to-transparent my-6" />
-          ),
-          
-          // 表格样式
-          table: ({ children }) => (
-            <div className="overflow-x-auto mb-4">
-              <table className="min-w-full border border-[#444444] rounded-lg">
-                {children}
-              </table>
-            </div>
-          ),
-          th: ({ children }) => (
-            <th className="border border-[#444444] bg-[#2a2a2a] text-[#22C55E] px-4 py-2 text-left font-semibold">
-              {children}
-            </th>
-          ),
-          td: ({ children }) => (
-            <td className="border border-[#444444] text-[#CCCCCC] px-4 py-2">
-              {children}
-            </td>
-          ),
-          
-          // 链接样式
-          a: ({ children, href }) => (
-            <a 
-              href={href} 
-              className="text-[#22C55E] hover:text-[#34D399] underline transition-colors duration-200"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              {children}
-            </a>
-          ),
+          h1: ({ children }) => <h1 className={`${heading} mb-4 mt-6 border-b border-emerald-300/15 pb-2 text-2xl first:mt-0`}>{children}</h1>,
+          h2: ({ children }) => <h2 className={`${heading} mb-3 mt-5 text-xl first:mt-0`}>{children}</h2>,
+          h3: ({ children }) => <h3 className={`${heading} mb-2 mt-4 text-lg first:mt-0`}>{children}</h3>,
+          h4: ({ children }) => <h4 className={`${heading} mb-2 mt-3 text-base first:mt-0`}>{children}</h4>,
+          p: ({ children }) => <p className={`${text} mb-4 last:mb-0`}>{children}</p>,
+          ul: ({ children }) => <ul className="mb-4 ml-5 list-disc space-y-2 marker:text-emerald-400">{children}</ul>,
+          ol: ({ children }) => <ol className="mb-4 ml-5 list-decimal space-y-2 marker:text-emerald-400">{children}</ol>,
+          li: ({ children }) => <li className={text}>{children}</li>,
+          strong: ({ children }) => <strong className="font-semibold text-emerald-300">{children}</strong>,
+          em: ({ children }) => <em className="text-emerald-200">{children}</em>,
+          code: ({ children, className }) => className
+            ? <code className="block overflow-x-auto rounded-lg border border-white/10 bg-black/30 p-4 font-mono text-sm text-slate-200">{children}</code>
+            : <code className="rounded border border-white/10 bg-black/30 px-1.5 py-0.5 font-mono text-sm text-emerald-300">{children}</code>,
+          pre: ({ children }) => <pre className="my-4 overflow-x-auto rounded-lg bg-black/20">{children}</pre>,
+          blockquote: ({ children }) => <blockquote className="my-4 rounded-r-lg border-l-2 border-emerald-400 bg-emerald-950/15 py-2 pl-4 italic text-slate-300">{children}</blockquote>,
+          hr: () => <hr className="my-6 h-px border-0 bg-gradient-to-r from-transparent via-emerald-400/60 to-transparent" />,
+          table: ({ children }) => <div className="mb-4 overflow-x-auto"><table className="min-w-full border-collapse border border-white/10">{children}</table></div>,
+          th: ({ children }) => <th className="border border-white/10 bg-emerald-950/20 px-4 py-2 text-left text-emerald-300">{children}</th>,
+          td: ({ children }) => <td className="border border-white/10 px-4 py-2 text-slate-300">{children}</td>,
+          a: ({ children, href }) => <a href={href} target="_blank" rel="noreferrer" className="text-emerald-300 underline decoration-emerald-300/40 underline-offset-4 hover:text-emerald-200">{children}</a>,
         }}
       >
         {content}
       </ReactMarkdown>
     </div>
-  );
-};
-
-export default LifeKlineMarkdown;
-
+  )
+}

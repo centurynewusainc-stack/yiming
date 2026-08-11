@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react';
 import MethodGlyph from '../../components/ambient/MethodGlyph';
+import { MethodProgressVisual } from '../../components/ambient/MethodProgressVisual';
 import { serifFontFamily } from '../../styles/designTokens';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useNavigate } from 'react-router-dom';
@@ -13,7 +14,6 @@ import { StreamingMarkdown, ErrorToast, useAutoScroll } from '../../components/c
 import { MethodReadingBoundary } from '../../consultation/MethodReadingBoundary';
 import { CategoryActionHint } from '../../consultation/CategoryActionHint';
 import { getRandomQuestions } from '../../core/quickQuestions';
-import { getVideoPath } from '../../utils/resources';
 import type { DivinationRecord } from '../../types';
 
 const ZhouGongPage = () => {
@@ -23,7 +23,6 @@ const ZhouGongPage = () => {
   const [analysisComplete, setAnalysisComplete] = useState(false);
   const [showLoadingAnimation, setShowLoadingAnimation] = useState(false);
   const [quickQuestions, setQuickQuestions] = useState<string[]>([]);
-  const [videoLoaded, setVideoLoaded] = useState(true);
 
   const { selectedMaster } = useMaster();
   const { error, setError } = useUI();
@@ -104,7 +103,6 @@ const ZhouGongPage = () => {
       setAnalysis('');
       setAnalysisComplete(false);
       setShowLoadingAnimation(true);
-      setVideoLoaded(true);
 
       // 构建解梦数据（analyzeDream 与咨询主路径同源，避免手写空壳核心意象）
       const divinationData = {
@@ -294,77 +292,7 @@ const ZhouGongPage = () => {
                   {/* 解梦动画区域 */}
                   <div className="flex justify-center">
                     <div className="relative flex items-center justify-center overflow-hidden rounded-xl border border-black/10 bg-[#e4e8db]" style={{ width: '560px', height: '315px' }}>
-                      {/* 使用解梦视频 */}
-                      <video 
-                        autoPlay 
-                        muted 
-                        loop 
-                        playsInline
-                        preload="metadata"
-                        className="w-full h-full object-cover rounded-xl"
-                        style={{ 
-                          width: '560px', 
-                          height: '315px',
-                          display: videoLoaded ? 'block' : 'none'
-                        }}
-                        onError={() => {
-                          console.log('视频加载失败，显示备用动画');
-                          setVideoLoaded(false);
-                        }}
-                        onCanPlayThrough={() => {
-                          setVideoLoaded(true);
-                        }}
-                      >
-                        <source src={getVideoPath("zhougong.mp4")} type="video/mp4" />
-                      </video>
-                      
-                      {/* 备用动画 */}
-                      {!videoLoaded && (
-                        <div className="absolute inset-0 flex items-center justify-center">
-                          <div className="relative">
-                            <motion.div
-                              className="w-20 h-20 border-4 border-[#FF9900] rounded-full flex items-center justify-center"
-                              animate={{ 
-                                rotate: 360,
-                                scale: [1, 1.1, 1]
-                              }}
-                              transition={{ 
-                                rotate: { duration: 3, repeat: Infinity, ease: "linear" },
-                                scale: { duration: 2, repeat: Infinity }
-                              }}
-                            >
-                              <motion.div
-                                className="text-[#FF9900] text-3xl font-bold"
-                                animate={{ opacity: [0.5, 1, 0.5] }}
-                                transition={{ duration: 1.5, repeat: Infinity }}
-                              >
-                                梦
-                              </motion.div>
-                            </motion.div>
-                            
-                            {/* 环绕的小星星 */}
-                            {[...Array(8)].map((_, i) => (
-                              <motion.div
-                                key={i}
-                                className="absolute w-2 h-2 bg-[#CCCCCC] rounded-full"
-                                style={{
-                                  top: '50%',
-                                  left: '50%',
-                                  transformOrigin: `${40 * Math.cos(i * Math.PI / 4)}px ${40 * Math.sin(i * Math.PI / 4)}px`
-                                }}
-                                animate={{ 
-                                  rotate: 360,
-                                  scale: [0.5, 1, 0.5]
-                                }}
-                                transition={{ 
-                                  rotate: { duration: 4, repeat: Infinity, ease: "linear" },
-                                  scale: { duration: 2, repeat: Infinity, delay: i * 0.2 }
-                                }}
-                              />
-                            ))}
-                          </div>
-                        </div>
-                      )}
+                      <MethodProgressVisual method="zhougong" label="正在梳理梦象与情绪线索" />
                     </div>
                   </div>
                 </div>

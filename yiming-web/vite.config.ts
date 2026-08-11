@@ -1,4 +1,4 @@
-import { defineConfig } from 'vitest/config'
+import { configDefaults, defineConfig } from 'vitest/config'
 import react from '@vitejs/plugin-react'
 
 // https://vite.dev/config/
@@ -7,6 +7,8 @@ export default defineConfig({
   test: {
     // Backend file-store tests mutate process.env and CommonJS caches; process isolation prevents cross-file flakes.
     pool: 'forks',
+    // Node's built-in test runner owns the compliance verifier tests.
+    exclude: [...configDefaults.exclude, 'scripts/compliance/**/*.test.mjs'],
   },
   base: '/',
   server: {

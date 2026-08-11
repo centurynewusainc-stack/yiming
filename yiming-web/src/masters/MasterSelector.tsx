@@ -44,12 +44,12 @@ export const MasterSelector: React.FC<MasterSelectorProps> = ({
         const mastersData = await fetchMasters();
         setMasters(mastersData);
         
-        // 如果没有选中的大师，默认选择周文王或第一个
+        // 没有历史选择时使用配置中的兼容默认项。
         if (!initialSelectedMasterRef.current && mastersData.length > 0) {
-          const zhouwenwang = mastersData.find(m => m.id === 'zhouwenwang') || getDefaultMaster(mastersData);
-          if (zhouwenwang) {
-            console.log('自动选择默认大师:', zhouwenwang);
-            initialOnMasterChangeRef.current(zhouwenwang);
+          const defaultMaster = getDefaultMaster(mastersData);
+          if (defaultMaster) {
+            console.log('自动选择默认大师:', defaultMaster);
+            initialOnMasterChangeRef.current(defaultMaster);
           }
         }
         

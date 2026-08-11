@@ -7,7 +7,7 @@ import backendPackage from '../backend/package.json'
 describe('package metadata', () => {
   it('uses the expected yiming frontend package metadata', () => {
     expect(frontendPackage.name).toBe('yiming-frontend')
-    expect(frontendPackage.description).toBe('yiming frontend application')
+    expect(frontendPackage.description).toBe('易明 AI Destiny OS 独立开源前端与术数咨询体验')
   })
 
   it('uses the expected yiming backend package metadata', () => {

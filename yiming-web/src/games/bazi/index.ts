@@ -1,1 +1,4 @@
-export { default } from './BaZiPage'; 
+import BaZiPage from './BaZiPage'
+
+export { BaZiPage }
+export default BaZiPage

@@ -1,13 +1,16 @@
 {
   "name": "yiming-frontend",
   "private": true,
-  "version": "0.0.0",
+  "version": "0.1.0",
   "type": "module",
-  "description": "yiming frontend application",
+  "description": "易明 AI Destiny OS 独立开源前端与术数咨询体验",
   "scripts": {
     "dev": "vite --host 0.0.0.0",
     "dev-fast": "vite --host 0.0.0.0 --force",
     "build": "tsc -b && vite build",
+    "compliance:report": "node scripts/compliance/sourceIndependence.mjs --report",
+    "compliance:check": "node scripts/compliance/sourceIndependence.mjs --check",
+    "compliance:test": "node --test scripts/compliance/sourceIndependence.test.mjs",
     "knowledge:build": "node scripts/build-knowledge-chunks.mjs",
     "knowledge:evaluate-retrieval": "node scripts/knowledge/evaluate-retrieval.mjs",
     "knowledge:build-graph": "node scripts/knowledge/build-knowledge-graph.mjs",
@@ -23,7 +26,7 @@
     "pm2:restart": "pm2 restart ecosystem.config.cjs",
     "pm2:delete": "pm2 delete ecosystem.config.cjs",
     "pm2:list": "pm2 list",
-    "pm2:logs": "pm2 logs frontend-dev"
+    "pm2:logs": "pm2 logs yiming-web-dev"
   },
   "dependencies": {
     "@headlessui/react": "^2.2.4",

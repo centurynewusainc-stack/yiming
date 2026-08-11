@@ -56,6 +56,8 @@ jobs:
         run: |
           npm audit --audit-level=high
           npm audit --prefix backend --audit-level=high
+      - name: Verify source independence
+        run: npm run compliance:check
       - name: Verify deterministic knowledge artifacts
         run: |
           npm run knowledge:build

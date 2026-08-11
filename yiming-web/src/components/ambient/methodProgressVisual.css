@@ -1,0 +1,98 @@
+.method-progress {
+  align-items: center;
+  color: rgba(246, 222, 169, 0.9);
+  display: inline-flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  justify-content: center;
+  min-height: 10rem;
+  min-width: 10rem;
+}
+
+.method-progress__instrument {
+  filter: drop-shadow(0 0 13px rgba(199, 150, 73, 0.24));
+  height: 8.25rem;
+  overflow: visible;
+  width: 8.25rem;
+}
+
+.method-progress__halo {
+  fill: rgba(85, 52, 133, 0.12);
+  stroke: rgba(236, 195, 116, 0.2);
+  stroke-width: 0.6;
+}
+
+.method-progress__orbit,
+.method-progress__axis,
+.method-progress__glyph {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.method-progress__orbit {
+  stroke: rgba(224, 183, 103, 0.72);
+  stroke-dasharray: 2.2 4.4;
+  stroke-width: 0.8;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.method-progress__orbit--outer {
+  animation: yiming-orbit-drift 14s linear infinite;
+}
+
+.method-progress__orbit--inner {
+  animation: yiming-orbit-drift 10s linear infinite reverse;
+  stroke: rgba(174, 126, 244, 0.7);
+}
+
+.method-progress__axis {
+  stroke: rgba(245, 214, 145, 0.55);
+  stroke-width: 0.9;
+}
+
+.method-progress__glyph {
+  stroke: rgba(255, 224, 156, 0.88);
+  stroke-width: 1.25;
+}
+
+.method-progress__core {
+  animation: yiming-core-breathe 3.2s ease-in-out infinite;
+}
+
+.method-progress__spark {
+  animation: yiming-spark 3.8s ease-in-out infinite;
+  fill: #fff3c3;
+}
+
+.method-progress__spark--two { animation-delay: -1.3s; }
+.method-progress__spark--three { animation-delay: -2.4s; }
+
+.method-progress__label {
+  font-size: 0.84rem;
+  letter-spacing: 0.18em;
+  text-shadow: 0 0 12px rgba(225, 176, 91, 0.2);
+}
+
+@keyframes yiming-orbit-drift {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes yiming-core-breathe {
+  0%, 100% { opacity: 0.62; transform: scale(0.9); transform-origin: center; }
+  50% { opacity: 1; transform: scale(1.08); transform-origin: center; }
+}
+
+@keyframes yiming-spark {
+  0%, 100% { opacity: 0.2; }
+  45% { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .method-progress__orbit,
+  .method-progress__core,
+  .method-progress__spark {
+    animation: none;
+  }
+}

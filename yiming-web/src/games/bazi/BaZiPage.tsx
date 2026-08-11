@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import CelestialPageHero from '../../components/ambient/CelestialPageHero';
+import { MethodProgressVisual } from '../../components/ambient/MethodProgressVisual';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useNavigate } from 'react-router-dom';
 import { 
@@ -20,7 +21,6 @@ import { useMaster, useUI } from '../../core/store';
 import { StreamingMarkdown, ErrorToast, useAutoScroll } from '../../components/common';
 import { MethodReadingBoundary } from '../../consultation/MethodReadingBoundary';
 import { CategoryActionHint } from '../../consultation/CategoryActionHint';
-import { getVideoPath } from '../../utils/resources';
 import type { DivinationRecord } from '../../types';
 import { getAnonymousBirthProfile } from '../../core/anonymousProfile';
 
@@ -448,46 +448,7 @@ const BaZiPage = () => {
                   {/* 起盘动画区域 */}
                   <div className="flex justify-center">
                     <div className="relative flex items-center justify-center overflow-hidden rounded-xl border border-black/10 bg-[#efe7d8]" style={{ width: '560px', height: '315px' }}>
-                      {/* 实际使用MP4视频 */}
-                      <video 
-                        autoPlay 
-                        muted 
-                        playsInline
-                        preload="metadata"
-                        className="w-full h-full object-cover rounded-xl"
-                        style={{ width: '560px', height: '315px' }}
-                        onEnded={handleVideoEnded}
-                        onError={(e) => {
-                          console.log('八字视频加载失败，显示备用动画');
-                          const video = e.target as HTMLVideoElement;
-                          video.style.display = 'none';
-                        }}
-                        onCanPlayThrough={() => {
-                          console.log('八字视频可以播放');
-                        }}
-                      >
-                        <source src={getVideoPath('bazi.mp4')} type="video/mp4" />
-                        {/* 如果视频加载失败，显示备用动画 */}
-                        <div className="relative">
-                          <motion.div
-                            className="w-16 h-16 border-4 border-[#FF9900] border-t-transparent rounded-full"
-                            animate={{ rotate: 360 }}
-                            transition={{ duration: 2, repeat: Infinity, ease: "linear" }}
-                          />
-                          <motion.div
-                            className="absolute inset-4 border-2 border-[#CCCCCC] border-b-transparent rounded-full"
-                            animate={{ rotate: -360 }}
-                            transition={{ duration: 1.5, repeat: Infinity, ease: "linear" }}
-                          />
-                          <motion.div
-                            className="absolute inset-8 w-16 h-16 flex items-center justify-center"
-                            animate={{ scale: [1, 1.2, 1] }}
-                            transition={{ duration: 2, repeat: Infinity }}
-                          >
-                            <span className="text-[#FF9900] text-2xl font-bold">命</span>
-                          </motion.div>
-                        </div>
-                      </video>
+                      <MethodProgressVisual method="bazi" label="正在校准四柱与五行" />
                     </div>
                   </div>
                 </div>

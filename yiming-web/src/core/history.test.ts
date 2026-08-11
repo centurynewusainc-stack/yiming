@@ -1,6 +1,7 @@
 import { beforeEach, describe, expect, it } from 'vitest'
 
-import { addRecord, findRecordById, getRecords, sanitizeHistoryRecord } from './history'
+import { addRecord, findRecordById, getAllRecords, getRecords, sanitizeHistoryRecord } from './history'
+import { getItem } from './storage'
 import { StorageKeys } from './types'
 
 const createLocalStorage = (): Storage => {
@@ -58,6 +59,32 @@ describe('sanitizeHistoryRecord', () => {
 describe('history persistence gates blank analysis', () => {
   beforeEach(() => {
     localStorage.clear()
+  })
+
+  it('preserves malformed history bytes and unrelated settings', async () => {
+    localStorage.setItem(StorageKeys.DIVINATION_RECORDS, '{broken')
+    localStorage.setItem(StorageKeys.SETTINGS, JSON.stringify({ theme: 'dark' }))
+
+    await expect(getAllRecords()).resolves.toEqual([])
+    expect(getItem<{ theme: string }>(StorageKeys.SETTINGS).data).toEqual({ theme: 'dark' })
+    expect(localStorage.getItem(StorageKeys.DIVINATION_RECORDS)).toBe('{broken')
+  })
+
+  it('keeps the newest one hundred records per method', async () => {
+    for (let index = 0; index < 105; index += 1) {
+      await addRecord({
+        id: `record-${index}`,
+        type: 'liuyao',
+        timestamp: index,
+        data: {},
+        master: null,
+      })
+    }
+
+    const records = await getRecords('liuyao')
+    expect(records).toHaveLength(100)
+    expect(records[0]?.id).toBe('record-104')
+    expect(records.at(-1)?.id).toBe('record-5')
   })
 
   it('does not persist punctuation-only analysis on write', async () => {

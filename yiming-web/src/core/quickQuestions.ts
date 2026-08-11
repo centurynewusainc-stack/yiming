@@ -1,103 +1,50 @@
 export interface QuickQuestionConfig {
-  liuyao: string[];
-  qimen: string[];
-  palmistry: string[];
-  zhougong: string[];
+  liuyao: string[]
+  qimen: string[]
+  palmistry: string[]
+  zhougong: string[]
 }
 
-// 快速开始问题配置
 export const quickQuestionsConfig: QuickQuestionConfig = {
   liuyao: [
-    '今年运势怎么样？',
-    '近期财运如何？',
-    '什么时候能遇到真爱？',
-    '与朋友的合作会顺利吗？',
-    '我的事业会有突破吗？',
-    '这次投资能赚钱吗？',
-    '我和TA有缘分吗？',
-    '家人身体健康吗？',
-    '应该换工作吗？',
-    '今年适合买房吗？',
-    '孩子的学业如何？',
-    '出国发展好吗？'
+    '目前这件事最值得留意的变化是什么？', '近期事业推进的阻力在哪里？', '这次合作适合继续投入吗？',
+    '现在调整工作方向是否合适？', '这项投资应当先验证什么？', '我与对方的关系会如何发展？',
+    '今年置业需要注意哪些条件？', '这次出行的准备是否充分？', '近期财务安排应当保守还是积极？',
+    '当前决策有哪些被忽略的风险？', '学习计划怎样安排更顺势？', '家庭事务应该从哪里着手？',
   ],
   qimen: [
-    '今年事业发展如何？',
-    '近期财运怎么样？',
-    '什么时候能遇到合适的人？',
-    '当前决策是否正确？',
-    '这个项目能成功吗？',
-    '应该投资这个机会吗？',
-    '搬家的时机合适吗？',
-    '与合作伙伴关系如何？',
-    '官司能打赢吗？',
-    '出行是否顺利？',
-    '求学之路如何？',
-    '健康方面需要注意什么？'
+    '这个项目目前的最佳突破口在哪里？', '近期适合主动争取新机会吗？', '当前谈判应该先处理哪个条件？',
+    '这次迁居的时机与准备是否匹配？', '合作关系中谁是关键推动者？', '下一阶段事业应当守成还是拓展？',
+    '这次出行有哪些时间与方位提示？', '当前计划最可能受什么因素影响？', '求职时应该突出哪类优势？',
+    '财务决策有哪些可先小步验证？', '关系沟通的合适切入点是什么？', '近期身心节律应如何调整？',
   ],
   palmistry: [
-    '看看我的运势如何？',
-    '我的事业线怎么样？',
-    '感情线说明什么？',
-    '财运好不好？',
-    '健康方面有什么提示？',
-    '我适合做什么工作？',
-    '婚姻运势如何？',
-    '有贵人相助吗？',
-    '晚年生活怎么样？',
-    '子女运势如何？',
-    '我的性格特点是什么？',
-    '需要注意哪些方面？'
+    '掌纹反映出哪些稳定的行为倾向？', '事业相关纹路有哪些可见特征？', '感情线的形态通常如何解释？',
+    '掌型与做事方式有什么传统说法？', '哪些细节与压力管理有关？', '我可能更适合怎样的工作环境？',
+    '关系经营上有哪些可参考的提醒？', '手掌中哪些区域需要更清晰的照片？', '长期成长更适合怎样积累？',
+    '沟通与决策倾向有什么线索？', '请区分可见特征与传统解释', '有哪些结论仍需要现实验证？',
   ],
   zhougong: [
-    '梦见蛇是什么意思？',
-    '梦见死人说明什么？',
-    '梦见水预示着什么？',
-    '梦见考试失败怎么办？',
-    '梦见飞翔代表什么？',
-    '梦见迷路有何含义？',
-    '梦见结婚是好事吗？',
-    '梦见掉牙齿什么征兆？',
-    '梦见老家的房子',
-    '梦见已故的亲人',
-    '梦见捡到钱财',
-    '梦见被人追赶'
-  ]
-};
+    '反复梦见水可能与什么感受有关？', '梦见被追赶通常反映哪些压力？', '梦见考试失利可以怎样理解？',
+    '梦见已故亲人时应关注什么情绪？', '梦见迷路与近期选择有关吗？', '梦见飞翔可能象征什么愿望？',
+    '梦见老房子与记忆有什么联系？', '梦见掉牙有哪些常见心理解释？', '梦见结婚是否一定预示现实事件？',
+    '梦见捡到钱可以从哪些角度理解？', '梦见蛇时哪些情境细节最重要？', '怎样记录梦境才能得到更可靠的分析？',
+  ],
+}
 
-/**
- * 从指定类型的问题列表中随机选择指定数量的问题
- * @param type 占卜类型
- * @param count 选择数量，默认3个
- * @returns 随机选择的问题数组
- */
-export const getRandomQuestions = (
-  type: keyof QuickQuestionConfig, 
-  count: number = 3
-): string[] => {
-  const questions = quickQuestionsConfig[type];
-  if (!questions || questions.length === 0) {
-    return [];
+export const getRandomQuestions = (type: keyof QuickQuestionConfig, count = 3): string[] => {
+  const pool = [...quickQuestionsConfig[type]]
+  const wanted = Math.max(0, Math.min(Math.floor(count), pool.length))
+  for (let index = pool.length - 1; index > 0; index -= 1) {
+    const swapIndex = Math.floor(Math.random() * (index + 1))
+    ;[pool[index], pool[swapIndex]] = [pool[swapIndex], pool[index]]
   }
+  return pool.slice(0, wanted)
+}
 
-  // 如果问题总数小于等于需要的数量，直接返回所有问题
-  if (questions.length <= count) {
-    return [...questions];
-  }
-
-  // 随机选择指定数量的问题
-  const shuffled = [...questions].sort(() => Math.random() - 0.5);
-  return shuffled.slice(0, count);
-};
-
-/**
- * 获取所有类型的问题统计
- */
-export const getQuestionStats = () => {
-  return {
-    liuyao: quickQuestionsConfig.liuyao.length,
-    qimen: quickQuestionsConfig.qimen.length,
-    palmistry: quickQuestionsConfig.palmistry.length,
-    total: Object.values(quickQuestionsConfig).reduce((sum, questions) => sum + questions.length, 0)
-  };
-}; 
+export const getQuestionStats = () => ({
+  liuyao: quickQuestionsConfig.liuyao.length,
+  qimen: quickQuestionsConfig.qimen.length,
+  palmistry: quickQuestionsConfig.palmistry.length,
+  total: Object.values(quickQuestionsConfig).reduce((total, questions) => total + questions.length, 0),
+})

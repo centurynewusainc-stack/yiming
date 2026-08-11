@@ -1,14 +1,15 @@
-import { BrowserRouter } from 'react-router-dom';
-import { Layout } from './components/layout';
-import './App.css';
-import './styles/platformClosure.css';
+import { BrowserRouter } from 'react-router-dom'
 
-function App() {
+import { Layout } from './components/layout'
+import './App.css'
+import './styles/platformClosure.css'
+
+export function YimingApp() {
   return (
     <BrowserRouter>
       <Layout />
     </BrowserRouter>
-  );
+  )
 }
 
-export default App;
+export default YimingApp

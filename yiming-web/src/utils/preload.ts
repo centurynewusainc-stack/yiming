@@ -1,81 +1,31 @@
-/**
- * 组件预加载工具
- * 用于在用户交互前预加载组件
- */
-
-// 预加载组件映射
-const componentPreloaders = {
+const loaders = {
   liuyao: () => import('../games/liuyao/LiuYaoPage'),
   qimen: () => import('../games/qimen/QiMenPage'),
   bazi: () => import('../games/bazi/BaZiPage'),
   lifekline: () => import('../games/lifekline/LifeKlinePage'),
   palmistry: () => import('../games/palmistry/PalmistryPage'),
-  zhougong: () => import('../games/zhougong/ZhouGongPage')
-};
+  zhougong: () => import('../games/zhougong/ZhouGongPage'),
+} as const
 
-export type PreloadComponentKey = keyof typeof componentPreloaders;
+export type PreloadComponentKey = keyof typeof loaders
+const pending = new Map<PreloadComponentKey, Promise<unknown>>()
 
-/**
- * 预加载指定组件
- * @param componentKey 组件键名
- */
-export const preloadComponent = (componentKey: PreloadComponentKey) => {
-  if (componentPreloaders[componentKey]) {
-    componentPreloaders[componentKey]();
-  }
-};
+export const preloadComponent = (key: PreloadComponentKey) => {
+  if (!pending.has(key)) pending.set(key, loaders[key]())
+  return pending.get(key)
+}
 
-/**
- * 预加载多个组件
- * @param componentKeys 组件键名数组
- */
-export const preloadComponents = (componentKeys: PreloadComponentKey[]) => {
-  componentKeys.forEach(key => preloadComponent(key));
-};
+export const preloadComponents = (keys: PreloadComponentKey[]) => Promise.all(keys.map(preloadComponent))
+export const preloadAllGames = () => preloadComponents(['liuyao', 'qimen', 'bazi', 'palmistry', 'zhougong'])
 
-/**
- * 预加载所有游戏组件
- */
-export const preloadAllGames = () => {
-  preloadComponents(['liuyao', 'qimen', 'bazi', 'palmistry', 'zhougong']);
-};
+export const preloadComponentOnIdle = (key: PreloadComponentKey) => {
+  const preload = () => { void preloadComponent(key) }
+  if (typeof requestIdleCallback === 'function') return requestIdleCallback(preload)
+  return window.setTimeout(preload, 1)
+}
 
-/**
- * 在空闲时间预加载组件
- * @param componentKey 组件键名
- */
-export const preloadComponentOnIdle = (componentKey: PreloadComponentKey) => {
-  if ('requestIdleCallback' in window) {
-    requestIdleCallback(() => {
-      preloadComponent(componentKey);
-    });
-  } else {
-    // 降级方案：使用setTimeout
-    setTimeout(() => {
-      preloadComponent(componentKey);
-    }, 1);
-  }
-};
-
-/**
- * 在鼠标悬停时预加载组件
- * @param element HTML元素
- * @param componentKey 组件键名
- */
-export const preloadOnHover = (element: HTMLElement, componentKey: PreloadComponentKey) => {
-  let isPreloaded = false;
-  
-  const handleMouseEnter = () => {
-    if (!isPreloaded) {
-      preloadComponent(componentKey);
-      isPreloaded = true;
-    }
-  };
-  
-  element.addEventListener('mouseenter', handleMouseEnter, { once: true });
-  
-  // 返回清理函数
-  return () => {
-    element.removeEventListener('mouseenter', handleMouseEnter);
-  };
-}; 
+export const preloadOnHover = (element: HTMLElement, key: PreloadComponentKey) => {
+  const preload = () => { void preloadComponent(key) }
+  element.addEventListener('mouseenter', preload, { once: true })
+  return () => element.removeEventListener('mouseenter', preload)
+}

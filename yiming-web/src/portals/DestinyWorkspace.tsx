@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
 import { Sparkles } from 'lucide-react'
-import { ProductHeader } from './ProductHeader'
+import { ProductHeader } from '@runtime-product-header'
 import './destinyWorkspace.css'
 import './portalLuxury.css'
 

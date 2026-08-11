@@ -1,9 +1,23 @@
 import { configDefaults, defineConfig } from 'vitest/config'
 import react from '@vitejs/plugin-react'
+import { loadEnv } from 'vite'
+import { fileURLToPath } from 'node:url'
 
 // https://vite.dev/config/
-export default defineConfig({
+export default defineConfig(({ mode }) => {
+  const env = loadEnv(mode, process.cwd(), '')
+  const previewEnabled = env.VITE_PUBLIC_PREVIEW?.trim().toLowerCase() === 'true'
+  const source = (path: string) => fileURLToPath(new URL(path, import.meta.url))
+
+  return {
   plugins: [react()],
+  resolve: {
+    alias: {
+      '@runtime-layout': source(previewEnabled ? './src/components/layout/PublicPreviewLayout.tsx' : './src/components/layout/Layout.tsx'),
+      '@runtime-product-header': source(previewEnabled ? './src/portals/PublicPreviewHeader.tsx' : './src/portals/ProductHeader.tsx'),
+      '@runtime-historical-case-loader': source(previewEnabled ? './src/core/publicPreviewHistoricalCaseLoader.ts' : './src/core/historicalCaseLoader.ts'),
+    },
+  },
   test: {
     // Backend file-store tests mutate process.env and CommonJS caches; process isolation prevents cross-file flakes.
     pool: 'forks',
@@ -83,5 +97,6 @@ export default defineConfig({
     logOverride: { 'this-is-undefined-in-esm': 'silent' },
     // 只在生产环境移除所有console和debugger
     drop: process.env.NODE_ENV === 'production' ? ['console', 'debugger'] : []
+  }
   }
 })

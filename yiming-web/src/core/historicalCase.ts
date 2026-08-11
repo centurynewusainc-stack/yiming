@@ -1,4 +1,5 @@
 import type { ConsultationDetailRecord } from '../records/recordApi'
+import { loadStoredEinsteinCase, type HistoricalCaseLoader } from '@runtime-historical-case-loader'
 import { publicPreview } from './publicPreview'
 import { getPublicPreviewInsight, type PublicPreviewInsightTopic } from './publicPreviewInsights'
 import type { PublicSourceRef } from './publicPreviewCase'
@@ -74,16 +75,6 @@ export const toHistoricalCaseInsight = (
     method: record.method,
     updatedAt: record.updatedAt,
   }
-}
-
-type HistoricalCaseLoader = (
-  ownerId: string,
-  threadId: string,
-) => Promise<ConsultationDetailRecord>
-
-const loadStoredEinsteinCase: HistoricalCaseLoader = async (ownerId, threadId) => {
-  const { getConsultationRecordDetail } = await import('../records/recordApi')
-  return getConsultationRecordDetail(ownerId, threadId)
 }
 
 const isPublicPreviewTopic = (

@@ -10,7 +10,7 @@ import {
   isCloudProfileAvailable,
 } from "../core/trustedDataApi";
 import { buildDailyAlmanac } from "../time/almanac";
-import { ProductHeader } from "../portals/ProductHeader";
+import { ProductHeader } from "@runtime-product-header";
 import "./homeDestiny.css";
 
 const questions = [

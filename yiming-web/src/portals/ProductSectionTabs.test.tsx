@@ -31,4 +31,24 @@ describe('ProductSectionTabs', () => {
     expect(screen.getByRole('link', { name: /命运咨询/ })).not.toHaveAttribute('aria-current')
     expect(screen.getByRole('link', { name: /议题与复盘/ })).toHaveAttribute('aria-current', 'page')
   })
+
+  it('公开预览只保留获准的流年与咨询入口', () => {
+    const { rerender } = render(
+      <MemoryRouter initialEntries={['/forecast']}>
+        <ProductSectionTabs kind="forecast" previewEnabled />
+      </MemoryRouter>,
+    )
+
+    expect(screen.getByRole('link', { name: /年度流年/ })).toBeInTheDocument()
+    expect(screen.queryByRole('link', { name: /今日运势/ })).not.toBeInTheDocument()
+    expect(screen.queryByRole('link', { name: /人生时间线/ })).not.toBeInTheDocument()
+
+    rerender(
+      <MemoryRouter initialEntries={['/advisor/conversations']}>
+        <ProductSectionTabs kind="advisor" previewEnabled />
+      </MemoryRouter>,
+    )
+    expect(screen.getByRole('link', { name: /命运咨询/ })).toBeInTheDocument()
+    expect(screen.queryByRole('link', { name: /议题与复盘/ })).not.toBeInTheDocument()
+  })
 })

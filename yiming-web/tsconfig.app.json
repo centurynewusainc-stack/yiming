@@ -12,6 +12,12 @@
     "allowImportingTsExtensions": true,
     "verbatimModuleSyntax": true,
     "moduleDetection": "force",
+    "baseUrl": ".",
+    "paths": {
+      "@runtime-layout": ["src/components/layout/Layout.tsx"],
+      "@runtime-product-header": ["src/portals/ProductHeader.tsx"],
+      "@runtime-historical-case-loader": ["src/core/historicalCaseLoader.ts"]
+    },
     "noEmit": true,
     "jsx": "react-jsx",
 

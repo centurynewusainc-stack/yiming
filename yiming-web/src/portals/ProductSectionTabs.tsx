@@ -19,14 +19,15 @@ const isActive = (pathname: string, to: string) =>
     ? pathname === to
     : pathname === to || pathname.startsWith(`${to}/`)
 
-export const ProductSectionTabs = ({ kind }: { kind: keyof typeof sections }) => {
+export const ProductSectionTabs = ({ kind, previewEnabled = false }: { kind: keyof typeof sections; previewEnabled?: boolean }) => {
   const location = useLocation()
+  const visibleSections = previewEnabled ? sections[kind].slice(0, 1) : sections[kind]
 
   return (
     <nav className="product-section-tabs" aria-label={kind === 'forecast' ? '流年分析页面' : '命运咨询页面'}>
       <span className="product-section-tabs__sigil" aria-hidden="true"><Sparkles /></span>
       <div className="product-section-tabs__scroll">
-        {sections[kind].map(({ to, label, note, icon: Icon }) => {
+        {visibleSections.map(({ to, label, note, icon: Icon }) => {
           const active = isActive(location.pathname, to)
           return (
             <Link key={to} to={to} className={active ? 'is-active' : undefined} aria-current={active ? 'page' : undefined}>

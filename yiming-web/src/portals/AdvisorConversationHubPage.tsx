@@ -12,9 +12,8 @@ import { useMemo, useState, type FormEvent } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { getConsultationThreads } from "../consultation/storage";
 import { categoryLabel } from "../consultation/reportTemplate";
-import { getActiveBirthProfile } from "../core/activeBirthProfile";
 import { historicalFigureDemo } from "../core/historicalFigureDemo";
-import { buildPortalDestinyExperience } from "../core/portalDestinyExperience";
+import { buildActivePortalDestinyExperience } from "../core/portalDestinyExperience";
 import { publicPreview } from "../core/publicPreview";
 import { PUBLIC_PREVIEW_INSIGHTS } from "../core/publicPreviewInsights";
 import { DestinyWorkspace, PortalVisual } from "./DestinyWorkspace";
@@ -32,7 +31,7 @@ const AdvisorConversationHubPage = ({ previewEnabled = publicPreview.enabled }: 
     [previewEnabled],
   );
   const experience = useMemo(
-    () => buildPortalDestinyExperience(getActiveBirthProfile()),
+    () => buildActivePortalDestinyExperience(),
     [],
   );
   const reading = experience.reading;

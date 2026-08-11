@@ -1,10 +1,9 @@
 import { ChevronDown, Heart, MessageCircleHeart, Send, Sparkles } from "lucide-react";
 import { useMemo, useState, type FormEvent } from "react";
 import { useNavigate } from "react-router-dom";
-import { getActiveBirthProfile } from "../core/activeBirthProfile";
 import { EINSTEIN_CASE_SUBJECT } from "../core/historicalCase";
 import {
-  buildPortalDestinyExperience,
+  buildActivePortalDestinyExperience,
   calculateZodiacCompatibility,
   zodiacSigns,
 } from "../core/portalDestinyExperience";
@@ -14,7 +13,7 @@ import { useHistoricalCaseInsight } from "./useHistoricalCaseInsight";
 const RelationshipAdvisorPage = () => {
   const navigate = useNavigate();
   const experience = useMemo(
-    () => buildPortalDestinyExperience(getActiveBirthProfile()),
+    () => buildActivePortalDestinyExperience(),
     [],
   );
   const ownSign = experience.astrology?.sun.sign || "天秤";

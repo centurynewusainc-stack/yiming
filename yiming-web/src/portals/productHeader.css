@@ -75,5 +75,5 @@
 
 /* Pad 与 H5 已由 Rail / BottomTab 提供同源导航，避免出现双顶栏。 */
 @media (max-width: 79.99rem) {
-  .product-header { display: none; }
+  .product-header:not(.product-header--preview) { display: none; }
 }

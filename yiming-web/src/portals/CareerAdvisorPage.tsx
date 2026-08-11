@@ -1,10 +1,9 @@
 import { ArrowRight, BookOpen, Crown, Search, Sparkles, Target, TrendingUp, UsersRound } from 'lucide-react'
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { getActiveBirthProfile } from '../core/activeBirthProfile'
 import { EINSTEIN_CASE_SUBJECT } from '../core/historicalCase'
 import { careerFamilies, matchCareerFamilies } from '../core/careerDestinyCatalog'
-import { buildPortalDestinyExperience } from '../core/portalDestinyExperience'
+import { buildActivePortalDestinyExperience } from '../core/portalDestinyExperience'
 import { CareerAbilityRadar } from './PortalDataVisuals'
 import { DestinyWorkspace } from './DestinyWorkspace'
 import { useHistoricalCaseInsight } from './useHistoricalCaseInsight'
@@ -12,7 +11,7 @@ import { useHistoricalCaseInsight } from './useHistoricalCaseInsight'
 const stageIcons = [BookOpen, TrendingUp, UsersRound, Crown]
 
 const CareerAdvisorPage = () => {
-  const experience = useMemo(() => buildPortalDestinyExperience(getActiveBirthProfile()), [])
+  const experience = useMemo(() => buildActivePortalDestinyExperience(), [])
   const matches = useMemo(() => matchCareerFamilies(experience.abilities), [experience.abilities])
   const [selectedId, setSelectedId] = useState(matches[0]?.id || careerFamilies[0].id)
   const [query, setQuery] = useState('')

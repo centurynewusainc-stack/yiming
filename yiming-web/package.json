@@ -38,7 +38,7 @@
     "astronomy-engine": "2.1.19",
     "axios": "^1.10.0",
     "dotenv": "^16.5.0",
-    "framer-motion": "^12.18.1",
+    "framer-motion": "^13.0.0",
     "lucide-react": "^0.518.0",
     "lunar-javascript": "^1.7.7",
     "react": "^19.1.0",

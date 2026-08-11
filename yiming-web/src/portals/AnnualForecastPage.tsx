@@ -10,7 +10,7 @@ import {
 } from "lucide-react";
 import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import { getAnonymousBirthProfile } from "../core/anonymousProfile";
+import { getActiveBirthProfile } from "../core/activeBirthProfile";
 import { EINSTEIN_CASE_SUBJECT } from "../core/historicalCase";
 import {
   buildPortalDestinyExperience,
@@ -31,7 +31,7 @@ const scoreIcons: Record<FortuneDomain, typeof Sparkles> = {
 
 const AnnualForecastPage = () => {
   const experience = useMemo(
-    () => buildPortalDestinyExperience(getAnonymousBirthProfile()),
+    () => buildPortalDestinyExperience(getActiveBirthProfile()),
     [],
   );
   const currentYear = experience.reading.current.year;

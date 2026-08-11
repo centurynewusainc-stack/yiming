@@ -13,6 +13,13 @@ const renderHome = () =>
     </MemoryRouter>,
   )
 
+const renderPreviewHome = () =>
+  render(
+    <MemoryRouter>
+      <HomePage previewEnabled />
+    </MemoryRouter>,
+  )
+
 describe('HomePage「AI Destiny OS」首页', () => {
   afterEach(() => {
     cleanup()
@@ -46,5 +53,17 @@ describe('HomePage「AI Destiny OS」首页', () => {
     expect(screen.getByRole('heading', { name: /今日所宜/ })).toBeInTheDocument()
     expect(screen.getByRole('heading', { name: /今日所忌/ })).toBeInTheDocument()
     expect(screen.getByText(/经纬度 · 时区/)).toBeInTheDocument()
+  })
+
+  it('公开预览展示统一案例并移除个人写入入口', () => {
+    renderPreviewHome()
+
+    expect(screen.getByText('阿尔伯特·爱因斯坦')).toBeInTheDocument()
+    expect(screen.getByText(/1879-03-14 · 11:30 LMT/)).toBeInTheDocument()
+    expect(screen.getByText('历史人物案例')).toBeInTheDocument()
+    expect(screen.getByRole('link', { name: /查看预生成解读/ })).toHaveAttribute('href', '/advisor/conversations')
+    expect(screen.queryByText('完善档案')).not.toBeInTheDocument()
+    expect(screen.queryByText('系统设置')).not.toBeInTheDocument()
+    expect(screen.queryByRole('button', { name: '开始咨询' })).not.toBeInTheDocument()
   })
 })

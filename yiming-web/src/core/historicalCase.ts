@@ -50,6 +50,7 @@ export type HistoricalCaseInsight = {
   promptVersion?: string
   modelId?: string
   sourceRefs?: readonly PublicSourceRef[]
+  reviewedAt?: string
 }
 
 export const toHistoricalCaseInsight = (
@@ -105,6 +106,7 @@ export const resolveEinsteinCaseInsight = async (
       promptVersion: snapshot.promptVersion,
       modelId: snapshot.modelId,
       sourceRefs: snapshot.sourceRefs,
+      reviewedAt: snapshot.reviewedAt,
     }
   }
 

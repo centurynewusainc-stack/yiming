@@ -1,5 +1,6 @@
 import { CalendarRange, History, MessageCircle, Route, Sparkles, Sunrise } from 'lucide-react'
 import { Link, useLocation } from 'react-router-dom'
+import { publicPreview } from '../core/publicPreview'
 import './productSectionTabs.css'
 
 const sections = {
@@ -19,7 +20,7 @@ const isActive = (pathname: string, to: string) =>
     ? pathname === to
     : pathname === to || pathname.startsWith(`${to}/`)
 
-export const ProductSectionTabs = ({ kind, previewEnabled = false }: { kind: keyof typeof sections; previewEnabled?: boolean }) => {
+export const ProductSectionTabs = ({ kind, previewEnabled = publicPreview.enabled }: { kind: keyof typeof sections; previewEnabled?: boolean }) => {
   const location = useLocation()
   const visibleSections = previewEnabled ? sections[kind].slice(0, 1) : sections[kind]
 

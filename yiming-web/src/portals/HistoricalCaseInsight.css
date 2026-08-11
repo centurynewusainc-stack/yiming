@@ -175,6 +175,21 @@
 .historical-case__details summary { width: max-content; cursor: pointer; color: #d9b970; }
 .historical-case__details p { line-height: 1.7; }
 .historical-case__details small { color: #858292; line-height: 1.6; }
+.historical-case__provenance {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .42rem .75rem;
+  margin-top: .72rem;
+  padding: .6rem .72rem;
+  border: 1px solid rgba(216, 179, 106, .16);
+  border-radius: .68rem;
+  color: #858292;
+  background: rgba(4, 7, 22, .42);
+  font-size: .65rem;
+}
+.historical-case__provenance strong { color: #d8bf89; font-weight: 600; }
 .historical-case__footer {
   position: relative;
   z-index: 1;

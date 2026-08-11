@@ -110,9 +110,17 @@ const CaseBody = ({ insight, compact = false }: { insight: HistoricalCaseInsight
         {insight.warnings[0] ? <small>{insight.warnings[0]}</small> : null}
       </details>
     ) : null}
+    {!compact && insight.modelId && insight.promptVersion && insight.calculationVersion ? (
+      <div className="historical-case__provenance" aria-label="预生成解读版本">
+        <span>模型 <strong>{insight.modelId}</strong></span>
+        <span>Prompt <strong>{insight.promptVersion}</strong></span>
+        <span>计算 <strong>{insight.calculationVersion}</strong></span>
+        <span>审核 <strong>{insight.reviewedAt ? readableDate(Date.parse(insight.reviewedAt)) : readableDate(insight.updatedAt)}</strong></span>
+      </div>
+    ) : null}
     <footer className="historical-case__footer">
       <span>确定性排盘 → 结构化依据 → DeepSeek 解读</span>
-      <small>PostgreSQL 案例档案 · {readableDate(insight.updatedAt)}</small>
+      <small>{insight.modelId ? '本地审核快照' : 'PostgreSQL 案例档案'} · {readableDate(insight.updatedAt)}</small>
     </footer>
   </>
 )

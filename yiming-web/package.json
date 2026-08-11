@@ -25,6 +25,7 @@
     "quality:check": "vitest run src/quality src/games/bazi/engine/baziEngineAdapter.test.ts src/games/qimen/goldenCases.test.ts src/games/liuyao/familyWealthGoldenPath.test.ts src/games/liuyao/movingChangedGoldenPath.test.ts src/games/zhougong/dreamAnchor.test.ts src/games/palmistry/mainLineAnchor.test.ts",
     "test:watch": "vitest",
     "preview": "vite preview --host 0.0.0.0",
+    "preview:public": "vite preview --host 127.0.0.1 --port 4173 --strictPort",
     "pm2:dev": "pm2 start ecosystem.config.cjs",
     "pm2:stop": "pm2 stop ecosystem.config.cjs",
     "pm2:restart": "pm2 restart ecosystem.config.cjs",

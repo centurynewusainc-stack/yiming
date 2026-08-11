@@ -27,7 +27,10 @@ const AdvisorConversationHubPage = ({ previewEnabled = publicPreview.enabled }: 
   const navigate = useNavigate();
   const [question, setQuestion] = useState("");
   const [search, setSearch] = useState("");
-  const threads = previewEnabled ? [] : getConsultationThreads();
+  const threads = useMemo(
+    () => previewEnabled ? [] : getConsultationThreads(),
+    [previewEnabled],
+  );
   const experience = useMemo(
     () => buildPortalDestinyExperience(getActiveBirthProfile()),
     [],

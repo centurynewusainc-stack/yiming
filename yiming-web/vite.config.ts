@@ -7,6 +7,9 @@ export default defineConfig({
   test: {
     // Backend file-store tests mutate process.env and CommonJS caches; process isolation prevents cross-file flakes.
     pool: 'forks',
+    // Supertest suites create short-lived local listeners. Serial workers avoid intermittent ECONNRESET
+    // failures while retaining per-file process isolation and a fast full-suite runtime.
+    maxWorkers: 1,
     // Node's built-in test runner owns the compliance verifier tests.
     exclude: [...configDefaults.exclude, 'scripts/compliance/**/*.test.mjs'],
   },

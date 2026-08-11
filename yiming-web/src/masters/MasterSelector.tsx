@@ -1,272 +1,97 @@
-/**
- * 大师选择器组件
- * 显示可用的AI占卜大师，并允许用户选择
- */
-
-import React, { useState, useEffect, useRef } from 'react';
-import { motion } from 'framer-motion';
-import type { Master } from '../types';
-import { fetchMasters, getDefaultMaster } from './service';
-import { colors, styleUtils, animations } from '../styles/modalStyles';
+import { useEffect, useRef, useState } from 'react'
+import { Check, LoaderCircle, TriangleAlert } from 'lucide-react'
+import { motion } from 'framer-motion'
+import type { Master } from '../types'
+import { fetchMasters, getDefaultMaster } from './service'
 
 interface MasterSelectorProps {
-  /** 当前选中的大师 */
-  selectedMaster: Master | null;
-  /** 大师选择变化回调 */
-  onMasterChange: (master: Master) => void;
-  /** 是否显示加载状态 */
-  loading?: boolean;
-  /** 组件样式类名 */
-  className?: string;
-  /** 是否紧凑模式 */
-  compact?: boolean;
+  selectedMaster: Master | null
+  onMasterChange: (master: Master) => void
+  loading?: boolean
+  className?: string
+  compact?: boolean
 }
 
-export const MasterSelector: React.FC<MasterSelectorProps> = ({
-  selectedMaster,
-  onMasterChange,
-  loading = false,
-  compact = false
-}) => {
-  const [masters, setMasters] = useState<Master[]>([]);
-  const [isLoading, setIsLoading] = useState(true);
-  const [error, setError] = useState<string | null>(null);
-  const initialSelectedMasterRef = useRef(selectedMaster);
-  const initialOnMasterChangeRef = useRef(onMasterChange);
+type LoadState =
+  | { status: 'loading'; advisors: Master[]; message: '' }
+  | { status: 'ready'; advisors: Master[]; message: '' }
+  | { status: 'error'; advisors: Master[]; message: string }
 
-  // 加载大师数据
+const cardStyle = (selected: boolean, compact: boolean) => ({
+  position: 'relative' as const,
+  width: '100%',
+  minHeight: compact ? 72 : 86,
+  padding: compact ? '12px 42px 12px 14px' : '15px 46px 15px 16px',
+  borderRadius: 12,
+  border: selected ? '1px solid rgba(242,196,112,.75)' : '1px solid rgba(148,163,184,.18)',
+  background: selected
+    ? 'radial-gradient(circle at 90% 10%, rgba(162,103,218,.2), transparent 42%), linear-gradient(135deg, rgba(54,39,70,.9), rgba(15,18,31,.96))'
+    : 'linear-gradient(135deg, rgba(27,30,44,.88), rgba(10,13,25,.94))',
+  boxShadow: selected ? '0 0 0 1px rgba(242,196,112,.08), 0 14px 34px rgba(0,0,0,.3)' : 'inset 0 1px rgba(255,255,255,.025)',
+  color: '#f4efe8',
+  textAlign: 'left' as const,
+  cursor: 'pointer',
+})
+
+export function MasterSelector({ selectedMaster, onMasterChange, loading = false, className = '', compact = false }: MasterSelectorProps) {
+  const [state, setState] = useState<LoadState>({ status: 'loading', advisors: [], message: '' })
+  const initialSelection = useRef(selectedMaster)
+  const changeHandler = useRef(onMasterChange)
+  changeHandler.current = onMasterChange
+
   useEffect(() => {
-    const loadMasters = async () => {
-      try {
-        setIsLoading(true);
-        setError(null);
-        
-        const mastersData = await fetchMasters();
-        setMasters(mastersData);
-        
-        // 没有历史选择时使用配置中的兼容默认项。
-        if (!initialSelectedMasterRef.current && mastersData.length > 0) {
-          const defaultMaster = getDefaultMaster(mastersData);
-          if (defaultMaster) {
-            console.log('自动选择默认大师:', defaultMaster);
-            initialOnMasterChangeRef.current(defaultMaster);
-          }
-        }
-        
-      } catch (err) {
-        console.error('加载大师数据失败:', err);
-        setError(err instanceof Error ? err.message : '加载大师数据失败');
-      } finally {
-        setIsLoading(false);
+    let active = true
+    fetchMasters().then((advisors) => {
+      if (!active) return
+      setState({ status: 'ready', advisors, message: '' })
+      if (!initialSelection.current) {
+        const fallback = getDefaultMaster(advisors)
+        if (fallback) changeHandler.current(fallback)
       }
-    };
+    }).catch((error: unknown) => {
+      if (!active) return
+      setState({ status: 'error', advisors: [], message: error instanceof Error ? error.message : '顾问名录暂时无法读取' })
+    })
+    return () => { active = false }
+  }, [])
 
-    loadMasters();
-  }, []); // 移除selectedMaster和onMasterChange依赖避免循环
-
-  // 处理大师选择
-  const handleMasterSelect = (master: Master) => {
-    if (master.id !== selectedMaster?.id && !loading && !isLoading) {
-      console.log('用户选择大师:', master);
-      onMasterChange(master);
-    }
-  };
-
-  // 加载状态
-  if (isLoading) {
-    return (
-      <div style={{ padding: '16px' }}>
-        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-          <div style={{
-            width: '32px',
-            height: '32px',
-            border: '2px solid transparent',
-            borderTop: `2px solid ${colors.primary}`,
-            borderRadius: '50%',
-            ...animations.spin
-          }}></div>
-          <span style={{ marginLeft: '12px', color: colors.white }}>加载大师数据中...</span>
-        </div>
-      </div>
-    );
+  if (state.status === 'loading') {
+    return <div aria-label="正在载入顾问名录" className={className} role="status" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 10, minHeight: 72, color: '#c9c2cc' }}><LoaderCircle aria-hidden size={20} className="animate-spin" />正在载入顾问名录</div>
   }
 
-  // 错误状态
-  if (error) {
-    return (
-      <div style={{ padding: '16px' }}>
-        <div style={{
-          background: 'rgba(239, 68, 68, 0.2)',
-          border: '1px solid rgba(239, 68, 68, 0.5)',
-          borderRadius: '12px',
-          padding: '16px'
-        }}>
-          <div style={{ display: 'flex', alignItems: 'center' }}>
-            <div style={{ color: '#F87171', marginRight: '12px' }}>⚠️</div>
-            <div>
-              <h3 style={{ color: '#F87171', fontWeight: '500', margin: 0 }}>加载失败</h3>
-              <p style={{ color: '#FCA5A5', fontSize: '14px', marginTop: '4px', margin: 0 }}>{error}</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    );
+  if (state.status === 'error') {
+    return <div className={className} role="alert" style={{ display: 'flex', gap: 10, padding: 14, borderRadius: 12, color: '#fecaca', border: '1px solid rgba(248,113,113,.28)', background: 'rgba(127,29,29,.14)' }}><TriangleAlert aria-hidden size={20} /><span><strong style={{ display: 'block' }}>顾问名录加载失败</strong><small>{state.message}</small></span></div>
   }
 
-  // 无数据状态
-  if (masters.length === 0) {
-    return (
-      <div style={{ padding: '16px' }}>
-        <div style={{ textAlign: 'center', color: colors.gray[300] }}>
-          <p>暂无可用的大师</p>
-        </div>
-      </div>
-    );
+  if (state.advisors.length === 0) {
+    return <p className={className} role="status" style={{ margin: 0, padding: 16, textAlign: 'center', color: '#9ca3af' }}>当前没有可选顾问</p>
   }
 
   return (
-    <div>
-      <div style={{ 
-        display: 'grid', 
-        gap: '12px',
-        gridTemplateColumns: compact ? '1fr' : 'repeat(auto-fit, minmax(260px, 1fr))'
-      }}>
-        {masters.map((master) => {
-          const isSelected = selectedMaster?.id === master.id;
-          const isDisabled = loading || isLoading;
-          
-          const cardStyle = {
-            position: 'relative' as const,
-            cursor: isDisabled ? 'not-allowed' : 'pointer',
-            transition: 'all 0.3s ease',
-            borderRadius: '10px',
-            padding: '12px',
-            minHeight: compact ? '70px' : 'auto',
-            border: `2px solid ${isSelected ? colors.primary : '#333333'}`,
-            background: isSelected 
-              ? 'rgba(255, 153, 0, 0.1)' 
-              : '#111111',
-            opacity: isDisabled ? 0.5 : 1,
-            boxShadow: isSelected 
-              ? '0 8px 25px -8px rgba(255, 153, 0, 0.2)' 
-              : '0 2px 4px rgba(0, 0, 0, 0.1)'
-          };
-          
-          const hoverStyle = !isDisabled ? {
-            ...cardStyle,
-            border: `2px solid ${isSelected ? colors.primary : 'rgba(255, 153, 0, 0.5)'}`,
-            transform: 'translateY(-2px)',
-            boxShadow: '0 4px 12px rgba(0, 0, 0, 0.2)'
-          } : cardStyle;
-          
-          return (
-            <motion.div
-              key={master.id}
-              onClick={() => handleMasterSelect(master)}
-              style={cardStyle}
-              {...(!isDisabled ? styleUtils.createHoverHandlers(cardStyle, hoverStyle) : {})}
-              whileHover={!isDisabled ? { scale: 1.02, y: -2 } : {}}
-              whileTap={!isDisabled ? { scale: 0.98 } : {}}
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.3 }}
-            >
-              {/* 选中指示器 */}
-              {isSelected && (
-                                  <motion.div 
-                    style={{
-                      position: 'absolute',
-                      top: '10px',
-                      right: '10px'
-                    }}
-                  initial={{ scale: 0 }}
-                  animate={{ scale: 1 }}
-                  transition={{ delay: 0.1 }}
-                >
-                  <div style={{
-                    width: '12px',
-                    height: '12px',
-                    background: colors.primary,
-                    borderRadius: '50%',
-                    display: 'flex',
-                    alignItems: 'center',
-                    justifyContent: 'center'
-                  }}>
-                    <div style={{
-                      width: '6px',
-                      height: '6px',
-                      background: colors.black,
-                      borderRadius: '50%'
-                    }}></div>
-                  </div>
-                </motion.div>
-              )}
-              
-              {/* 大师信息 */}
-              <div style={{ 
-                display: 'flex', 
-                flexDirection: 'column', 
-                gap: '4px',
-                justifyContent: 'flex-start',
-                paddingRight: '20px',
-                minHeight: compact ? '46px' : 'auto',
-                flex: 1
-              }}>
-                <h4 style={{
-                  fontWeight: '500',
-                  fontSize: '15px',
-                  color: isSelected ? colors.white : colors.gray[200],
-                  margin: 0
-                }}>
-                  {master.name}
-                </h4>
-                <p style={{
-                  fontSize: '11px',
-                  lineHeight: '1.4',
-                  color: isSelected ? colors.gray[300] : colors.gray[400],
-                  margin: 0,
-                  overflow: 'hidden',
-                  textOverflow: 'ellipsis',
-                  display: '-webkit-box',
-                  WebkitLineClamp: compact ? 3 : 1,
-                  WebkitBoxOrient: 'vertical',
-                  wordBreak: 'break-word',
-                  flex: 1
-                }}>
-                  {master.description}
-                </p>
-              </div>
-              
-              {/* 加载状态覆盖 */}
-              {loading && isSelected && (
-                                  <div style={{
-                    position: 'absolute',
-                    top: 0,
-                    left: 0,
-                    right: 0,
-                    bottom: 0,
-                    background: 'rgba(0, 0, 0, 0.5)',
-                    borderRadius: '10px',
-                    display: 'flex',
-                    alignItems: 'center',
-                    justifyContent: 'center'
-                  }}>
-                  <div style={{
-                    width: '20px',
-                    height: '20px',
-                    border: '2px solid transparent',
-                    borderTop: `2px solid ${colors.primary}`,
-                    borderRadius: '50%',
-                    ...animations.spin
-                  }}></div>
-                </div>
-              )}
-            </motion.div>
-          );
-        })}
-      </div>
-      
-
+    <div className={className} style={{ display: 'grid', gridTemplateColumns: compact ? '1fr' : 'repeat(auto-fit, minmax(250px, 1fr))', gap: 12 }}>
+      {state.advisors.map((advisor, index) => {
+        const selected = selectedMaster?.id === advisor.id
+        const disabled = loading
+        return (
+          <motion.button
+            aria-pressed={selected}
+            disabled={disabled}
+            key={advisor.id}
+            onClick={() => { if (!selected) onMasterChange(advisor) }}
+            style={{ ...cardStyle(selected, compact), opacity: disabled ? .5 : 1, cursor: disabled ? 'not-allowed' : 'pointer' }}
+            initial={{ opacity: 0, y: 8 }}
+            animate={{ opacity: disabled ? .5 : 1, y: 0 }}
+            transition={{ duration: .2, delay: Math.min(index * .025, .15) }}
+            whileHover={disabled ? undefined : { y: -2, borderColor: 'rgba(242,196,112,.55)' }}
+            whileTap={disabled ? undefined : { scale: .985 }}
+          >
+            <span style={{ display: 'block', marginBottom: 5, fontSize: 15, fontWeight: 600, letterSpacing: '.02em' }}>{advisor.name}</span>
+            <span style={{ display: '-webkit-box', overflow: 'hidden', WebkitBoxOrient: 'vertical', WebkitLineClamp: compact ? 3 : 2, color: '#aaa3b2', fontSize: 12, lineHeight: 1.5 }}>{advisor.description}</span>
+            {selected ? <span aria-hidden style={{ position: 'absolute', top: 12, right: 12, display: 'grid', width: 22, height: 22, placeItems: 'center', borderRadius: '50%', color: '#17121d', background: 'linear-gradient(135deg,#f7dda2,#c89442)', boxShadow: '0 0 18px rgba(242,196,112,.35)' }}><Check size={14} strokeWidth={3} /></span> : null}
+            {disabled && selected ? <span aria-hidden style={{ position: 'absolute', inset: 0, display: 'grid', placeItems: 'center', borderRadius: 12, background: 'rgba(5,7,14,.6)' }}><LoaderCircle className="animate-spin" size={22} /></span> : null}
+          </motion.button>
+        )
+      })}
     </div>
-  );
-}; 
+  )
+}

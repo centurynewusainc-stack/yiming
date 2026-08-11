@@ -12,22 +12,26 @@ import { useMemo, useState, type FormEvent } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { getConsultationThreads } from "../consultation/storage";
 import { categoryLabel } from "../consultation/reportTemplate";
-import { getAnonymousBirthProfile } from "../core/anonymousProfile";
 import { historicalFigureDemo } from "../core/historicalFigureDemo";
-import { buildPortalDestinyExperience } from "../core/portalDestinyExperience";
+import { buildActivePortalDestinyExperience } from "../core/portalDestinyExperience";
+import { publicPreview } from "../core/publicPreview";
+import { PUBLIC_PREVIEW_INSIGHTS } from "../core/publicPreviewInsights";
 import { DestinyWorkspace, PortalVisual } from "./DestinyWorkspace";
 import { HistoricalCaseTag } from "./HistoricalCaseTag";
 import { HistoricalCaseLibrary } from "./HistoricalCaseInsight";
 import { AstrologyNatalWheel } from "./PortalDataVisuals";
 import { ProductSectionTabs } from "./ProductSectionTabs";
 
-const AdvisorConversationHubPage = () => {
+const AdvisorConversationHubPage = ({ previewEnabled = publicPreview.enabled }: { previewEnabled?: boolean }) => {
   const navigate = useNavigate();
   const [question, setQuestion] = useState("");
   const [search, setSearch] = useState("");
-  const threads = getConsultationThreads();
+  const threads = useMemo(
+    () => previewEnabled ? [] : getConsultationThreads(),
+    [previewEnabled],
+  );
   const experience = useMemo(
-    () => buildPortalDestinyExperience(getAnonymousBirthProfile()),
+    () => buildActivePortalDestinyExperience(),
     [],
   );
   const reading = experience.reading;
@@ -79,6 +83,21 @@ const AdvisorConversationHubPage = () => {
       href: "/advisor/relationship",
     },
   ];
+  const previewHistory = PUBLIC_PREVIEW_INSIGHTS.map((insight) => ({
+    title: insight.title,
+    meta: `预生成 AI 解读 · ${insight.modelId}`,
+    note: insight.conclusion,
+    href: insight.topic === "natal"
+      ? "/destiny"
+      : insight.topic === "fortune"
+        ? "/forecast"
+        : insight.topic === "career"
+          ? "/advisor/career"
+          : insight.topic === "relationship"
+            ? "/advisor/relationship"
+            : "/advisor/conversations",
+  }));
+  const fallbackHistory = previewEnabled ? previewHistory : demoHistory;
   const ask = (event: FormEvent) => {
     event.preventDefault();
     const value = question.trim();
@@ -91,7 +110,7 @@ const AdvisorConversationHubPage = () => {
 
   return (
     <DestinyWorkspace tone="violet">
-      <ProductSectionTabs kind="advisor" />
+      <ProductSectionTabs kind="advisor" previewEnabled={previewEnabled} />
       <HistoricalCaseLibrary />
       <section className="destiny-advisor-console portal-advisor-page">
         <aside className="destiny-advisor-history">
@@ -100,19 +119,15 @@ const AdvisorConversationHubPage = () => {
               <span>可信咨询记录</span>
               <h2>历史对话</h2>
             </div>
-            <Link to="/consultation/new" aria-label="开始新的咨询">
-              ＋
-            </Link>
+            {!previewEnabled ? <Link to="/consultation/new" aria-label="开始新的咨询">＋</Link> : null}
           </header>
-          <label>
-            <Search />
-            <span>搜索历史咨询</span>
-            <input
-              value={search}
-              onChange={(event) => setSearch(event.target.value)}
-              placeholder="输入问题关键词"
-            />
-          </label>
+          {!previewEnabled ? (
+            <label>
+              <Search />
+              <span>搜索历史咨询</span>
+              <input value={search} onChange={(event) => setSearch(event.target.value)} placeholder="输入问题关键词" />
+            </label>
+          ) : null}
           <div className="destiny-advisor-history__list">
             {visibleThreads.length
               ? visibleThreads.slice(0, 9).map((thread, index) => (
@@ -135,7 +150,7 @@ const AdvisorConversationHubPage = () => {
                     {index === 0 ? <Star /> : null}
                   </Link>
                 ))
-              : demoHistory.map((item, index) =>
+              : fallbackHistory.map((item, index) =>
                   item.href.startsWith("/") ? (
                     <Link
                       key={item.title}
@@ -173,9 +188,7 @@ const AdvisorConversationHubPage = () => {
                   ),
                 )}
           </div>
-          <Link to="/consultation/new" className="destiny-advisor-new">
-            ＋ 开始新的咨询
-          </Link>
+          {!previewEnabled ? <Link to="/consultation/new" className="destiny-advisor-new">＋ 开始新的咨询</Link> : null}
         </aside>
 
         <section className="destiny-advisor-dialogue">
@@ -193,9 +206,7 @@ const AdvisorConversationHubPage = () => {
               </h2>
               <p>命盘、流年、职业和关系咨询的统一工作台</p>
             </div>
-            <Link to="/records" aria-label="收藏的咨询">
-              <Star />
-            </Link>
+            {!previewEnabled ? <Link to="/records" aria-label="收藏的咨询"><Star /></Link> : null}
           </header>
           <div className="destiny-advisor-thread">
             <div className="destiny-advisor-opening">
@@ -308,24 +319,23 @@ const AdvisorConversationHubPage = () => {
               </div>
             )}
           </div>
-          <form className="destiny-advisor-composer" onSubmit={ask}>
-            <label htmlFor="advisor-question">输入新的咨询问题</label>
-            <div>
-              <input
-                id="advisor-question"
-                value={question}
-                onChange={(event) => setQuestion(event.target.value)}
-                placeholder="例如：我未来一年的职业发展方向如何？"
-              />
-              <button type="submit">
-                <Send />
-                开始咨询
-              </button>
+          {previewEnabled ? (
+            <div className="destiny-advisor-composer destiny-advisor-composer--preview">
+              <strong>预生成 AI 解读</strong>
+              <span>{PUBLIC_PREVIEW_INSIGHTS[0].modelId} · Prompt {PUBLIC_PREVIEW_INSIGHTS[0].promptVersion}</span>
+              <small>在线预览不会发送问题或调用模型；你可以核对审核快照与程序依据。</small>
+              <a href={publicPreview.issueUrl} target="_blank" rel="noreferrer">在 GitHub 反馈案例问题</a>
             </div>
-            <small>
-              命理与星座内容用于文化娱乐和自我观察；重要决定请结合现实信息。
-            </small>
-          </form>
+          ) : (
+            <form className="destiny-advisor-composer" onSubmit={ask}>
+              <label htmlFor="advisor-question">输入新的咨询问题</label>
+              <div>
+                <input id="advisor-question" value={question} onChange={(event) => setQuestion(event.target.value)} placeholder="例如：我未来一年的职业发展方向如何？" />
+                <button type="submit"><Send />开始咨询</button>
+              </div>
+              <small>命理与星座内容用于文化娱乐和自我观察；重要决定请结合现实信息。</small>
+            </form>
+          )}
         </section>
 
         <aside className="destiny-advisor-profile">
@@ -346,8 +356,8 @@ const AdvisorConversationHubPage = () => {
               <Link to="/forecast">流年预测</Link>
               <Link to="/advisor/career">职业发展</Link>
               <Link to="/advisor/relationship">情感分析</Link>
-              <Link to="/consultation/new?category=wealth">财富规划</Link>
-              <Link to="/records">咨询档案</Link>
+              {!previewEnabled ? <Link to="/consultation/new?category=wealth">财富规划</Link> : null}
+              {!previewEnabled ? <Link to="/records">咨询档案</Link> : null}
             </div>
           </section>
           <section>

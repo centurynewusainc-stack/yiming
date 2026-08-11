@@ -1,4 +1,8 @@
-import { getConsultationRecordDetail, type ConsultationDetailRecord } from '../records/recordApi'
+import type { ConsultationDetailRecord } from '../records/recordApi'
+import { loadStoredEinsteinCase, type HistoricalCaseLoader } from '@runtime-historical-case-loader'
+import { publicPreview } from './publicPreview'
+import { getPublicPreviewInsight, type PublicPreviewInsightTopic } from './publicPreviewInsights'
+import type { PublicSourceRef } from './publicPreviewCase'
 
 export const EINSTEIN_CASE_ID = 'historical-albert-einstein'
 export const EINSTEIN_PUBLIC_OWNER_ID = 'historical_case_albert_einstein_v1'
@@ -42,6 +46,11 @@ export type HistoricalCaseInsight = {
   warnings: string[]
   method: string
   updatedAt: number
+  calculationVersion?: string
+  promptVersion?: string
+  modelId?: string
+  sourceRefs?: readonly PublicSourceRef[]
+  reviewedAt?: string
 }
 
 export const toHistoricalCaseInsight = (
@@ -69,13 +78,46 @@ export const toHistoricalCaseInsight = (
   }
 }
 
-export const fetchEinsteinCaseInsight = async (
+const isPublicPreviewTopic = (
   topic: EinsteinCaseTopic,
+): topic is PublicPreviewInsightTopic => topic !== 'lifekline'
+
+export const resolveEinsteinCaseInsight = async (
+  previewEnabled: boolean,
+  topic: EinsteinCaseTopic,
+  loadBackend: HistoricalCaseLoader = loadStoredEinsteinCase,
 ): Promise<HistoricalCaseInsight> => {
+  if (previewEnabled) {
+    if (!isPublicPreviewTopic(topic)) throw new Error('公开预览不提供人生年谱接口')
+    const snapshot = getPublicPreviewInsight(topic)
+    return {
+      topic,
+      threadId: EINSTEIN_CASE_THREAD_IDS[topic],
+      title: snapshot.title,
+      conclusion: snapshot.conclusion,
+      summary: snapshot.conclusion,
+      basisSignals: [...snapshot.basisSignals],
+      explanation: snapshot.explanation,
+      timing: snapshot.timing,
+      warnings: [...snapshot.warnings],
+      method: 'reviewed-deepseek-snapshot',
+      updatedAt: Date.parse(snapshot.reviewedAt),
+      calculationVersion: snapshot.calculationVersion,
+      promptVersion: snapshot.promptVersion,
+      modelId: snapshot.modelId,
+      sourceRefs: snapshot.sourceRefs,
+      reviewedAt: snapshot.reviewedAt,
+    }
+  }
+
   const threadId = EINSTEIN_CASE_THREAD_IDS[topic]
-  const record = await getConsultationRecordDetail(EINSTEIN_PUBLIC_OWNER_ID, threadId)
+  const record = await loadBackend(EINSTEIN_PUBLIC_OWNER_ID, threadId)
   return toHistoricalCaseInsight(topic, record)
 }
+
+export const fetchEinsteinCaseInsight = async (
+  topic: EinsteinCaseTopic,
+): Promise<HistoricalCaseInsight> => resolveEinsteinCaseInsight(publicPreview.enabled, topic)
 
 export const fetchEinsteinCaseInsights = async (
   topics: EinsteinCaseTopic[] = ['natal', 'career', 'wealth', 'relationship', 'family', 'fortune'],
@@ -111,7 +153,7 @@ const isKlinePoint = (value: unknown): value is HistoricalLifeKlineCase['kline']
 }
 
 export const fetchEinsteinLifeKlineCase = async (): Promise<HistoricalLifeKlineCase> => {
-  const record = await getConsultationRecordDetail(
+  const record = await loadStoredEinsteinCase(
     EINSTEIN_PUBLIC_OWNER_ID,
     EINSTEIN_CASE_THREAD_IDS.lifekline,
   )

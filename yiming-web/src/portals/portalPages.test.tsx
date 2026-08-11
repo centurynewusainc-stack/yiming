@@ -155,4 +155,15 @@ describe("secondary page portals", () => {
     expect(screen.getByRole("button", { name: /开始咨询/ })).toBeTruthy();
     expect(await screen.findByTestId("historical-case-library")).toBeTruthy();
   });
+
+  it("renders the advisor as a read-only reviewed snapshot in public preview", async () => {
+    renderPage(<AdvisorConversationHubPage previewEnabled />, "/advisor/conversations");
+
+    expect(screen.getAllByText(/预生成 AI 解读/).length).toBeGreaterThan(0);
+    expect(screen.getByText(/deepseek-chat · Prompt public-case-interpretation-v1.0.0/)).toBeTruthy();
+    expect(screen.queryByRole("textbox")).toBeNull();
+    expect(screen.queryByRole("button", { name: /开始咨询/ })).toBeNull();
+    expect(screen.queryByRole("link", { name: /开始新的咨询/ })).toBeNull();
+    expect(screen.getByRole("link", { name: /反馈案例问题/ })).toHaveAttribute("target", "_blank");
+  });
 });

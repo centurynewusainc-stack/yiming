@@ -3,8 +3,11 @@ import type { ConsultationBirthInfo } from '../consultation/types'
 import { calculateAstrologyCoreChart } from '../games/astrology/engine'
 import type { AstrologyCoreChart } from '../games/astrology/types'
 import type { BaziCycleFacts } from '../games/bazi/time/types'
+import { getActiveBirthProfile } from './activeBirthProfile'
 import { historicalFigureDemo } from './historicalFigureDemo'
 import { buildDestinyReading, type AnnualReading, type DestinyReading } from './destinyReading'
+import { publicPreview } from './publicPreview'
+import { publicPreviewCase } from './publicPreviewCase'
 
 export type FortuneDomain = 'overall' | 'career' | 'wealth' | 'relationship' | 'health'
 
@@ -148,8 +151,15 @@ const careerMatches = (abilities: CareerAbility[]): CareerMatch[] => {
   }).sort((a, b) => b.score - a.score).slice(0, 3)
 }
 
-export const buildPortalDestinyExperience = (profile: ConsultationBirthInfo | null, now = new Date()) => {
-  const reading = buildDestinyReading(profile, now)
+export const buildPortalDestinyExperience = (
+  profile: ConsultationBirthInfo | null,
+  now = new Date(),
+  subjectNameOverride?: string,
+) => {
+  const baseReading = buildDestinyReading(profile, now)
+  const reading = subjectNameOverride
+    ? { ...baseReading, subjectName: subjectNameOverride }
+    : baseReading
   const precise = profile?.preciseBirth
   const astrology = reading.isDemo
     ? calculateAstrologyCoreChart({
@@ -157,7 +167,17 @@ export const buildPortalDestinyExperience = (profile: ConsultationBirthInfo | nu
         latitude: 48.4, longitude: 10, resolvedUtcOverride: '1879-03-14T10:50:00.000Z', utcOffsetMinutesOverride: 40,
       })
     : precise?.location
-      ? calculateAstrologyCoreChart({ birthDate: precise.localDate, birthTime: precise.localTime, timezone: precise.timezoneId, latitude: precise.location.latitude, longitude: precise.location.longitude, altitudeMeters: precise.location.altitudeMeters, ambiguousTime: 'earlier' })
+      ? calculateAstrologyCoreChart({
+          birthDate: precise.localDate,
+          birthTime: precise.localTime,
+          timezone: precise.timezoneId,
+          latitude: precise.location.latitude,
+          longitude: precise.location.longitude,
+          altitudeMeters: precise.location.altitudeMeters,
+          ambiguousTime: 'earlier',
+          resolvedUtcOverride: precise.resolvedUtc,
+          utcOffsetMinutesOverride: precise.utcOffsetMinutes,
+        })
       : null
   const annual = reading.annual.map((item) => scoreAnnual(reading, item))
   const abilities = astrology ? careerAbilities(reading, astrology) : []
@@ -170,6 +190,13 @@ export const buildPortalDestinyExperience = (profile: ConsultationBirthInfo | nu
     careerMatches: careerMatches(abilities),
   }
 }
+
+export const buildActivePortalDestinyExperience = (now = new Date()) =>
+  buildPortalDestinyExperience(
+    getActiveBirthProfile(),
+    now,
+    publicPreview.enabled ? publicPreviewCase.displayName : undefined,
+  )
 
 export const zodiacSigns = [
   { name: '白羊', glyph: '♈︎', element: '火' }, { name: '金牛', glyph: '♉︎', element: '土' }, { name: '双子', glyph: '♊︎', element: '风' },

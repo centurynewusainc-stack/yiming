@@ -18,6 +18,8 @@ export const productNavigation = [
   { to: '/records', label: '咨询档案', icon: Archive },
 ] as const
 
+export const publicPreviewNavigation = productNavigation.slice(0, 6)
+
 export const isProductNavigationActive = (pathname: string, to: string) => {
   if (to === '/') return pathname === '/'
   if (to === '/destiny') return pathname === '/destiny' || /^\/(bazi|ziwei|astrology|human-design)/.test(pathname)

@@ -11,10 +11,9 @@ import {
   Sparkles,
 } from "lucide-react";
 import { Link } from "react-router-dom";
-import { getAnonymousBirthProfile } from "../core/anonymousProfile";
 import { historicalFigureDemo } from "../core/historicalFigureDemo";
 import { EINSTEIN_CASE_SUBJECT } from "../core/historicalCase";
-import { buildPortalDestinyExperience } from "../core/portalDestinyExperience";
+import { buildActivePortalDestinyExperience } from "../core/portalDestinyExperience";
 import { DestinyWorkspace } from "./DestinyWorkspace";
 import { useHistoricalCaseInsights } from "./useHistoricalCaseInsight";
 import { AstrologyNatalWheel } from "./PortalDataVisuals";
@@ -48,7 +47,7 @@ const concise = (value: string, limit = 118) =>
   value.length > limit ? `${value.slice(0, limit).trim()}…` : value;
 
 const DestinyOverviewPage = () => {
-  const experience = buildPortalDestinyExperience(getAnonymousBirthProfile());
+  const experience = buildActivePortalDestinyExperience();
   const { reading, astrology, domains } = experience;
   const { insights } = useHistoricalCaseInsights();
   const showsEinsteinCase =

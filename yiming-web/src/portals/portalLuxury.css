@@ -562,7 +562,7 @@ body {
 }
 
 @media (max-width: 48rem) {
-  .portal-page > .product-header { display: none; }
+  .portal-page > .product-header:not(.product-header--preview) { display: none; }
   .portal-page__inner {
     padding: var(--space-sm) var(--space-sm) calc(var(--shell-mobile-tabs) + var(--space-xl));
   }

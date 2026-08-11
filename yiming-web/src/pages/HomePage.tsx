@@ -4,13 +4,15 @@ import { Link, useNavigate } from "react-router-dom";
 import { Archive, ArrowRight, Send, Settings } from "lucide-react";
 import DestinyIcon from "../components/ambient/DestinyIcon";
 import { SettingsModal } from "../components/common/SettingsModal";
-import { getAnonymousBirthProfile } from "../core/anonymousProfile";
+import { getActiveBirthProfile } from "../core/activeBirthProfile";
+import { publicPreview } from "../core/publicPreview";
+import { publicPreviewCase } from "../core/publicPreviewCase";
 import {
   fetchCloudBirthProfile,
   isCloudProfileAvailable,
 } from "../core/trustedDataApi";
 import { buildDailyAlmanac } from "../time/almanac";
-import { ProductHeader } from "../portals/ProductHeader";
+import { ProductHeader } from "@runtime-product-header";
 import "./homeDestiny.css";
 
 const questions = [
@@ -57,18 +59,19 @@ const entries = [
 
 const chartTabs = ["八字", "紫微斗数", "占星", "人类图"] as const;
 
-export default function HomePage() {
+export default function HomePage({ previewEnabled = publicPreview.enabled }: { previewEnabled?: boolean }) {
   const navigate = useNavigate();
   const [question, setQuestion] = useState("");
   const [activeTab, setActiveTab] =
     useState<(typeof chartTabs)[number]>("八字");
   const [settingsOpen, setSettingsOpen] = useState(false);
   const [hasProfile, setHasProfile] = useState(() =>
-    Boolean(getAnonymousBirthProfile()),
+    Boolean(getActiveBirthProfile()),
   );
   const almanac = useMemo(() => buildDailyAlmanac(), []);
 
   useEffect(() => {
+    if (previewEnabled) return;
     if (!isCloudProfileAvailable()) return;
     let current = true;
     void fetchCloudBirthProfile()
@@ -80,7 +83,7 @@ export default function HomePage() {
     return () => {
       current = false;
     };
-  }, []);
+  }, [previewEnabled]);
 
   const ask = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
@@ -115,9 +118,13 @@ export default function HomePage() {
               <DestinyIcon variant="chart" className="destiny-heading-icon" />
               你的命盘
             </h2>
-            <Link to="/profile" className="destiny-quiet-link">
-              完善档案 <ArrowRight size={14} />
-            </Link>
+            {previewEnabled ? (
+              <span className="destiny-quiet-link">历史人物案例</span>
+            ) : (
+              <Link to="/profile" className="destiny-quiet-link">
+                完善档案 <ArrowRight size={14} />
+              </Link>
+            )}
           </div>
           <div className="destiny-tabs" role="tablist" aria-label="命盘类型">
             {chartTabs.map((tab) => (
@@ -136,10 +143,18 @@ export default function HomePage() {
             <div className="destiny-chart-meta">
               <span>正在呈现</span>
               <strong>{activeTab}</strong>
-              <p>写下你的出生时刻与地点，让这张命盘真正属于你。</p>
-              <Link to="/profile">
-                完善我的出生档案 <ArrowRight size={14} />
-              </Link>
+              {previewEnabled ? (
+                <>
+                  <p>{publicPreviewCase.displayName}</p>
+                  <p>{publicPreviewCase.birthDate} · {publicPreviewCase.birthTime} {publicPreviewCase.timeStandard} · {publicPreviewCase.birthPlace}</p>
+                  <Link to="/destiny">查看案例命盘 <ArrowRight size={14} /></Link>
+                </>
+              ) : (
+                <>
+                  <p>写下你的出生时刻与地点，让这张命盘真正属于你。</p>
+                  <Link to="/profile">完善我的出生档案 <ArrowRight size={14} /></Link>
+                </>
+              )}
             </div>
             <div className="destiny-wheel-wrap" aria-hidden="true">
               <div className="destiny-wheel-orbit" />
@@ -160,7 +175,7 @@ export default function HomePage() {
             </span>
             <span>
               <small>你的档案</small>
-              {hasProfile ? "已经连接" : "尚未完善"}
+              {previewEnabled ? "爱因斯坦案例" : hasProfile ? "已经连接" : "尚未完善"}
             </span>
           </div>
         </section>
@@ -188,31 +203,25 @@ export default function HomePage() {
               从真实问题出发，结合命盘、阶段与知识依据，整理成可以行动的一步。
             </p>
           </div>
-          <div className="destiny-question-grid">
-            {questions.map((item) => (
-              <button
-                type="button"
-                key={item}
-                onClick={() => setQuestion(item)}
-              >
-                {item}
-              </button>
-            ))}
-          </div>
-          <form className="destiny-ask-form" onSubmit={ask}>
-            <label htmlFor="home-question" className="sr-only">
-              输入想咨询的问题
-            </label>
-            <input
-              id="home-question"
-              value={question}
-              onChange={(event) => setQuestion(event.target.value)}
-              placeholder="输入你想问的问题…"
-            />
-            <button type="submit" aria-label="开始咨询">
-              <Send size={20} />
-            </button>
-          </form>
+          {previewEnabled ? (
+            <div className="destiny-question-grid">
+              <Link to="/advisor/conversations">查看预生成解读 <ArrowRight size={14} /></Link>
+              <a href={publicPreview.repositoryUrl} target="_blank" rel="noreferrer">在 GitHub 查看源码 <ArrowRight size={14} /></a>
+            </div>
+          ) : (
+            <>
+              <div className="destiny-question-grid">
+                {questions.map((item) => (
+                  <button type="button" key={item} onClick={() => setQuestion(item)}>{item}</button>
+                ))}
+              </div>
+              <form className="destiny-ask-form" onSubmit={ask}>
+                <label htmlFor="home-question" className="sr-only">输入想咨询的问题</label>
+                <input id="home-question" value={question} onChange={(event) => setQuestion(event.target.value)} placeholder="输入你想问的问题…" />
+                <button type="submit" aria-label="开始咨询"><Send size={20} /></button>
+              </form>
+            </>
+          )}
           <p className="destiny-disclaimer">
             AI 内容用于辅助理解与决策，不替代医疗、法律或财务专业意见。
           </p>
@@ -307,20 +316,17 @@ export default function HomePage() {
         <p>念念相续，难觅世间良药；寻命求缘，不外但求心安</p>
         <div>
           <span>AI Destiny OS · 易明</span>
-          <Link to="/records">
-            <Archive size={14} />
-            咨询档案
-          </Link>
-          <button type="button" onClick={() => setSettingsOpen(true)}>
-            <Settings size={14} />
-            系统设置
-          </button>
+          {previewEnabled ? (
+            <a href={publicPreview.issueUrl} target="_blank" rel="noreferrer">反馈预览问题</a>
+          ) : (
+            <>
+              <Link to="/records"><Archive size={14} />咨询档案</Link>
+              <button type="button" onClick={() => setSettingsOpen(true)}><Settings size={14} />系统设置</button>
+            </>
+          )}
         </div>
       </footer>
-      <SettingsModal
-        isOpen={settingsOpen}
-        onClose={() => setSettingsOpen(false)}
-      />
+      {!previewEnabled ? <SettingsModal isOpen={settingsOpen} onClose={() => setSettingsOpen(false)} /> : null}
     </main>
   );
 }

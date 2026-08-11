@@ -27,6 +27,7 @@
 .product-header__nav a:hover, .product-header__nav a:focus-visible, .product-header__nav a.is-active { color: var(--destiny-gold); }
 .product-header__nav a.is-active::after { position: absolute; bottom: 0; width: 2.65rem; height: 2px; content: ''; background: var(--destiny-gold); box-shadow: 0 0 .75rem color-mix(in oklch, var(--destiny-gold) 70%, transparent); }
 .product-header__actions { display: flex; align-items: center; justify-content: flex-end; gap: .75rem; }
+.product-header__preview-badge { color: var(--destiny-ink-muted); font-size: .72rem; letter-spacing: .06em; white-space: nowrap; }
 .product-header__upgrade, .product-header__capabilities { min-height: 2.5rem; padding: 0 1rem; display: inline-flex; align-items: center; gap: .5rem; border: 1px solid var(--destiny-rule); border-radius: 999px; color: var(--destiny-gold); background: var(--color-surface-inset); font-size: .8rem; font-weight: 700; white-space: nowrap; }
 .product-header__capabilities { color: var(--destiny-ink-muted); }
 .product-header__icon, .product-header__profile { min-height: 2.5rem; border-radius: 999px; color: var(--destiny-ink-muted); transition: color 180ms ease-out, background-color 180ms ease-out; }
@@ -60,6 +61,7 @@
   .product-header { height: 4.25rem; padding-inline: 1rem; border-radius: 0 0 1.25rem 1.25rem; }
   .product-header__desktop { display: none !important; }
   .product-header__upgrade { display: none; }
+  .product-header__preview-badge { display: none; }
   .product-header__capabilities span { display: none; }
   .product-header__capabilities { width: 2.5rem; padding: 0; justify-content: center; }
   .product-header__capability-panel { right: var(--space-sm); left: var(--space-sm); width: auto; grid-template-columns: minmax(0, 1fr); max-height: calc(100dvh - 6rem); overflow-y: auto; }
@@ -73,5 +75,5 @@
 
 /* Pad 与 H5 已由 Rail / BottomTab 提供同源导航，避免出现双顶栏。 */
 @media (max-width: 79.99rem) {
-  .product-header { display: none; }
+  .product-header:not(.product-header--preview) { display: none; }
 }

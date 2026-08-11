@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+Allow: /destiny
+Allow: /forecast
+Allow: /advisor/career
+Allow: /advisor/relationship
+Allow: /advisor/conversations
+Disallow: /admin/
+Disallow: /records
+Disallow: /share/
+Disallow: /pricing
+Disallow: /community
+Disallow: /enterprise

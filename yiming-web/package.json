@@ -37,7 +37,7 @@
     "@headlessui/react": "^2.2.4",
     "astronomy-engine": "2.1.19",
     "axios": "^1.10.0",
-    "dotenv": "^16.5.0",
+    "dotenv": "^17.4.2",
     "framer-motion": "^12.18.1",
     "lucide-react": "^0.518.0",
     "lunar-javascript": "^1.7.7",

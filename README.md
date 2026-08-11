@@ -2,9 +2,30 @@
 
 中文 | [English](./yiming-web/README.en.md)
 
-> 一个以确定性命理计算、可追溯知识与 AI 解释为核心的开源人生顾问系统。
+> **v0.1 技术预览版** · 传统文化研究、确定性计算与 AI 解读的开源实验
 
-AI Destiny OS 不把大语言模型当作排盘器。四柱、大运、流年及其他可规则化数据由程序计算；知识系统提供可追溯依据；DeepSeek 负责把结构化结果解释成用户能够理解的报告、咨询与长期回顾。
+<p align="center">
+  <strong>程序负责排盘，知识库负责依据，DeepSeek 负责解释。</strong><br />
+  同一份出生档案，贯穿命盘、流年、职业、关系与持续咨询。
+</p>
+
+<p align="center">
+  <a href="./yiming-web/docs/PUBLIC_DEMO.md">在线 Demo 方案</a> ·
+  <a href="#本地运行">本地运行</a> ·
+  <a href="./yiming-web/docs/superpowers/plans/2026-08-05-ai-destiny-os-master-program-roadmap.md">产品路线图</a> ·
+  <a href="https://github.com/centurynewusainc-stack/yiming/issues">参与校验</a>
+</p>
+
+![AI Destiny OS 产品巡览](./yiming-web/docs/assets/readme/product-tour.gif)
+
+| 确定性计算 | 可追溯知识 | AI 解读 |
+| --- | --- | --- |
+| 四柱、大运、流年及时间信号由程序计算 | 知识片段保留来源、版本与引用位置 | DeepSeek 解释结构化结果，不编造盘面 |
+
+AI Destiny OS 不把大语言模型当作排盘器。当前公开仓库已经包含主要产品页面、确定性引擎、知识维护和可信记录基础；在线体验仍按技术预览收口，候选术法、实时匿名 AI、支付、社区和企业能力不对外承诺。
+
+> [!NOTE]
+> 首个公开 Demo 将以爱因斯坦公开出生资料贯穿命盘、2026 流年、职业与情感页面。DeepSeek 文字采用已审核的预生成案例，避免暴露密钥和产生匿名滥用。详细边界见[在线 Demo 方案](./yiming-web/docs/PUBLIC_DEMO.md)。
 
 > [!IMPORTANT]
 > 本项目提供传统文化研究、娱乐与自我观察工具，不构成医疗、法律、金融、心理诊断或人生决定。高风险结论必须由用户结合现实信息独立判断。

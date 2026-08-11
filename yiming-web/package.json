@@ -17,6 +17,7 @@
     "knowledge:build-graph": "node scripts/knowledge/build-knowledge-graph.mjs",
     "knowledge:import-passages": "node scripts/knowledge/import-book-passages.mjs",
     "knowledge:review-ocr": "node scripts/knowledge/review-ocr-batch.mjs",
+    "docs:verify": "node scripts/verify-readme-links.mjs",
     "lint": "eslint .",
     "test": "vitest run",
     "quality:check": "vitest run src/quality src/games/bazi/engine/baziEngineAdapter.test.ts src/games/qimen/goldenCases.test.ts src/games/liuyao/familyWealthGoldenPath.test.ts src/games/liuyao/movingChangedGoldenPath.test.ts src/games/zhougong/dreamAnchor.test.ts src/games/palmistry/mainLineAnchor.test.ts",

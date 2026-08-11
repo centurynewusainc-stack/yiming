@@ -1,6 +1,12 @@
 # AI Destiny OS 在线 Demo 方案
 
-> 状态：筹备中的 `v0.1 技术预览版`。本文定义公开体验边界，不代表线上服务已经部署。
+> 状态：`v0.1 技术预览版`运行时已经实现并通过本地构建验证；线上托管尚未部署，本文不把本地可运行误写成已上线。
+
+| 层级 | 当前状态 | 证据 |
+| --- | --- | --- |
+| 只读预览运行时 | 已实现 | 六条允许路由、统一爱因斯坦案例、本地审核快照、无实时模型与用户写入 |
+| 预览构建与安全检查 | 已实现 | `npm run build:preview`、`npm run preview:verify`、静态安全响应头与 SPA 回退 |
+| 在线部署 | 未部署 | 尚无经浏览器验收的公开 URL；获得托管地址后再补充 |
 
 ## 一句话体验
 
@@ -84,13 +90,24 @@ type PublicCaseInsight = {
 第一阶段可以使用 Hugging Face Static Spaces、Cloudflare Pages 或其他支持 Vite 的静态托管。部署必须满足：
 
 1. Node.js 20 或更高版本；
-2. 构建命令为 `npm ci && npm run build`；
+2. 安装命令为 `npm ci`，构建命令为 `npm run build:preview`；
 3. 发布目录为 `dist/`；
 4. 所有前端路由回退到 `index.html`；
 5. 不配置 `DEEPSEEK_API_KEY`、数据库 URL 或后台凭据；
 6. 候选、管理、支付、社区和企业功能开关保持关闭；
 7. 增加响应头，至少包含 `X-Content-Type-Options: nosniff`、合理的 `Referrer-Policy` 和限制第三方来源的 CSP；
 8. 禁止搜索引擎索引管理路由和不存在的分享路由。
+
+本地验证命令：
+
+```bash
+npm ci
+npm run build:preview
+npm run preview:verify
+npm run preview -- --host 127.0.0.1
+```
+
+公开 URL：**尚未部署**。
 
 Hugging Face Static Spaces 可使用：
 

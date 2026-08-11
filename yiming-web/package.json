@@ -8,6 +8,8 @@
     "dev": "vite --host 0.0.0.0",
     "dev-fast": "vite --host 0.0.0.0 --force",
     "build": "tsc -b && vite build",
+    "build:preview": "tsc -b && VITE_PUBLIC_PREVIEW=true vite build",
+    "preview:verify": "node scripts/verify-public-preview.mjs dist",
     "compliance:report": "node scripts/compliance/sourceIndependence.mjs --report",
     "compliance:similarity": "node scripts/compliance/sourceSimilarity.mjs --check",
     "compliance:check": "node scripts/compliance/sourceIndependence.mjs --check && node scripts/compliance/sourceSimilarity.mjs --check",

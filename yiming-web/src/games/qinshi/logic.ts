@@ -1,83 +1,39 @@
-import type { RenderStyle, ImageData, QinShiData } from './types';
+import type { ImageData, QinShiData, RenderStyle } from './types'
 
-/**
- * 渲染风格配置（简化版 - 只包含显示信息）
- */
+const TEN_MEBIBYTES = 10 * 1024 * 1024
+const ACCEPTED_IMAGE_TYPES = new Set(['image/jpeg', 'image/jpg', 'image/png', 'image/webp'])
+
 export const RENDER_STYLES: RenderStyle[] = [
-  {
-    id: 'chibi',
-    name: 'Q版古风',
-    description: '古风Q版造型，头身比2:1，圆润可爱'
-  },
-  {
-    id: 'shuimo',
-    name: '水墨国画',
-    description: '中国传统水墨画风，淡雅写意，如仙如画'
-  },
-  {
-    id: 'cyberpunk',
-    name: '赛博古风',
-    description: '古典与科技融合，霓虹古韵，未来国风美学'
-  }
-];
+  { id: 'chibi', name: 'Q版古风', description: '圆润简练的古风角色插画，保留人物辨识特征' },
+  { id: 'shuimo', name: '水墨国画', description: '以墨色层次、淡彩和留白呈现东方气韵' },
+  { id: 'cyberpunk', name: '赛博古风', description: '将古典服饰纹样与未来光影语言融合' },
+]
 
-/**
- * 根据ID获取渲染风格
- */
-export const getRenderStyleById = (id: string): RenderStyle | undefined => {
-  return RENDER_STYLES.find(style => style.id === id);
-};
+export const getRenderStyleById = (id: string): RenderStyle | undefined =>
+  RENDER_STYLES.find((style) => style.id === id)
 
-/**
- * 获取所有渲染风格
- */
-export const getAllRenderStyles = (): RenderStyle[] => {
-  return RENDER_STYLES;
-};
+export const getAllRenderStyles = (): RenderStyle[] => [...RENDER_STYLES]
 
-/**
- * 验证上传的图像文件
- */
 export const validateImageFile = (file: File): { isValid: boolean; error?: string } => {
-  // 检查文件类型
-  if (!file.type.startsWith('image/')) {
-    return { isValid: false, error: '请选择图片文件' };
-  }
+  if (!file.type.startsWith('image/')) return { isValid: false, error: '请选择图片文件' }
+  if (file.size > TEN_MEBIBYTES) return { isValid: false, error: '图片文件不能超过10MB' }
+  if (!ACCEPTED_IMAGE_TYPES.has(file.type)) return { isValid: false, error: '请选择JPG、PNG或WebP格式的图片' }
+  return { isValid: true }
+}
 
-  // 检查文件大小 (10MB = 10 * 1024 * 1024 bytes)
-  const maxSize = 10 * 1024 * 1024;
-  if (file.size > maxSize) {
-    return { isValid: false, error: '图片文件不能超过10MB' };
-  }
+export const convertFileToBase64 = (file: File): Promise<string> => new Promise((resolve, reject) => {
+  const reader = new FileReader()
+  reader.addEventListener('load', () => {
+    if (typeof reader.result !== 'string') {
+      reject(new Error('文件读取失败'))
+      return
+    }
+    const separator = reader.result.indexOf(',')
+    if (separator < 0) reject(new Error('图片数据格式无效'))
+    else resolve(reader.result.slice(separator + 1))
+  }, { once: true })
+  reader.addEventListener('error', () => reject(new Error('文件读取失败')), { once: true })
+  reader.readAsDataURL(file)
+})
 
-  // 检查支持的格式
-  const supportedTypes = ['image/jpeg', 'image/jpg', 'image/png', 'image/webp'];
-  if (!supportedTypes.includes(file.type)) {
-    return { isValid: false, error: '请选择JPG、PNG或WebP格式的图片' };
-  }
-
-  return { isValid: true };
-};
-
-/**
- * 将文件转换为Base64字符串
- */
-export const convertFileToBase64 = (file: File): Promise<string> => {
-  return new Promise((resolve, reject) => {
-    const reader = new FileReader();
-    reader.readAsDataURL(file);
-    reader.onload = () => {
-      if (typeof reader.result === 'string') {
-        // 移除data:image/xxx;base64,前缀，只保留base64数据
-        const base64 = reader.result.split(',')[1];
-        resolve(base64);
-      } else {
-        reject(new Error('文件读取失败'));
-      }
-    };
-    reader.onerror = () => reject(new Error('文件读取失败'));
-  });
-};
-
-// 导出类型
-export type { RenderStyle, ImageData, QinShiData }; 
+export type { ImageData, QinShiData, RenderStyle }

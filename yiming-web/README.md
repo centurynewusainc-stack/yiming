@@ -193,7 +193,7 @@ scripts/                知识构建与维护脚本
 
 ## 开源发布状态
 
-仓库代码已经具备开源整理基础，但根目录目前尚未确定最终许可证。虽然后端 `package.json` 历史上标注了 `MIT`，在正式公开前仍需由项目所有者确认并添加根级 `LICENSE`。发布前检查项见 [OPEN_SOURCE_CHECKLIST.md](./OPEN_SOURCE_CHECKLIST.md)。
+仓库根目录许可证只覆盖项目所有者有权许可的独立实现内容，不覆盖来源不明的第三方内容。本项目已经建立重复来源门禁，并记录删除、独立重写与旧数据兼容边界；详情见[开源来源与独立实现说明](./docs/OPEN_SOURCE_PROVENANCE.md)。发布前检查项见 [OPEN_SOURCE_CHECKLIST.md](./OPEN_SOURCE_CHECKLIST.md)。
 
 ## 致谢
 

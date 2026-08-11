@@ -1,83 +1,54 @@
-/**
- * 通用错误Toast组件
- * 使用统一的modalStyles样式系统
- */
+import { AnimatePresence, motion } from 'framer-motion'
 
-import React from 'react';
-import { AnimatePresence, motion } from 'framer-motion';
-import { presetStyles } from '../../styles/modalStyles';
+import { presetStyles } from '../../styles/modalStyles'
+
+type ToastTone = 'success' | 'error' | 'warning' | 'info'
 
 interface ErrorToastProps {
-  /** 是否显示Toast */
-  isVisible: boolean;
-  /** 错误消息 */
-  message: string;
-  /** 标题，默认为"操作失败" */
-  title?: string;
-  /** Toast类型，默认为error */
-  type?: 'success' | 'error' | 'warning' | 'info';
-  /** 关闭回调 */
-  onClose: () => void;
+  isVisible: boolean
+  message: string
+  title?: string
+  type?: ToastTone
+  onClose: () => void
 }
 
-/**
- * 错误Toast组件
- */
 export function ErrorToast({
   isVisible,
   message,
   title = '操作失败',
   type = 'error',
-  onClose
+  onClose,
 }: ErrorToastProps) {
-  // 获取Toast样式配置
-  const toastConfig = presetStyles.toastNotification(type, title, message, onClose);
+  const styles = presetStyles.toastNotification(type, title, message, onClose)
 
   return (
     <AnimatePresence>
-      {isVisible && (
-                          <motion.div
-           style={toastConfig.containerStyle}
-           initial={{ opacity: 0, y: -50 }}
-           animate={{ opacity: 1, y: 0 }}
-           exit={{ opacity: 0, y: -50 }}
-           transition={{ duration: 0.3 }}
-         >
-           <div style={toastConfig.toastStyle}>
-             <div style={toastConfig.contentStyle}>
-               {/* 图标 */}
-               <div style={toastConfig.iconStyle}>
-                 {toastConfig.icon}
-               </div>
-               
-               {/* 文本区域 */}
-               <div style={toastConfig.textAreaStyle}>
-                 <h3 style={toastConfig.titleStyle}>
-                   {toastConfig.title}
-                 </h3>
-                 <p style={toastConfig.descriptionStyle}>
-                   {toastConfig.message}
-                 </p>
-               </div>
-               
-               {/* 关闭按钮 */}
-               <button
-                 onClick={onClose}
-                 style={toastConfig.closeButtonStyle}
-                 title="关闭"
-               >
-                 <svg style={toastConfig.closeIconStyle} fill="currentColor" viewBox="0 0 20 20">
-                   <path 
-                     fillRule="evenodd" 
-                     d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z" 
-                     clipRule="evenodd" 
-                   />
-                 </svg>
-               </button>
-             </div>
-           </div>
-         </motion.div>
-      )}
+      {isVisible ? (
+        <motion.div
+          role={type === 'error' ? 'alert' : 'status'}
+          aria-live={type === 'error' ? 'assertive' : 'polite'}
+          style={styles.containerStyle}
+          initial={{ opacity: 0, y: -24 }}
+          animate={{ opacity: 1, y: 0 }}
+          exit={{ opacity: 0, y: -16 }}
+          transition={{ duration: 0.24, ease: 'easeOut' }}
+        >
+          <div style={styles.toastStyle}>
+            <div style={styles.contentStyle}>
+              <div style={styles.iconStyle} aria-hidden="true">{styles.icon}</div>
+              <div style={styles.textAreaStyle}>
+                <h3 style={styles.titleStyle}>{styles.title}</h3>
+                <p style={styles.descriptionStyle}>{styles.message}</p>
+              </div>
+              <button type="button" onClick={onClose} style={styles.closeButtonStyle} aria-label="关闭提示">
+                <svg style={styles.closeIconStyle} viewBox="0 0 20 20" aria-hidden="true">
+                  <path d="M5 5l10 10M15 5L5 15" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </motion.div>
+      ) : null}
     </AnimatePresence>
-  );
-} 
+  )
+}

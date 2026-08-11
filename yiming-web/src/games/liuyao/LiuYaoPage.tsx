@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react';
 import MethodGlyph from '../../components/ambient/MethodGlyph';
+import { MethodProgressVisual } from '../../components/ambient/MethodProgressVisual';
 import { serifFontFamily } from '../../styles/designTokens';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useNavigate } from 'react-router-dom';
@@ -17,7 +18,6 @@ import { StreamingMarkdown, ErrorToast, useAutoScroll } from '../../components/c
 import { MethodReadingBoundary } from '../../consultation/MethodReadingBoundary';
 import { CategoryActionHint } from '../../consultation/CategoryActionHint';
 import { getRandomQuestions } from '../../core/quickQuestions';
-import { getVideoPath } from '../../utils/resources';
 import type { DivinationRecord } from '../../types';
 
 const LiuYaoPage = () => {
@@ -28,7 +28,6 @@ const LiuYaoPage = () => {
   const [analysisComplete, setAnalysisComplete] = useState(false);
   const [isDivining, setIsDivining] = useState(false);
   const [quickQuestions, setQuickQuestions] = useState<string[]>([]);
-  const [videoLoaded, setVideoLoaded] = useState(true); // 视频加载状态
   const [selectedTime, setSelectedTime] = useState<Date>(new Date());
   const [useCurrentTime, setUseCurrentTime] = useState(true);
   const [divinationMethod, setDivinationMethod] = useState<'coins' | 'plum'>('coins');
@@ -143,7 +142,6 @@ const LiuYaoPage = () => {
     }
 
     setIsDivining(true);
-    setVideoLoaded(true); // 重置视频状态
     setResult(null);
     setAnalysis('');
     setAnalyzing(false);
@@ -494,58 +492,7 @@ const LiuYaoPage = () => {
                   {/* 摇卦动画区域 */}
                   <div className="flex justify-center">
                     <div className="relative flex items-center justify-center overflow-hidden rounded-xl border border-black/10 bg-[#efe7d8]" style={{ width: '560px', height: '315px' }}>
-                      {/* 实际使用MP4视频 */}
-                      <video 
-                        autoPlay 
-                        muted 
-                        loop 
-                        playsInline
-                        preload="metadata"
-                        className="w-full h-full object-cover rounded-xl"
-                        style={{ 
-                          width: '560px', 
-                          height: '315px',
-                          display: videoLoaded ? 'block' : 'none'
-                        }}
-                        onError={() => {
-                          console.log('视频加载失败，显示备用动画');
-                          setVideoLoaded(false);
-                        }}
-                        onCanPlayThrough={() => {
-                          console.log('视频可以播放');
-                          setVideoLoaded(true);
-                        }}
-                        onLoadStart={() => {
-                          console.log('视频开始加载');
-                        }}
-                      >
-                        <source src={getVideoPath("liuyao.mp4")} type="video/mp4" />
-                      </video>
-                      
-                      {/* 备用动画 - 只在视频加载失败时显示 */}
-                      {!videoLoaded && (
-                        <div className="absolute inset-0 flex items-center justify-center">
-                          <div className="relative">
-                            <motion.div
-                              className="w-16 h-16 border-4 border-[#FF9900] border-t-transparent rounded-full"
-                              animate={{ rotate: 360 }}
-                              transition={{ duration: 1, repeat: Infinity, ease: "linear" }}
-                            />
-                            <motion.div
-                              className="absolute inset-4 border-2 border-[#CCCCCC] border-b-transparent rounded-full"
-                              animate={{ rotate: -360 }}
-                              transition={{ duration: 1.5, repeat: Infinity, ease: "linear" }}
-                            />
-                            <motion.div
-                              className="absolute inset-8 w-16 h-16 flex items-center justify-center"
-                              animate={{ scale: [1, 1.2, 1] }}
-                              transition={{ duration: 2, repeat: Infinity }}
-                            >
-                              <span className="text-[#FF9900] text-2xl font-bold">卦</span>
-                            </motion.div>
-                          </div>
-                        </div>
-                      )}
+                      <MethodProgressVisual method="liuyao" label="正在演算本卦与变卦" />
                     </div>
                   </div>
                 </div>

@@ -1,53 +1,38 @@
-<svg width="256" height="256" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
-  <!-- 背景圆 -->
-  <circle cx="128" cy="128" r="120" fill="#1a1a2e" stroke="#16213e" stroke-width="4"/>
-  
-  <!-- 太极图外圆 -->
-  <circle cx="128" cy="128" r="100" fill="#f4f4f4" stroke="#333" stroke-width="2"/>
-  
-  <!-- 太极图阴阳分割 -->
-  <path d="M 128 28 A 100 100 0 0 1 128 228 A 50 50 0 0 1 128 128 A 50 50 0 0 0 128 28 Z" fill="#1a1a2e"/>
-  
-  <!-- 阴眼 -->
-  <circle cx="128" cy="78" r="20" fill="#f4f4f4"/>
-  
-  <!-- 阳眼 -->
-  <circle cx="128" cy="178" r="20" fill="#1a1a2e"/>
-  
-  <!-- 八卦符号 - 乾 (上方) -->
-  <g transform="translate(128, 45)">
-    <rect x="-15" y="-2" width="30" height="4" fill="#d4af37"/>
-    <rect x="-15" y="3" width="30" height="4" fill="#d4af37"/>
-    <rect x="-15" y="8" width="30" height="4" fill="#d4af37"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">易明星衡</title>
+  <desc id="desc">由四方星衡、双环轨道和中心明珠组成的原创易明标志</desc>
+  <defs>
+    <radialGradient id="night" cx="50%" cy="42%" r="68%">
+      <stop offset="0" stop-color="#202044"/>
+      <stop offset="0.58" stop-color="#0c1027"/>
+      <stop offset="1" stop-color="#030611"/>
+    </radialGradient>
+    <linearGradient id="champagne" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7f5424"/>
+      <stop offset="0.34" stop-color="#f2cf83"/>
+      <stop offset="0.58" stop-color="#fff3c7"/>
+      <stop offset="1" stop-color="#b77a2f"/>
+    </linearGradient>
+    <radialGradient id="pearl">
+      <stop offset="0" stop-color="#fffdf2"/>
+      <stop offset="0.28" stop-color="#ffe7a8"/>
+      <stop offset="0.7" stop-color="#a96de5"/>
+      <stop offset="1" stop-color="#6c3fb0" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <circle cx="128" cy="128" r="124" fill="url(#night)"/>
+  <circle cx="128" cy="128" r="108" fill="none" stroke="url(#champagne)" stroke-width="3"/>
+  <circle cx="128" cy="128" r="91" fill="none" stroke="#d7ad60" stroke-opacity=".42" stroke-width="1" stroke-dasharray="3 8"/>
+  <path d="M128 18 143 96 238 128 143 160 128 238 113 160 18 128 113 96Z" fill="none" stroke="url(#champagne)" stroke-width="5" stroke-linejoin="round"/>
+  <path d="m128 58 18 52 52 18-52 18-18 52-18-52-52-18 52-18Z" fill="#17152e" stroke="url(#champagne)" stroke-width="3"/>
+  <g fill="#f8d98d">
+    <circle cx="128" cy="35" r="3"/><circle cx="221" cy="128" r="3"/>
+    <circle cx="128" cy="221" r="3"/><circle cx="35" cy="128" r="3"/>
   </g>
-  
-  <!-- 八卦符号 - 坤 (下方) -->
-  <g transform="translate(128, 211)">
-    <rect x="-15" y="-6" width="13" height="4" fill="#d4af37"/>
-    <rect x="2" y="-6" width="13" height="4" fill="#d4af37"/>
-    <rect x="-15" y="-1" width="13" height="4" fill="#d4af37"/>
-    <rect x="2" y="-1" width="13" height="4" fill="#d4af37"/>
-    <rect x="-15" y="4" width="13" height="4" fill="#d4af37"/>
-    <rect x="2" y="4" width="13" height="4" fill="#d4af37"/>
-  </g>
-  
-  <!-- 八卦符号 - 震 (右方) -->
-  <g transform="translate(211, 128) rotate(90)">
-    <rect x="-15" y="-2" width="13" height="4" fill="#d4af37"/>
-    <rect x="2" y="-2" width="13" height="4" fill="#d4af37"/>
-    <rect x="-15" y="3" width="13" height="4" fill="#d4af37"/>
-    <rect x="2" y="3" width="13" height="4" fill="#d4af37"/>
-    <rect x="-15" y="8" width="30" height="4" fill="#d4af37"/>
-  </g>
-  
-  <!-- 八卦符号 - 巽 (左方) -->
-  <g transform="translate(45, 128) rotate(-90)">
-    <rect x="-15" y="-2" width="30" height="4" fill="#d4af37"/>
-    <rect x="-15" y="3" width="30" height="4" fill="#d4af37"/>
-    <rect x="-15" y="8" width="13" height="4" fill="#d4af37"/>
-    <rect x="2" y="8" width="13" height="4" fill="#d4af37"/>
-  </g>
-  
-  <!-- 中心文字 "易" -->
-  <text x="128" y="140" font-family="serif" font-size="32" font-weight="bold" text-anchor="middle" fill="#d4af37">易</text>
-</svg> 
+  <circle cx="128" cy="128" r="29" fill="url(#pearl)" filter="url(#glow)"/>
+  <circle cx="128" cy="128" r="7" fill="#fff7d2"/>
+</svg>

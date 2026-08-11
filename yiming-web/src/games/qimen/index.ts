@@ -1,2 +1,4 @@
-export { default as QiMenPage } from './QiMenPage';
-export * from './logic'; 
+import QiMenPage from './QiMenPage'
+
+export { QiMenPage }
+export * from './logic'

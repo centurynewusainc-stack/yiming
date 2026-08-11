@@ -5,6 +5,7 @@
 
 import React, { useState, useRef, useEffect } from 'react';
 import MethodGlyph from '../../components/ambient/MethodGlyph';
+import { MethodProgressVisual } from '../../components/ambient/MethodProgressVisual';
 import { serifFontFamily } from '../../styles/designTokens';
 import { motion, AnimatePresence } from 'framer-motion';
 import { convertImageToBase64, getPalmistryAnalysisStream } from '../../masters/service';
@@ -15,7 +16,6 @@ import { hasSubstantialChartText, readSubstantialChartString } from '../shared/c
 import { StreamingMarkdown, ErrorToast, useAutoScroll } from '../../components/common';
 import { MethodReadingBoundary } from '../../consultation/MethodReadingBoundary';
 import { CategoryActionHint } from '../../consultation/CategoryActionHint';
-import { getVideoPath } from '../../utils/resources';
 import type { DivinationRecord } from '../../types';
 
 interface ImageData {
@@ -510,46 +510,7 @@ const PalmistryPage: React.FC = () => {
                   {/* 分析动画区域 */}
                   <div className="flex justify-center">
                     <div className="bg-black flex items-center justify-center relative overflow-hidden rounded-xl" style={{ width: '560px', height: '315px' }}>
-                      {/* 使用MP4视频作为加载动画 */}
-                      <video 
-                        autoPlay 
-                        muted 
-                        loop 
-                        playsInline
-                        preload="metadata"
-                        className="w-full h-full object-cover rounded-xl"
-                        style={{ width: '560px', height: '315px' }}
-                        onError={(e) => {
-                          console.log('手相视频加载失败，显示备用动画');
-                          const video = e.target as HTMLVideoElement;
-                          video.style.display = 'none';
-                        }}
-                        onCanPlayThrough={() => {
-                          console.log('手相视频可以播放');
-                        }}
-                      >
-                        <source src={getVideoPath("palmistry.mp4")} type="video/mp4" />
-                        {/* 如果视频加载失败，显示备用动画 */}
-                        <div className="relative">
-                          <motion.div
-                            className="w-16 h-16 border-4 border-[#FF9900] border-t-transparent rounded-full"
-                            animate={{ rotate: 360 }}
-                            transition={{ duration: 1, repeat: Infinity, ease: "linear" }}
-                          />
-                          <motion.div
-                            className="absolute inset-4 border-2 border-[#CCCCCC] border-b-transparent rounded-full"
-                            animate={{ rotate: -360 }}
-                            transition={{ duration: 1.5, repeat: Infinity, ease: "linear" }}
-                          />
-                          <motion.div
-                            className="absolute inset-8 w-16 h-16 flex items-center justify-center"
-                            animate={{ scale: [1, 1.2, 1] }}
-                            transition={{ duration: 2, repeat: Infinity }}
-                          >
-                            <span className="text-[#FF9900] text-2xl font-bold">相</span>
-                          </motion.div>
-                        </div>
-                      </video>
+                      <MethodProgressVisual method="palmistry" label="正在辨识三大主线与掌丘" />
                     </div>
                   </div>
                 </div>

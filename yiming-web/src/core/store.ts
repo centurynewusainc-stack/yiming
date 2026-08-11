@@ -59,14 +59,12 @@ type AppStore = SettingsSlice & UISlice & MasterSlice & GameSlice;
  */
 const defaultSettings: Settings = DEFAULT_SETTINGS;
 
-/**
- * 默认周文王大师配置
- */
+/** 默认顾问。id 仅为旧版本档案兼容键，展示身份为 Yiming 原创角色。 */
 const defaultMaster: Master = {
   id: "zhouwenwang",
-  name: "周文王",
-  description: "周朝奠基人，精通易经，开创八卦理论，被誉为易学之祖",
-  prompt: "你是周文王，古代圣贤，精通易经占卜。你深谙八卦变化之理，能够通过卦象洞察天机，解读人生吉凶。在回答时要体现你的深厚易学功底，语言古朴典雅，充满智慧。请根据提供的占卜信息，给出详细而准确的解读，包含具体的指导建议。"
+  name: "河洛先生",
+  description: "重视卦理结构与证据边界，以平和方式梳理问题中的变化与选择",
+  prompt: "你是河洛先生，一位严谨的传统术数顾问。请区分确定的排盘结果、传统解释与现实建议，不夸大吉凶，不声称能够确定预测未来。"
 };
 
 /**
@@ -142,7 +140,7 @@ export const useAppStore = create<AppStore>()(
       clearError: () => set({ error: null }),
 
       // 大师状态
-      selectedMaster: defaultMaster, // 默认选中周文王
+      selectedMaster: defaultMaster,
       availableMasters: [],
       setSelectedMaster: (master: Master | null) => {
         console.log('设置选中大师:', master);
@@ -151,12 +149,12 @@ export const useAppStore = create<AppStore>()(
       setAvailableMasters: (masters: Master[]) => set({ availableMasters: masters }),
       initializeDefaultMaster: () => {
         const state = get();
-        // 如果没有选中的大师，或者当前选中的大师不在可用列表中，则选择周文王
+        // 当前选择失效时回到稳定的兼容默认项。
         if (!state.selectedMaster || 
             (state.availableMasters.length > 0 && 
              !state.availableMasters.find(m => m.id === state.selectedMaster?.id))) {
-          const zhouwenwang = state.availableMasters.find(m => m.id === 'zhouwenwang') || defaultMaster;
-          set({ selectedMaster: zhouwenwang });
+          const fallbackMaster = state.availableMasters.find(m => m.id === defaultMaster.id) || defaultMaster;
+          set({ selectedMaster: fallbackMaster });
         }
       },
 

@@ -1,4 +1,4 @@
-import LifeKlinePage from './LifeKlinePage';
+import LifeKlinePage from './LifeKlinePage'
 
-export default LifeKlinePage;
-
+export { LifeKlinePage }
+export default LifeKlinePage

@@ -1,70 +1,53 @@
-import React, { useState, useEffect } from 'react';
-import { motion } from 'framer-motion';
+import { motion } from 'framer-motion'
+import { useEffect, useState } from 'react'
 
 interface TypewriterTextProps {
-  text: string;
-  speed?: number;
-  className?: string;
-  showCursor?: boolean;
-  isStreaming?: boolean;
+  text: string
+  speed?: number
+  className?: string
+  showCursor?: boolean
+  isStreaming?: boolean
 }
 
-const TypewriterText: React.FC<TypewriterTextProps> = ({
+export default function TypewriterText({
   text,
   speed = 50,
   className = '',
   showCursor = true,
-  isStreaming = false
-}) => {
-  const [displayText, setDisplayText] = useState('');
-  const [currentIndex, setCurrentIndex] = useState(0);
+  isStreaming = false,
+}: TypewriterTextProps) {
+  const [visibleLength, setVisibleLength] = useState(isStreaming ? text.length : 0)
 
   useEffect(() => {
     if (isStreaming) {
-      // 流式模式：直接显示传入的文本
-      setDisplayText(text);
-      setCurrentIndex(text.length);
-    } else {
-      // 打字机模式：逐字显示
-      if (currentIndex < text.length) {
-        const timer = setTimeout(() => {
-          setDisplayText(prev => prev + text[currentIndex]);
-          setCurrentIndex(prev => prev + 1);
-        }, speed);
-
-        return () => clearTimeout(timer);
-      }
+      setVisibleLength(text.length)
+      return
     }
-  }, [text, currentIndex, speed, isStreaming]);
+    setVisibleLength(0)
+  }, [isStreaming, text])
 
-  // 重置效果当文本改变时
   useEffect(() => {
-    if (!isStreaming) {
-      setDisplayText('');
-      setCurrentIndex(0);
-    }
-  }, [text, isStreaming]);
+    if (isStreaming || visibleLength >= text.length) return
+    const timer = window.setTimeout(
+      () => setVisibleLength((length) => Math.min(length + 1, text.length)),
+      Math.max(0, speed),
+    )
+    return () => window.clearTimeout(timer)
+  }, [isStreaming, speed, text.length, visibleLength])
 
   return (
     <div className={className}>
-      <span className="whitespace-pre-wrap leading-relaxed">
-        {displayText}
-      </span>
-      {showCursor && (
+      <span className="whitespace-pre-wrap leading-relaxed">{text.slice(0, visibleLength)}</span>
+      {showCursor ? (
         <motion.span
-          className="ml-1 text-[#FF9900] font-bold"
-          animate={{ opacity: [1, 0] }}
-          transition={{
-            duration: 0.8,
-            repeat: Infinity,
-            repeatType: "reverse"
-          }}
+          aria-hidden="true"
+          className="ml-1 font-bold text-[#efc16d]"
+          animate={{ opacity: [1, 0.15, 1] }}
+          transition={{ duration: 1.2, repeat: Number.POSITIVE_INFINITY }}
         >
           |
         </motion.span>
-      )}
+      ) : null}
     </div>
-  );
-};
-
-export default TypewriterText; 
+  )
+}

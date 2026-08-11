@@ -35,3 +35,6 @@ logs/
 # Local design-tool state
 .hallmark/
 **/.hallmark/
+
+# Isolated Codex development worktrees
+.worktrees/

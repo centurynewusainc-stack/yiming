@@ -122,20 +122,10 @@ export function findMasterById(masters: Master[], id: string): Master | undefine
   return masters.find(master => master.id === id);
 }
 
-/**
- * 获取默认大师（优先选择周文王，否则第一个大师）
- * @param masters 大师列表
- * @returns Master | null
- */
+/** 获取默认顾问；优先保留旧档案使用的稳定 id。 */
 export function getDefaultMaster(masters: Master[]): Master | null {
   if (masters.length === 0) return null;
-  
-  // 优先选择周文王
-  const zhouwenwang = masters.find(master => master.id === 'zhouwenwang');
-  if (zhouwenwang) return zhouwenwang;
-  
-  // 否则返回第一个大师
-  return masters[0];
+  return masters.find(master => master.id === 'zhouwenwang') ?? masters[0];
 }
 
 /**

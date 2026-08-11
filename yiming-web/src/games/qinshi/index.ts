@@ -1,3 +1,5 @@
-export { default as QinShiPage } from './QinShiPage';
-export * from './types';
-export * from './logic'; 
+import QinShiPage from './QinShiPage'
+
+export { QinShiPage }
+export * from './logic'
+export * from './types'

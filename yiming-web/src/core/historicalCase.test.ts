@@ -1,8 +1,20 @@
-import { describe, expect, it } from 'vitest'
-import { toHistoricalCaseInsight } from './historicalCase'
+import { describe, expect, it, vi } from 'vitest'
+import { resolveEinsteinCaseInsight, toHistoricalCaseInsight } from './historicalCase'
 import type { ConsultationDetailRecord } from '../records/recordApi'
 
 describe('historical case projection', () => {
+  it('resolves the reviewed local snapshot without loading the backend in preview mode', async () => {
+    const loadBackend = vi.fn()
+
+    const insight = await resolveEinsteinCaseInsight(true, 'career', loadBackend)
+
+    expect(insight.topic).toBe('career')
+    expect(insight.method).toBe('reviewed-deepseek-snapshot')
+    expect(insight.calculationVersion).toBeTruthy()
+    expect(insight.sourceRefs?.length).toBeGreaterThan(0)
+    expect(loadBackend).not.toHaveBeenCalled()
+  })
+
   it('projects the stored verdict, deterministic evidence and timing for page display', () => {
     const record: ConsultationDetailRecord = {
       threadId: 'historical-albert-einstein-career-v1',
